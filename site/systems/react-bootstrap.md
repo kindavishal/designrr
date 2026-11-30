@@ -21,7 +21,7 @@
 | Same family | [Bootstrap](bootstrap.md), [BootstrapVueNext](bootstrap-vue-next.md) |
 
 ## Public usage & feedback
-Numbers as reported by each source on 2026-11-23; nothing is estimated.
+Numbers as reported by each source on 2026-11-30; nothing is estimated.
 
 | Signal | Value | Source |
 |---|---|---|
@@ -29,7 +29,7 @@ Numbers as reported by each source on 2026-11-23; nothing is estimated.
 | GitHub forks | 3.6k | GitHub API |
 | Contributors (incl. anonymous) | 541 | GitHub API |
 | Issues closed / open | 3.5k / 130 (96% closed) | GitHub API |
-| npm weekly downloads | 1.7M | npm (`react-bootstrap` 2.10.10) |
+| npm weekly downloads | 1.6M | npm (`react-bootstrap` 2.10.10) |
 
 ## AI resources (use these first)
 - llms.txt: not published
@@ -77,4 +77,4 @@ Then follow the framework setup in the official getting-started guide: https://r
 
 Quality gate: activity **active**; traction via stars, npm. Notes: AI-readiness 15 < 45.
 
-_Data refreshed 2026-11-23. Agent-readable source: https://designrr.vercel.app/systems/react-bootstrap.md_
+_Data refreshed 2026-11-30. Agent-readable source: https://designrr.vercel.app/systems/react-bootstrap.md_

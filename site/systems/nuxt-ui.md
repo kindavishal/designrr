@@ -15,20 +15,20 @@
 | Dark mode / RTL | yes / not detected |
 | Package size (unpacked) | 3.0k KB |
 | License | MIT |
-| Last activity | 2026-11-23 |
+| Last activity | 2026-11-30 |
 | Docs | https://ui.nuxt.com |
 | Source | https://github.com/nuxt/ui |
 
 ## Public usage & feedback
-Numbers as reported by each source on 2026-11-23; nothing is estimated.
+Numbers as reported by each source on 2026-11-30; nothing is estimated.
 
 | Signal | Value | Source |
 |---|---|---|
 | GitHub stars | 7.1k | GitHub API (nuxt/ui) |
 | GitHub forks | 1.2k | GitHub API |
 | Contributors (incl. anonymous) | 413 | GitHub API |
-| Issues closed / open | 3.7k / 164 (96% closed) | GitHub API |
-| npm weekly downloads | 1.1M | npm (`@nuxt/ui` 4.13.0) |
+| Issues closed / open | 3.7k / 179 (95% closed) | GitHub API |
+| npm weekly downloads | 1.1M | npm (`@nuxt/ui` 4.13.1) |
 
 ## AI resources (use these first)
 - **llms.txt:** https://ui.nuxt.com/llms.txt
@@ -45,7 +45,7 @@ Numbers as reported by each source on 2026-11-23; nothing is estimated.
 - the project does not use (or cannot add) Tailwind CSS.
 - you need a no-build page (plain HTML from a CDN). This needs a bundler.
 
-_Hand-written guide for v4, checked against https://ui.nuxt.com/raw/docs/getting-started/installation/nuxt.md on 2026-11-05; latest release 4.13.0._
+_Hand-written guide for v4, checked against https://ui.nuxt.com/raw/docs/getting-started/installation/nuxt.md on 2026-11-05; latest release 4.13.1._
 
 ## Install
 New project from a template:
@@ -111,4 +111,4 @@ Custom colour scales go in CSS with Tailwind's `@theme`; per-component `ui` prop
 
 Quality gate: activity **active**; traction via stars, npm, orgBacked.
 
-_Data refreshed 2026-11-23. Agent-readable source: https://designrr.vercel.app/systems/nuxt-ui.md_
+_Data refreshed 2026-11-30. Agent-readable source: https://designrr.vercel.app/systems/nuxt-ui.md_

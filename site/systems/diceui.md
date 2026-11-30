@@ -14,17 +14,17 @@
 | Good for | saas |
 | Dark mode / RTL | not detected / yes |
 | License | MIT |
-| Last activity | 2026-11-23 |
+| Last activity | 2026-11-29 |
 | Docs | https://www.diceui.com |
 | Source | https://github.com/sadmann7/diceui |
 
 ## Public usage & feedback
-Numbers as reported by each source on 2026-11-23; nothing is estimated.
+Numbers as reported by each source on 2026-11-30; nothing is estimated.
 
 | Signal | Value | Source |
 |---|---|---|
 | GitHub stars | 2.1k | GitHub API (sadmann7/diceui) |
-| GitHub forks | 89 | GitHub API |
+| GitHub forks | 90 | GitHub API |
 | Contributors (incl. anonymous) | 18 | GitHub API |
 | Issues closed / open | 45 / 25 (64% closed) | GitHub API |
 
@@ -32,7 +32,7 @@ Numbers as reported by each source on 2026-11-23; nothing is estimated.
 - **llms.txt:** https://www.diceui.com/llms.txt
 - **llms-full.txt:** https://www.diceui.com/llms-full.txt
 - MCP server: none found
-- **Agent/contributor docs in repo:** https://github.com/sadmann7/diceui/blob/HEAD/.cursor/rules/component-setup.mdc
+- **Agent/contributor docs in repo:** https://github.com/sadmann7/diceui/blob/HEAD/AGENTS.md
 
 ## Consider an alternative if
 - the project does not use (or cannot add) Tailwind CSS.
@@ -74,4 +74,4 @@ See https://www.diceui.com for installation.
 
 Quality gate: activity **active**; traction via stars. Notes: AI-readiness 40 < 45.
 
-_Data refreshed 2026-11-23. Agent-readable source: https://designrr.vercel.app/systems/diceui.md_
+_Data refreshed 2026-11-30. Agent-readable source: https://designrr.vercel.app/systems/diceui.md_

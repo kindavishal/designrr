@@ -15,20 +15,20 @@
 | Dark mode / RTL | not detected / not detected |
 | Package size (unpacked) | 2.2k KB |
 | License | MIT |
-| Last activity | 2026-11-22 |
+| Last activity | 2026-11-27 |
 | Docs | https://reshaped.so |
 | Source | https://github.com/reshaped-ui/reshaped |
 
 ## Public usage & feedback
-Numbers as reported by each source on 2026-11-23; nothing is estimated.
+Numbers as reported by each source on 2026-11-30; nothing is estimated.
 
 | Signal | Value | Source |
 |---|---|---|
 | GitHub stars | 2.3k | GitHub API (reshaped-ui/reshaped) |
-| GitHub forks | 161 | GitHub API |
-| Contributors (incl. anonymous) | 16 | GitHub API |
+| GitHub forks | 163 | GitHub API |
+| Contributors (incl. anonymous) | 17 | GitHub API |
 | Issues closed / open | 148 / 0 (100% closed) | GitHub API |
-| npm weekly downloads | 54.6k | npm (`reshaped` 4.3.0) |
+| npm weekly downloads | 42.1k | npm (`reshaped` 4.3.0) |
 
 ## AI resources (use these first)
 - llms.txt: not published
@@ -78,4 +78,4 @@ Then follow the framework setup in the official getting-started guide: https://r
 
 Quality gate: activity **active**; traction via stars, npm.
 
-_Data refreshed 2026-11-23. Agent-readable source: https://designrr.vercel.app/systems/reshaped.md_
+_Data refreshed 2026-11-30. Agent-readable source: https://designrr.vercel.app/systems/reshaped.md_

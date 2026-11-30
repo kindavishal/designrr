@@ -13,17 +13,17 @@
 | Install | npm package with a bundler (Vite, Next.js, …) (requires: bundler) |
 | Good for | devtools, enterprise |
 | Dark mode / RTL | not detected / not detected |
-| Package size (unpacked) | 10.7k KB |
+| Package size (unpacked) | 10.6k KB |
 | License | MIT |
-| Last activity | 2026-11-17 |
+| Last activity | 2026-11-27 |
 | Docs | https://design.gitlab.com |
 
 ## Public usage & feedback
-Numbers as reported by each source on 2026-11-23; nothing is estimated.
+Numbers as reported by each source on 2026-11-30; nothing is estimated.
 
 | Signal | Value | Source |
 |---|---|---|
-| npm weekly downloads | 137.6k | npm (`@gitlab/ui` 141.1.0) |
+| npm weekly downloads | 159.0k | npm (`@gitlab/ui` 143.1.0) |
 
 ## AI resources (use these first)
 - llms.txt: not published
@@ -72,4 +72,4 @@ Then follow the framework setup in the official getting-started guide: https://d
 
 Quality gate: activity **active**; traction via npm, orgBacked. Notes: AI-readiness 5 < 45.
 
-_Data refreshed 2026-11-23. Agent-readable source: https://designrr.vercel.app/systems/gitlab-pajamas.md_
+_Data refreshed 2026-11-30. Agent-readable source: https://designrr.vercel.app/systems/gitlab-pajamas.md_

@@ -5,30 +5,30 @@
 | | |
 |---|---|
 | Tier | **solid** |
-| AI-readiness | **30/100** |
+| AI-readiness | **35/100** |
 | Maintainer | Community |
 | Platforms | web |
 | Frameworks | solid |
 | Styling | headless (headless) |
 | Install | npm package with a bundler (Vite, Next.js, …) (requires: bundler) |
 | Good for | custom-brand |
-| Dark mode / RTL | not detected / not detected |
-| Package size (unpacked) | 3.6k KB |
+| Dark mode / RTL | yes / not detected |
+| Package size (unpacked) | 2.2k KB |
 | License | MIT |
-| Last activity | 2026-09-07 |
+| Last activity | 2026-11-29 |
 | Docs | https://kobalte.dev |
 | Source | https://github.com/kobaltedev/kobalte |
 
 ## Public usage & feedback
-Numbers as reported by each source on 2026-11-23; nothing is estimated.
+Numbers as reported by each source on 2026-11-30; nothing is estimated.
 
 | Signal | Value | Source |
 |---|---|---|
 | GitHub stars | 1.9k | GitHub API (kobaltedev/kobalte) |
-| GitHub forks | 137 | GitHub API |
-| Contributors (incl. anonymous) | 51 | GitHub API |
-| Issues closed / open | 238 / 102 (70% closed) | GitHub API |
-| npm weekly downloads | 6.6M | npm (`@kobalte/core` 0.13.14) |
+| GitHub forks | 139 | GitHub API |
+| Contributors (incl. anonymous) | 56 | GitHub API |
+| Issues closed / open | 248 / 96 (72% closed) | GitHub API |
+| npm weekly downloads | 6.6M | npm (`@kobalte/core` 2.0.0) |
 
 ## AI resources (use these first)
 - **llms.txt:** https://kobalte.dev/llms.txt
@@ -70,11 +70,11 @@ Then follow the framework setup in the official getting-started guide: https://k
 | Typed component API (TypeScript / Swift / Kotlin / Dart / C#) | 10/10 |
 | Registry / CLI install of component source (e.g. shadcn registry) | 0/10 |
 | Agent docs: skills shipped in the package, or AGENTS.md / CLAUDE.md / cursor rules in the repo | 0/5 |
-| Storybook / live, inspectable examples | 0/5 |
+| Storybook / live, inspectable examples | 5/5 |
 | Figma Code Connect (design ↔ code mapping) | 0/5 |
 | Accessibility guidance shipped with the source | 0/5 |
 | Dedicated documentation site | 5/5 |
 
-Quality gate: activity **active**; traction via stars, npm. Notes: AI-readiness 30 < 45.
+Quality gate: activity **active**; traction via stars, npm. Notes: AI-readiness 35 < 45.
 
-_Data refreshed 2026-11-23. Agent-readable source: https://designrr.vercel.app/systems/kobalte.md_
+_Data refreshed 2026-11-30. Agent-readable source: https://designrr.vercel.app/systems/kobalte.md_

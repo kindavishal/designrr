@@ -15,20 +15,20 @@
 | Dark mode / RTL | yes / yes |
 | Package size (unpacked) | 445 KB |
 | License | NOASSERTION |
-| Last activity | 2026-11-23 |
+| Last activity | 2026-11-30 |
 | Docs | https://instructure.design |
 | Source | https://github.com/instructure/instructure-ui |
 
 ## Public usage & feedback
-Numbers as reported by each source on 2026-11-23; nothing is estimated.
+Numbers as reported by each source on 2026-11-30; nothing is estimated.
 
 | Signal | Value | Source |
 |---|---|---|
-| GitHub stars | 486 | GitHub API (instructure/instructure-ui) |
+| GitHub stars | 487 | GitHub API (instructure/instructure-ui) |
 | GitHub forks | 111 | GitHub API |
-| Contributors (incl. anonymous) | 130 | GitHub API |
+| Contributors (incl. anonymous) | 131 | GitHub API |
 | Issues closed / open | 284 / 7 (98% closed) | GitHub API |
-| npm weekly downloads | 7.3k | npm (`@instructure/ui` 11.7.10) |
+| npm weekly downloads | 15.2k | npm (`@instructure/ui` 11.7.10) |
 
 ## AI resources (use these first)
 - **llms.txt:** https://instructure.design/llms.txt
@@ -80,4 +80,4 @@ Then follow the framework setup in the official getting-started guide: https://i
 
 Quality gate: activity **active**; traction via npm, orgBacked.
 
-_Data refreshed 2026-11-23. Agent-readable source: https://designrr.vercel.app/systems/instructure-ui.md_
+_Data refreshed 2026-11-30. Agent-readable source: https://designrr.vercel.app/systems/instructure-ui.md_

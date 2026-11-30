@@ -15,20 +15,20 @@
 | Dark mode / RTL | not detected / not detected |
 | Package size (unpacked) | 8.7k KB |
 | License | MIT |
-| Last activity | 2026-11-18 |
+| Last activity | 2026-11-30 |
 | Docs | https://design-system.alpha.canada.ca |
 | Source | https://github.com/cds-snc/gcds-components |
 
 ## Public usage & feedback
-Numbers as reported by each source on 2026-11-23; nothing is estimated.
+Numbers as reported by each source on 2026-11-30; nothing is estimated.
 
 | Signal | Value | Source |
 |---|---|---|
-| GitHub stars | 95 | GitHub API (cds-snc/gcds-components) |
-| GitHub forks | 34 | GitHub API |
-| Contributors (incl. anonymous) | 50 | GitHub API |
-| Issues closed / open | 142 / 104 (58% closed) | GitHub API |
-| npm weekly downloads | 4.2k | npm (`@gcds-core/components` 1.7.1) |
+| GitHub stars | 96 | GitHub API (cds-snc/gcds-components) |
+| GitHub forks | 36 | GitHub API |
+| Contributors (incl. anonymous) | 51 | GitHub API |
+| Issues closed / open | 145 / 106 (58% closed) | GitHub API |
+| npm weekly downloads | 6.7k | npm (`@gcds-core/components` 1.7.1) |
 
 ## AI resources (use these first)
 - llms.txt: not published
@@ -80,6 +80,6 @@ Then follow the framework setup in the official getting-started guide: https://d
 | Accessibility guidance shipped with the source | 0/5 |
 | Dedicated documentation site | 5/5 |
 
-Quality gate: activity **active**; traction via orgBacked. Notes: AI-readiness 20 < 45.
+Quality gate: activity **active**; traction via npm, orgBacked. Notes: AI-readiness 20 < 45.
 
-_Data refreshed 2026-11-23. Agent-readable source: https://designrr.vercel.app/systems/gcds.md_
+_Data refreshed 2026-11-30. Agent-readable source: https://designrr.vercel.app/systems/gcds.md_

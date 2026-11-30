@@ -13,22 +13,22 @@
 | Install | npm package with a bundler (Vite, Next.js, …) (requires: bundler) |
 | Good for | admin, enterprise, dashboard; shapes: app-dashboard |
 | Dark mode / RTL | yes / not detected |
-| Package size (unpacked) | 43.8k KB |
+| Package size (unpacked) | 43.9k KB |
 | License | MIT |
-| Last activity | 2026-11-23 |
+| Last activity | 2026-11-30 |
 | Docs | https://element-plus.org |
 | Source | https://github.com/element-plus/element-plus |
 
 ## Public usage & feedback
-Numbers as reported by each source on 2026-11-23; nothing is estimated.
+Numbers as reported by each source on 2026-11-30; nothing is estimated.
 
 | Signal | Value | Source |
 |---|---|---|
 | GitHub stars | 27.9k | GitHub API (element-plus/element-plus) |
 | GitHub forks | 19.8k | GitHub API |
-| Contributors (incl. anonymous) | 889 | GitHub API |
-| Issues closed / open | 7.8k / 883 (90% closed) | GitHub API |
-| npm weekly downloads | 825.0k | npm (`element-plus` 2.14.8) |
+| Contributors (incl. anonymous) | 892 | GitHub API |
+| Issues closed / open | 7.8k / 881 (90% closed) | GitHub API |
+| npm weekly downloads | 900.0k | npm (`element-plus` 2.14.9) |
 
 ## AI resources (use these first)
 - **llms.txt:** https://element-plus.org/llms.txt
@@ -80,4 +80,4 @@ Then follow the framework setup in the official getting-started guide: https://e
 
 Quality gate: activity **active**; traction via stars, npm.
 
-_Data refreshed 2026-11-23. Agent-readable source: https://designrr.vercel.app/systems/element-plus.md_
+_Data refreshed 2026-11-30. Agent-readable source: https://designrr.vercel.app/systems/element-plus.md_

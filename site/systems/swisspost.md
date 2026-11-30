@@ -14,22 +14,22 @@
 | Install | CDN link or npm; no build step needed |
 | Good for | logistics, public-service |
 | Dark mode / RTL | yes / not detected |
-| Package size (unpacked) | 9.7k KB |
+| Package size (unpacked) | 10.4k KB |
 | License | Apache-2.0 |
-| Last activity | 2026-11-23 |
+| Last activity | 2026-11-30 |
 | Docs | https://design-system.post.ch |
 | Source | https://github.com/swisspost/design-system |
 
 ## Public usage & feedback
-Numbers as reported by each source on 2026-11-23; nothing is estimated.
+Numbers as reported by each source on 2026-11-30; nothing is estimated.
 
 | Signal | Value | Source |
 |---|---|---|
-| GitHub stars | 182 | GitHub API (swisspost/design-system) |
-| GitHub forks | 30 | GitHub API |
+| GitHub stars | 185 | GitHub API (swisspost/design-system) |
+| GitHub forks | 29 | GitHub API |
 | Contributors (incl. anonymous) | 45 | GitHub API |
-| Issues closed / open | 3.2k / 404 (89% closed) | GitHub API |
-| npm weekly downloads | 1.4k | npm (`@swisspost/design-system-components` 10.9.0) |
+| Issues closed / open | 3.2k / 431 (88% closed) | GitHub API |
+| npm weekly downloads | 1.4k | npm (`@swisspost/design-system-components` 10.10.0) |
 
 ## AI resources (use these first)
 - llms.txt: not published
@@ -45,7 +45,7 @@ _Generated guide (no hand-written guide yet). Prefer the official llms.txt / MCP
 ## Install
 No build step needed. From the CDN (pinned to the current release):
 ```html
-<script type="module" src="https://cdn.jsdelivr.net/npm/@swisspost/design-system-components@10.9.0/dist/post-components/post-components.esm.min.js"></script>
+<script type="module" src="https://cdn.jsdelivr.net/npm/@swisspost/design-system-components@10.10.0/dist/post-components/post-components.esm.min.js"></script>
 ```
 Check the docs for the recommended files: https://design-system.post.ch
 ```bash
@@ -85,4 +85,4 @@ Then follow the framework setup in the official getting-started guide: https://d
 
 Quality gate: activity **active**; traction via orgBacked.
 
-_Data refreshed 2026-11-23. Agent-readable source: https://designrr.vercel.app/systems/swisspost.md_
+_Data refreshed 2026-11-30. Agent-readable source: https://designrr.vercel.app/systems/swisspost.md_

@@ -15,21 +15,21 @@
 | Dark mode / RTL | yes / not detected |
 | Package size (unpacked) | 2.5k KB |
 | License | Apache-2.0 |
-| Last activity | 2026-11-23 |
+| Last activity | 2026-11-26 |
 | Docs | https://www.heroui.com |
 | Source | https://github.com/heroui-inc/heroui |
 | Same family | [HeroUI Native](heroui-native.md) |
 
 ## Public usage & feedback
-Numbers as reported by each source on 2026-11-23; nothing is estimated.
+Numbers as reported by each source on 2026-11-30; nothing is estimated.
 
 | Signal | Value | Source |
 |---|---|---|
 | GitHub stars | 31.3k | GitHub API (heroui-inc/heroui) |
-| GitHub forks | 2.2k | GitHub API |
+| GitHub forks | 2.3k | GitHub API |
 | Contributors (incl. anonymous) | 250 | GitHub API |
-| Issues closed / open | 2.9k / 5 (100% closed) | GitHub API |
-| npm weekly downloads | 1.1M | npm (`@heroui/react` 3.2.8) |
+| Issues closed / open | 2.9k / 9 (100% closed) | GitHub API |
+| npm weekly downloads | 976.0k | npm (`@heroui/react` 3.2.8) |
 
 ## AI resources (use these first)
 - **llms.txt:** https://www.heroui.com/llms.txt
@@ -103,4 +103,4 @@ Themes are CSS variables on top of Tailwind v4's `@theme`. Set `class="light" da
 
 Quality gate: activity **active**; traction via stars, npm.
 
-_Data refreshed 2026-11-23. Agent-readable source: https://designrr.vercel.app/systems/heroui.md_
+_Data refreshed 2026-11-30. Agent-readable source: https://designrr.vercel.app/systems/heroui.md_

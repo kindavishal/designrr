@@ -15,21 +15,21 @@
 | Dark mode / RTL | yes / yes |
 | Package size (unpacked) | 3.2k KB |
 | License | MIT |
-| Last activity | 2026-11-20 |
+| Last activity | 2026-11-27 |
 | Docs | https://www.spartan.ng |
 | Source | https://github.com/spartan-ng/spartan |
 | Same family | [shadcn/ui](shadcn-ui.md), [shadcn-svelte](shadcn-svelte.md), [shadcn-vue](shadcn-vue.md), [Zard UI (shadcn for Angular)](zardui.md), [shadcn_ui (Flutter)](shadcn-flutter-ui.md), [React Native Reusables](rn-reusables.md) |
 
 ## Public usage & feedback
-Numbers as reported by each source on 2026-11-23; nothing is estimated.
+Numbers as reported by each source on 2026-11-30; nothing is estimated.
 
 | Signal | Value | Source |
 |---|---|---|
 | GitHub stars | 3.0k | GitHub API (spartan-ng/spartan) |
-| GitHub forks | 342 | GitHub API |
-| Contributors (incl. anonymous) | 164 | GitHub API |
-| Issues closed / open | 612 / 72 (89% closed) | GitHub API |
-| npm weekly downloads | 127.3k | npm (`@spartan-ng/brain` 1.10.0) |
+| GitHub forks | 344 | GitHub API |
+| Contributors (incl. anonymous) | 166 | GitHub API |
+| Issues closed / open | 615 / 76 (89% closed) | GitHub API |
+| npm weekly downloads | 155.4k | npm (`@spartan-ng/brain` 1.11.0) |
 
 ## AI resources (use these first)
 - llms.txt: not published
@@ -46,7 +46,7 @@ Numbers as reported by each source on 2026-11-23; nothing is estimated.
 - the project does not use (or cannot add) Tailwind CSS.
 - you need a no-build page (plain HTML from a CDN). This needs a bundler.
 
-_Hand-written guide for v1, checked against https://github.com/spartan-ng/spartan/blob/main/skills/spartan/cli.md on 2026-11-05; latest release 1.10.0._
+_Hand-written guide for v1, checked against https://github.com/spartan-ng/spartan/blob/main/skills/spartan/cli.md on 2026-11-05; latest release 1.11.0._
 
 ## Install
 ```bash
@@ -94,4 +94,4 @@ Edit the CSS variables written by `ui-theme` (same model as shadcn/ui: `--primar
 
 Quality gate: activity **active**; traction via stars, npm.
 
-_Data refreshed 2026-11-23. Agent-readable source: https://designrr.vercel.app/systems/spartan.md_
+_Data refreshed 2026-11-30. Agent-readable source: https://designrr.vercel.app/systems/spartan.md_

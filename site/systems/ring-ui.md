@@ -16,12 +16,12 @@
 | Dark mode / RTL | yes / not detected |
 | Package size (unpacked) | 1.2k KB |
 | License | Apache-2.0 |
-| Last activity | 2026-11-20 |
+| Last activity | 2026-11-27 |
 | Docs | https://jetbrains.github.io/ring-ui/ |
 | Source | https://github.com/JetBrains/ring-ui |
 
 ## Public usage & feedback
-Numbers as reported by each source on 2026-11-23; nothing is estimated.
+Numbers as reported by each source on 2026-11-30; nothing is estimated.
 
 | Signal | Value | Source |
 |---|---|---|
@@ -29,7 +29,7 @@ Numbers as reported by each source on 2026-11-23; nothing is estimated.
 | GitHub forks | 210 | GitHub API |
 | Contributors (incl. anonymous) | 219 | GitHub API |
 | Issues closed / open | 0 / 0 | GitHub API |
-| npm weekly downloads | 28.2k | npm (`@jetbrains/ring-ui` 7.0.133) |
+| npm weekly downloads | 32.8k | npm (`@jetbrains/ring-ui` 7.0.136) |
 
 ## AI resources (use these first)
 - llms.txt: not published
@@ -80,4 +80,4 @@ Then follow the framework setup in the official getting-started guide: https://j
 
 Quality gate: activity **active**; traction via stars, npm, orgBacked.
 
-_Data refreshed 2026-11-23. Agent-readable source: https://designrr.vercel.app/systems/ring-ui.md_
+_Data refreshed 2026-11-30. Agent-readable source: https://designrr.vercel.app/systems/ring-ui.md_

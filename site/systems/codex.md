@@ -20,15 +20,15 @@
 | Source | https://github.com/wikimedia/design-codex |
 
 ## Public usage & feedback
-Numbers as reported by each source on 2026-11-23; nothing is estimated.
+Numbers as reported by each source on 2026-11-30; nothing is estimated.
 
 | Signal | Value | Source |
 |---|---|---|
-| GitHub stars | 113 | GitHub API (wikimedia/design-codex) |
+| GitHub stars | 115 | GitHub API (wikimedia/design-codex) |
 | GitHub forks | 29 | GitHub API |
 | Contributors (incl. anonymous) | 89 | GitHub API |
 | Issues closed / open | 0 / 0 | GitHub API |
-| npm weekly downloads | 13.1k | npm (`@wikimedia/codex` 2.8.0) |
+| npm weekly downloads | 5.6k | npm (`@wikimedia/codex` 2.8.0) |
 
 ## AI resources (use these first)
 - llms.txt: not published
@@ -77,4 +77,4 @@ Then follow the framework setup in the official getting-started guide: https://d
 
 Quality gate: activity **active**; traction via npm, orgBacked. Notes: AI-readiness 35 < 45.
 
-_Data refreshed 2026-11-23. Agent-readable source: https://designrr.vercel.app/systems/codex.md_
+_Data refreshed 2026-11-30. Agent-readable source: https://designrr.vercel.app/systems/codex.md_

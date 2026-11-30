@@ -13,22 +13,22 @@
 | Install | npm package with a bundler (Vite, Next.js, …) (requires: bundler) |
 | Good for | enterprise, admin |
 | Dark mode / RTL | yes / not detected |
-| Package size (unpacked) | 52.8k KB |
+| Package size (unpacked) | 53.4k KB |
 | License | MIT |
-| Last activity | 2026-11-22 |
+| Last activity | 2026-11-26 |
 | Docs | https://tdesign.tencent.com |
 | Source | https://github.com/Tencent/tdesign |
 
 ## Public usage & feedback
-Numbers as reported by each source on 2026-11-23; nothing is estimated.
+Numbers as reported by each source on 2026-11-30; nothing is estimated.
 
 | Signal | Value | Source |
 |---|---|---|
 | GitHub stars | 4.1k | GitHub API (Tencent/tdesign) |
-| GitHub forks | 353 | GitHub API |
+| GitHub forks | 352 | GitHub API |
 | Contributors (incl. anonymous) | 32 | GitHub API |
-| Issues closed / open | 266 / 30 (90% closed) | GitHub API |
-| npm weekly downloads | 22.4k | npm (`tdesign-react` 1.18.6) |
+| Issues closed / open | 266 / 31 (90% closed) | GitHub API |
+| npm weekly downloads | 20.9k | npm (`tdesign-react` 1.19.0) |
 
 ## AI resources (use these first)
 - **llms.txt:** https://tdesign.tencent.com/llms.txt
@@ -77,4 +77,4 @@ Then follow the framework setup in the official getting-started guide: https://t
 
 Quality gate: activity **active**; traction via stars, npm, orgBacked. Notes: AI-readiness 35 < 45.
 
-_Data refreshed 2026-11-23. Agent-readable source: https://designrr.vercel.app/systems/tdesign.md_
+_Data refreshed 2026-11-30. Agent-readable source: https://designrr.vercel.app/systems/tdesign.md_

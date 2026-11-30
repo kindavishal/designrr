@@ -14,19 +14,19 @@
 | Good for | marketing, motion, creative; shapes: marketing-site |
 | Dark mode / RTL | yes / not detected |
 | License | NOASSERTION |
-| Last activity | 2026-11-23 |
+| Last activity | 2026-11-28 |
 | Docs | https://reactbits.dev |
 | Source | https://github.com/DavidHDev/react-bits |
 
 ## Public usage & feedback
-Numbers as reported by each source on 2026-11-23; nothing is estimated.
+Numbers as reported by each source on 2026-11-30; nothing is estimated.
 
 | Signal | Value | Source |
 |---|---|---|
-| GitHub stars | 52.5k | GitHub API (DavidHDev/react-bits) |
+| GitHub stars | 53.0k | GitHub API (DavidHDev/react-bits) |
 | GitHub forks | 2.7k | GitHub API |
 | Contributors (incl. anonymous) | 147 | GitHub API |
-| Issues closed / open | 552 / 0 (100% closed) | GitHub API |
+| Issues closed / open | 553 / 1 (100% closed) | GitHub API |
 
 ## AI resources (use these first)
 - **llms.txt:** https://reactbits.dev/llms.txt
@@ -76,4 +76,4 @@ See https://reactbits.dev for installation.
 
 Quality gate: activity **active**; traction via stars.
 
-_Data refreshed 2026-11-23. Agent-readable source: https://designrr.vercel.app/systems/react-bits.md_
+_Data refreshed 2026-11-30. Agent-readable source: https://designrr.vercel.app/systems/react-bits.md_

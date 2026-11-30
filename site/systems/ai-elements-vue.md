@@ -21,15 +21,15 @@
 | Same family | [AI Elements](ai-elements.md) |
 
 ## Public usage & feedback
-Numbers as reported by each source on 2026-11-23; nothing is estimated.
+Numbers as reported by each source on 2026-11-30; nothing is estimated.
 
 | Signal | Value | Source |
 |---|---|---|
 | GitHub stars | 1.2k | GitHub API (vuepont/ai-elements-vue) |
-| GitHub forks | 100 | GitHub API |
+| GitHub forks | 101 | GitHub API |
 | Contributors (incl. anonymous) | 28 | GitHub API |
 | Issues closed / open | 27 / 8 (77% closed) | GitHub API |
-| npm weekly downloads | 335 | npm (`ai-elements-vue` 1.5.2) |
+| npm weekly downloads | 308 | npm (`ai-elements-vue` 1.5.2) |
 
 ## AI resources (use these first)
 - llms.txt: not published
@@ -79,4 +79,4 @@ Then follow the framework setup in the official getting-started guide: https://w
 
 Quality gate: activity **active**; traction via stars. Notes: AI-readiness 20 < 45.
 
-_Data refreshed 2026-11-23. Agent-readable source: https://designrr.vercel.app/systems/ai-elements-vue.md_
+_Data refreshed 2026-11-30. Agent-readable source: https://designrr.vercel.app/systems/ai-elements-vue.md_

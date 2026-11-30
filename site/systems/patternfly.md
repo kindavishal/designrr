@@ -21,15 +21,15 @@
 | Same family | [PatternFly Elements](patternfly-elements.md) |
 
 ## Public usage & feedback
-Numbers as reported by each source on 2026-11-23; nothing is estimated.
+Numbers as reported by each source on 2026-11-30; nothing is estimated.
 
 | Signal | Value | Source |
 |---|---|---|
 | GitHub stars | 858 | GitHub API (patternfly/patternfly-react) |
 | GitHub forks | 398 | GitHub API |
 | Contributors (incl. anonymous) | 200 | GitHub API |
-| Issues closed / open | 5.5k / 223 (96% closed) | GitHub API |
-| npm weekly downloads | 158.9k | npm (`@patternfly/react-core` 6.7.0) |
+| Issues closed / open | 5.5k / 224 (96% closed) | GitHub API |
+| npm weekly downloads | 196.6k | npm (`@patternfly/react-core` 6.7.0) |
 
 ## AI resources (use these first)
 - llms.txt: not published
@@ -78,4 +78,4 @@ Then follow the framework setup in the official getting-started guide: https://w
 
 Quality gate: activity **active**; traction via npm, orgBacked. Notes: AI-readiness 35 < 45.
 
-_Data refreshed 2026-11-23. Agent-readable source: https://designrr.vercel.app/systems/patternfly.md_
+_Data refreshed 2026-11-30. Agent-readable source: https://designrr.vercel.app/systems/patternfly.md_

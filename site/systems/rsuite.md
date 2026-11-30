@@ -5,7 +5,7 @@
 | | |
 |---|---|
 | Tier | **recommended** |
-| AI-readiness | **50/100** |
+| AI-readiness | **70/100** |
 | Maintainer | Community |
 | Platforms | web |
 | Frameworks | react |
@@ -15,23 +15,24 @@
 | Dark mode / RTL | yes / yes |
 | Package size (unpacked) | 17.6k KB |
 | License | MIT |
-| Last activity | 2026-10-25 |
+| Last activity | 2026-11-25 |
 | Docs | https://rsuitejs.com |
 | Source | https://github.com/rsuite/rsuite |
 
 ## Public usage & feedback
-Numbers as reported by each source on 2026-11-23; nothing is estimated.
+Numbers as reported by each source on 2026-11-30; nothing is estimated.
 
 | Signal | Value | Source |
 |---|---|---|
 | GitHub stars | 8.7k | GitHub API (rsuite/rsuite) |
-| GitHub forks | 959 | GitHub API |
-| Contributors (incl. anonymous) | 140 | GitHub API |
-| Issues closed / open | 1.0k / 227 (82% closed) | GitHub API |
-| npm weekly downloads | 192.2k | npm (`rsuite` 6.2.5) |
+| GitHub forks | 958 | GitHub API |
+| Contributors (incl. anonymous) | 145 | GitHub API |
+| Issues closed / open | 1.0k / 225 (82% closed) | GitHub API |
+| npm weekly downloads | 179.9k | npm (`rsuite` 6.2.5) |
 
 ## AI resources (use these first)
-- llms.txt: not published
+- **llms.txt:** https://rsuitejs.com/llms.txt
+- **llms-full.txt:** https://rsuitejs.com/llms-full.txt
 - **MCP server:**
   - in-repo package: https://github.com/rsuite/rsuite/tree/HEAD/docs/pages (see its README for setup)
 - **Agent/contributor docs in repo:** https://github.com/rsuite/rsuite/blob/HEAD/docs/AGENTS.md
@@ -48,6 +49,7 @@ npm install rsuite
 Then follow the framework setup in the official getting-started guide: https://rsuitejs.com
 
 ## Agent tips
+- Read https://rsuitejs.com/llms.txt first. It indexes the official docs in markdown.
 - Connect the MCP server listed above before writing code, and use it to look up components and props.
 - Use the system's own layout, form and feedback components before adding third-party UI libraries.
 
@@ -65,8 +67,8 @@ Then follow the framework setup in the official getting-started guide: https://r
 | Capability | Points |
 |---|---|
 | Official MCP server (agent can query components/docs live) | 20/20 |
-| llms.txt on the docs site | 0/15 |
-| llms-full.txt (whole docs as one markdown file) | 0/5 |
+| llms.txt on the docs site | 15/15 |
+| llms-full.txt (whole docs as one markdown file) | 5/5 |
 | Machine-readable design tokens in the repo | 0/15 |
 | Typed component API (TypeScript / Swift / Kotlin / Dart / C#) | 10/10 |
 | Registry / CLI install of component source (e.g. shadcn registry) | 0/10 |
@@ -78,4 +80,4 @@ Then follow the framework setup in the official getting-started guide: https://r
 
 Quality gate: activity **active**; traction via stars, npm.
 
-_Data refreshed 2026-11-23. Agent-readable source: https://designrr.vercel.app/systems/rsuite.md_
+_Data refreshed 2026-11-30. Agent-readable source: https://designrr.vercel.app/systems/rsuite.md_

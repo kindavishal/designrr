@@ -15,20 +15,20 @@
 | Dark mode / RTL | yes / yes |
 | Package size (unpacked) | 42 KB |
 | License | Apache-2.0 |
-| Last activity | 2026-11-23 |
+| Last activity | 2026-11-30 |
 | Docs | https://vaadin.com/docs/latest/components |
 | Source | https://github.com/vaadin/web-components |
 
 ## Public usage & feedback
-Numbers as reported by each source on 2026-11-23; nothing is estimated.
+Numbers as reported by each source on 2026-11-30; nothing is estimated.
 
 | Signal | Value | Source |
 |---|---|---|
-| GitHub stars | 585 | GitHub API (vaadin/web-components) |
-| GitHub forks | 107 | GitHub API |
+| GitHub stars | 587 | GitHub API (vaadin/web-components) |
+| GitHub forks | 108 | GitHub API |
 | Contributors (incl. anonymous) | 164 | GitHub API |
-| Issues closed / open | 2.3k / 911 (71% closed) | GitHub API |
-| npm weekly downloads | 141.4k | npm (`@vaadin/button` 25.3.7) |
+| Issues closed / open | 2.3k / 921 (71% closed) | GitHub API |
+| npm weekly downloads | 136.5k | npm (`@vaadin/button` 25.3.7) |
 
 ## AI resources (use these first)
 - **llms.txt:** https://vaadin.com/docs/latest/components/llms.txt
@@ -83,4 +83,4 @@ Then follow the framework setup in the official getting-started guide: https://v
 
 Quality gate: activity **active**; traction via npm, orgBacked. Notes: AI-readiness 40 < 45.
 
-_Data refreshed 2026-11-23. Agent-readable source: https://designrr.vercel.app/systems/vaadin.md_
+_Data refreshed 2026-11-30. Agent-readable source: https://designrr.vercel.app/systems/vaadin.md_

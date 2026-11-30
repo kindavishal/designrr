@@ -15,20 +15,20 @@
 | Dark mode / RTL | yes / yes |
 | Package size (unpacked) | 44.4k KB |
 | License | NOASSERTION |
-| Last activity | 2026-11-23 |
+| Last activity | 2026-11-30 |
 | Docs | https://eui.elastic.co |
 | Source | https://github.com/elastic/eui |
 
 ## Public usage & feedback
-Numbers as reported by each source on 2026-11-23; nothing is estimated.
+Numbers as reported by each source on 2026-11-30; nothing is estimated.
 
 | Signal | Value | Source |
 |---|---|---|
 | GitHub stars | 6.4k | GitHub API (elastic/eui) |
 | GitHub forks | 930 | GitHub API |
-| Contributors (incl. anonymous) | 330 | GitHub API |
-| Issues closed / open | 3.8k / 217 (95% closed) | GitHub API |
-| npm weekly downloads | 178.4k | npm (`@elastic/eui` 123.5.0) |
+| Contributors (incl. anonymous) | 332 | GitHub API |
+| Issues closed / open | 3.8k / 247 (94% closed) | GitHub API |
+| npm weekly downloads | 204.4k | npm (`@elastic/eui` 123.6.0) |
 
 ## AI resources (use these first)
 - llms.txt: not published
@@ -79,4 +79,4 @@ Then follow the framework setup in the official getting-started guide: https://e
 
 Quality gate: activity **active**; traction via stars, npm, orgBacked.
 
-_Data refreshed 2026-11-23. Agent-readable source: https://designrr.vercel.app/systems/eui.md_
+_Data refreshed 2026-11-30. Agent-readable source: https://designrr.vercel.app/systems/eui.md_

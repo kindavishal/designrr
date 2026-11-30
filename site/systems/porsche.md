@@ -14,22 +14,22 @@
 | Install | CDN link or npm; no build step needed |
 | Good for | automotive, premium-brand, consumer |
 | Dark mode / RTL | yes / yes |
-| Package size (unpacked) | 5.2k KB |
+| Package size (unpacked) | 5.5k KB |
 | License | NOASSERTION |
-| Last activity | 2026-11-23 |
+| Last activity | 2026-11-30 |
 | Docs | https://designsystem.porsche.com |
 | Source | https://github.com/porsche-design-system/porsche-design-system |
 
 ## Public usage & feedback
-Numbers as reported by each source on 2026-11-23; nothing is estimated.
+Numbers as reported by each source on 2026-11-30; nothing is estimated.
 
 | Signal | Value | Source |
 |---|---|---|
-| GitHub stars | 684 | GitHub API (porsche-design-system/porsche-design-system) |
+| GitHub stars | 687 | GitHub API (porsche-design-system/porsche-design-system) |
 | GitHub forks | 64 | GitHub API |
 | Contributors (incl. anonymous) | 45 | GitHub API |
-| Issues closed / open | 2.0k / 198 (91% closed) | GitHub API |
-| npm weekly downloads | 37.0k | npm (`@porsche-design-system/components-js` 4.10.1) |
+| Issues closed / open | 2.0k / 213 (91% closed) | GitHub API |
+| npm weekly downloads | 47.3k | npm (`@porsche-design-system/components-js` 4.11.0) |
 
 ## AI resources (use these first)
 - llms.txt: not published
@@ -47,7 +47,7 @@ _Generated guide (no hand-written guide yet). Prefer the official llms.txt / MCP
 ## Install
 No build step needed. From the CDN (pinned to the current release):
 ```html
-<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@porsche-design-system/components-js@4.10.1/stylesheets/index.min.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@porsche-design-system/components-js@4.11.0/stylesheets/index.min.css">
 ```
 Check the docs for the recommended files: https://designsystem.porsche.com
 ```bash
@@ -88,4 +88,4 @@ Then follow the framework setup in the official getting-started guide: https://d
 
 Quality gate: activity **active**; traction via npm, orgBacked.
 
-_Data refreshed 2026-11-23. Agent-readable source: https://designrr.vercel.app/systems/porsche.md_
+_Data refreshed 2026-11-30. Agent-readable source: https://designrr.vercel.app/systems/porsche.md_

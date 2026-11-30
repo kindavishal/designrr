@@ -21,11 +21,11 @@
 | Source | https://github.com/mozilla/protocol |
 
 ## Public usage & feedback
-Numbers as reported by each source on 2026-11-23; nothing is estimated.
+Numbers as reported by each source on 2026-11-30; nothing is estimated.
 
 | Signal | Value | Source |
 |---|---|---|
-| GitHub stars | 301 | GitHub API (mozilla/protocol) |
+| GitHub stars | 302 | GitHub API (mozilla/protocol) |
 | GitHub forks | 84 | GitHub API |
 | Contributors (incl. anonymous) | 35 | GitHub API |
 | Issues closed / open | 490 / 63 (89% closed) | GitHub API |
@@ -83,4 +83,4 @@ Then follow the framework setup in the official getting-started guide: https://p
 
 Quality gate: activity **active**; traction via orgBacked. Notes: AI-readiness 10 < 45.
 
-_Data refreshed 2026-11-23. Agent-readable source: https://designrr.vercel.app/systems/mozilla-protocol.md_
+_Data refreshed 2026-11-30. Agent-readable source: https://designrr.vercel.app/systems/mozilla-protocol.md_

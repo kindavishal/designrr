@@ -5,7 +5,7 @@
 | | |
 |---|---|
 | Tier | **recommended** |
-| AI-readiness | **65/100** |
+| AI-readiness | **85/100** |
 | Maintainer | TailGrids |
 | Platforms | web |
 | Frameworks | react, any |
@@ -13,22 +13,22 @@
 | Install | CLI copies component source into your repo (requires: tailwind, bundler) |
 | Good for | marketing, dashboard; shapes: marketing-site, app-dashboard |
 | Dark mode / RTL | yes / not detected |
-| Package size (unpacked) | 87 KB |
+| Package size (unpacked) | 392 KB |
 | License | MIT |
-| Last activity | 2026-08-04 |
+| Last activity | 2026-11-30 |
 | Docs | https://tailgrids.com |
 | Source | https://github.com/TailGrids/tailgrids |
 
 ## Public usage & feedback
-Numbers as reported by each source on 2026-11-23; nothing is estimated.
+Numbers as reported by each source on 2026-11-30; nothing is estimated.
 
 | Signal | Value | Source |
 |---|---|---|
 | GitHub stars | 1.7k | GitHub API (TailGrids/tailgrids) |
 | GitHub forks | 135 | GitHub API |
-| Contributors (incl. anonymous) | 10 | GitHub API |
+| Contributors (incl. anonymous) | 11 | GitHub API |
 | Issues closed / open | 22 / 0 (100% closed) | GitHub API |
-| npm weekly downloads | 85 | npm (`@tailgrids/cli` 1.4.3) |
+| npm weekly downloads | 32 | npm (`@tailgrids/cli` 1.5.0) |
 
 ## AI resources (use these first)
 - **llms.txt:** https://tailgrids.com/llms.txt
@@ -38,6 +38,8 @@ Numbers as reported by each source on 2026-11-23; nothing is estimated.
     {"mcpServers":{"tailgrids":{"command":"npx","args":["-y","@tailgrids/mcp"]}}}
     ```
   - in-repo package: https://github.com/TailGrids/tailgrids/tree/HEAD/packages/mcp-extension (see its README for setup)
+- **Design tokens:** https://github.com/TailGrids/tailgrids/blob/HEAD/packages/cli/src/migrate/tokens.ts
+- **Agent/contributor docs in repo:** https://github.com/TailGrids/tailgrids/blob/HEAD/AGENTS.md
 
 ## Consider an alternative if
 - the project does not use (or cannot add) Tailwind CSS.
@@ -54,6 +56,7 @@ Then follow the framework setup in the official getting-started guide: https://t
 ## Agent tips
 - Read https://tailgrids.com/llms.txt first. It indexes the official docs in markdown.
 - Connect the MCP server listed above before writing code, and use it to look up components and props.
+- Design tokens live in the repo (e.g. `packages/cli/src/migrate/tokens.ts`). Map brand colours and type onto these rather than hard-coding values.
 - Use the system's own layout, form and feedback components before adding third-party UI libraries.
 
 ## Build checklist (any system)
@@ -72,10 +75,10 @@ Then follow the framework setup in the official getting-started guide: https://t
 | Official MCP server (agent can query components/docs live) | 20/20 |
 | llms.txt on the docs site | 15/15 |
 | llms-full.txt (whole docs as one markdown file) | 0/5 |
-| Machine-readable design tokens in the repo | 0/15 |
+| Machine-readable design tokens in the repo | 15/15 |
 | Typed component API (TypeScript / Swift / Kotlin / Dart / C#) | 10/10 |
 | Registry / CLI install of component source (e.g. shadcn registry) | 10/10 |
-| Agent docs: skills shipped in the package, or AGENTS.md / CLAUDE.md / cursor rules in the repo | 0/5 |
+| Agent docs: skills shipped in the package, or AGENTS.md / CLAUDE.md / cursor rules in the repo | 5/5 |
 | Storybook / live, inspectable examples | 0/5 |
 | Figma Code Connect (design ↔ code mapping) | 0/5 |
 | Accessibility guidance shipped with the source | 5/5 |
@@ -83,4 +86,4 @@ Then follow the framework setup in the official getting-started guide: https://t
 
 Quality gate: activity **active**; traction via stars.
 
-_Data refreshed 2026-11-23. Agent-readable source: https://designrr.vercel.app/systems/tailgrids.md_
+_Data refreshed 2026-11-30. Agent-readable source: https://designrr.vercel.app/systems/tailgrids.md_

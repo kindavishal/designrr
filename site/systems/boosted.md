@@ -16,25 +16,25 @@
 | Dark mode / RTL | yes / yes |
 | Package size (unpacked) | 12.3k KB |
 | License | MIT |
-| Last activity | 2026-11-19 |
+| Last activity | 2026-11-27 |
 | Docs | https://boosted.orange.com |
 | Source | https://github.com/Orange-OpenSource/Orange-Boosted-Bootstrap |
 
 ## Public usage & feedback
-Numbers as reported by each source on 2026-11-23; nothing is estimated.
+Numbers as reported by each source on 2026-11-30; nothing is estimated.
 
 | Signal | Value | Source |
 |---|---|---|
 | GitHub stars | 227 | GitHub API (Orange-OpenSource/Orange-Boosted-Bootstrap) |
 | GitHub forks | 62 | GitHub API |
-| Contributors (incl. anonymous) | 40 | GitHub API |
-| Issues closed / open | 1.1k / 131 (89% closed) | GitHub API |
-| npm weekly downloads | 9.2k | npm (`boosted` 5.3.8) |
+| Contributors (incl. anonymous) | 41 | GitHub API |
+| Issues closed / open | 1.1k / 132 (89% closed) | GitHub API |
+| npm weekly downloads | 9.8k | npm (`boosted` 5.3.8) |
 
 ## AI resources (use these first)
 - llms.txt: not published
 - MCP server: none found
-- **Design tokens:** https://github.com/Orange-OpenSource/Orange-Boosted-Bootstrap/blob/HEAD/packages/sosh/scss/tokens/_raw.scss
+- **Design tokens:** https://github.com/Orange-OpenSource/Orange-Boosted-Bootstrap/blob/HEAD/libs/web/packages/sosh/scss/tokens/_raw.scss
 - **Agent/contributor docs in repo:** https://github.com/Orange-OpenSource/Orange-Boosted-Bootstrap/blob/HEAD/.github/copilot-instructions.md
 
 ## Consider an alternative if
@@ -55,7 +55,7 @@ npm install boosted
 Then follow the framework setup in the official getting-started guide: https://boosted.orange.com
 
 ## Agent tips
-- Design tokens live in the repo (e.g. `packages/sosh/scss/tokens/_raw.scss`). Map brand colours and type onto these rather than hard-coding values.
+- Design tokens live in the repo (e.g. `libs/web/packages/sosh/scss/tokens/_raw.scss`). Map brand colours and type onto these rather than hard-coding values.
 - Use the system's own layout, form and feedback components before adding third-party UI libraries.
 
 ## Build checklist (any system)
@@ -85,4 +85,4 @@ Then follow the framework setup in the official getting-started guide: https://b
 
 Quality gate: activity **active**; traction via npm, orgBacked.
 
-_Data refreshed 2026-11-23. Agent-readable source: https://designrr.vercel.app/systems/boosted.md_
+_Data refreshed 2026-11-30. Agent-readable source: https://designrr.vercel.app/systems/boosted.md_

@@ -15,21 +15,21 @@
 | Dark mode / RTL | yes / yes |
 | Package size (unpacked) | 209 KB |
 | License | MIT |
-| Last activity | 2026-11-23 |
+| Last activity | 2026-11-30 |
 | Docs | https://ui.shadcn.com |
 | Source | https://github.com/shadcn-ui/ui |
 | Same family | [shadcn-svelte](shadcn-svelte.md), [shadcn-vue](shadcn-vue.md), [Spartan (shadcn for Angular)](spartan.md), [Zard UI (shadcn for Angular)](zardui.md), [shadcn_ui (Flutter)](shadcn-flutter-ui.md), [React Native Reusables](rn-reusables.md) |
 
 ## Public usage & feedback
-Numbers as reported by each source on 2026-11-23; nothing is estimated.
+Numbers as reported by each source on 2026-11-30; nothing is estimated.
 
 | Signal | Value | Source |
 |---|---|---|
-| GitHub stars | 128.8k | GitHub API (shadcn-ui/ui) |
+| GitHub stars | 129.5k | GitHub API (shadcn-ui/ui) |
 | GitHub forks | 11.4k | GitHub API |
 | Contributors (incl. anonymous) | 651 | GitHub API |
-| Issues closed / open | 3.6k / 753 (83% closed) | GitHub API |
-| npm weekly downloads | 19.2M | npm (`shadcn` 4.23.0) |
+| Issues closed / open | 3.6k / 737 (83% closed) | GitHub API |
+| npm weekly downloads | 16.8M | npm (`shadcn` 4.23.1) |
 
 ## AI resources (use these first)
 - **llms.txt:** https://ui.shadcn.com/llms.txt
@@ -46,7 +46,7 @@ Numbers as reported by each source on 2026-11-23; nothing is estimated.
 - the project does not use (or cannot add) Tailwind CSS.
 - you need a no-build page (plain HTML from a CDN). This needs a bundler.
 
-_Hand-written guide for v4, checked against https://ui.shadcn.com/docs/cli.md on 2026-11-05; latest release 4.23.0._
+_Hand-written guide for v4, checked against https://ui.shadcn.com/docs/cli.md on 2026-11-05; latest release 4.23.1._
 
 ## Install
 New project (scaffolds the app and shadcn/ui together):
@@ -99,4 +99,4 @@ Components are copied into your repo (`components/ui/*`), so you own and edit th
 
 Quality gate: activity **active**; traction via stars, npm, orgBacked.
 
-_Data refreshed 2026-11-23. Agent-readable source: https://designrr.vercel.app/systems/shadcn-ui.md_
+_Data refreshed 2026-11-30. Agent-readable source: https://designrr.vercel.app/systems/shadcn-ui.md_

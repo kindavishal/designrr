@@ -13,22 +13,22 @@
 | Install | CLI copies component source into your repo (requires: bundler) |
 | Good for | saas, startup-mvp, dashboard |
 | Dark mode / RTL | yes / yes |
-| Package size (unpacked) | 103 KB |
+| Package size (unpacked) | 86 KB |
 | License | MIT |
-| Last activity | 2026-11-21 |
+| Last activity | 2026-11-24 |
 | Docs | https://saas-ui.dev |
 | Source | https://github.com/saas-js/saas-ui |
 
 ## Public usage & feedback
-Numbers as reported by each source on 2026-11-23; nothing is estimated.
+Numbers as reported by each source on 2026-11-30; nothing is estimated.
 
 | Signal | Value | Source |
 |---|---|---|
 | GitHub stars | 1.7k | GitHub API (saas-js/saas-ui) |
-| GitHub forks | 170 | GitHub API |
-| Contributors (incl. anonymous) | 39 | GitHub API |
+| GitHub forks | 169 | GitHub API |
+| Contributors (incl. anonymous) | 40 | GitHub API |
 | Issues closed / open | 173 / 1 (99% closed) | GitHub API |
-| npm weekly downloads | 8.6k | npm (`@saas-ui/react` 2.11.4) |
+| npm weekly downloads | 8.1k | npm (`@saas-ui/react` 3.0.0) |
 
 ## AI resources (use these first)
 - **llms.txt:** https://saas-ui.dev/llms.txt
@@ -81,4 +81,4 @@ Then follow the framework setup in the official getting-started guide: https://s
 
 Quality gate: activity **active**; traction via stars, npm.
 
-_Data refreshed 2026-11-23. Agent-readable source: https://designrr.vercel.app/systems/saas-ui.md_
+_Data refreshed 2026-11-30. Agent-readable source: https://designrr.vercel.app/systems/saas-ui.md_

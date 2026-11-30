@@ -20,7 +20,7 @@
 | Source | https://github.com/vtex/shoreline |
 
 ## Public usage & feedback
-Numbers as reported by each source on 2026-11-23; nothing is estimated.
+Numbers as reported by each source on 2026-11-30; nothing is estimated.
 
 | Signal | Value | Source |
 |---|---|---|
@@ -79,4 +79,4 @@ Then follow the framework setup in the official getting-started guide: https://s
 
 Quality gate: activity **active**; traction via orgBacked.
 
-_Data refreshed 2026-11-23. Agent-readable source: https://designrr.vercel.app/systems/shoreline.md_
+_Data refreshed 2026-11-30. Agent-readable source: https://designrr.vercel.app/systems/shoreline.md_

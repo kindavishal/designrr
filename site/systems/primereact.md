@@ -15,21 +15,21 @@
 | Dark mode / RTL | yes / not detected |
 | Package size (unpacked) | 1.4k KB |
 | License | MIT |
-| Last activity | 2026-11-11 |
+| Last activity | 2026-11-27 |
 | Docs | https://primereact.org |
 | Source | https://github.com/primefaces/primereact |
 | Same family | [PrimeVue](primevue.md), [PrimeNG](primeng.md) |
 
 ## Public usage & feedback
-Numbers as reported by each source on 2026-11-23; nothing is estimated.
+Numbers as reported by each source on 2026-11-30; nothing is estimated.
 
 | Signal | Value | Source |
 |---|---|---|
 | GitHub stars | 8.3k | GitHub API (primefaces/primereact) |
 | GitHub forks | 1.2k | GitHub API |
 | Contributors (incl. anonymous) | 374 | GitHub API |
-| Issues closed / open | 5.4k / 282 (95% closed) | GitHub API |
-| npm weekly downloads | 426.3k | npm (`primereact` 11.2.3) |
+| Issues closed / open | 5.4k / 279 (95% closed) | GitHub API |
+| npm weekly downloads | 381.9k | npm (`primereact` 11.2.4) |
 
 ## AI resources (use these first)
 - **llms.txt:** https://primereact.org/llms.txt
@@ -78,4 +78,4 @@ Then follow the framework setup in the official getting-started guide: https://p
 
 Quality gate: activity **active**; traction via stars, npm, orgBacked. Notes: AI-readiness 40 < 45.
 
-_Data refreshed 2026-11-23. Agent-readable source: https://designrr.vercel.app/systems/primereact.md_
+_Data refreshed 2026-11-30. Agent-readable source: https://designrr.vercel.app/systems/primereact.md_

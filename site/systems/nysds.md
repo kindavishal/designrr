@@ -13,22 +13,22 @@
 | Install | CDN link or npm; no build step needed |
 | Good for | government, public-service |
 | Dark mode / RTL | not detected / not detected |
-| Package size (unpacked) | 8.5k KB |
+| Package size (unpacked) | 8.7k KB |
 | License | NOASSERTION |
-| Last activity | 2026-11-13 |
+| Last activity | 2026-11-27 |
 | Docs | https://designsystem.ny.gov |
 | Source | https://github.com/ITS-HCD/nysds |
 
 ## Public usage & feedback
-Numbers as reported by each source on 2026-11-23; nothing is estimated.
+Numbers as reported by each source on 2026-11-30; nothing is estimated.
 
 | Signal | Value | Source |
 |---|---|---|
 | GitHub stars | 56 | GitHub API (ITS-HCD/nysds) |
-| GitHub forks | 7 | GitHub API |
+| GitHub forks | 8 | GitHub API |
 | Contributors (incl. anonymous) | 10 | GitHub API |
-| Issues closed / open | 940 / 103 (90% closed) | GitHub API |
-| npm weekly downloads | 493 | npm (`@nysds/components` 1.23.2) |
+| Issues closed / open | 945 / 104 (90% closed) | GitHub API |
+| npm weekly downloads | 712 | npm (`@nysds/components` 1.24.0) |
 
 ## AI resources (use these first)
 - **llms.txt:** https://designsystem.ny.gov/llms.txt
@@ -50,7 +50,7 @@ _Generated guide (no hand-written guide yet). Prefer the official llms.txt / MCP
 ## Install
 No build step needed. From the CDN (pinned to the current release):
 ```html
-<script src="https://cdn.jsdelivr.net/npm/@nysds/components@1.23.2/dist/nysds.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/@nysds/components@1.24.0/dist/nysds.min.js"></script>
 ```
 Check the docs for the recommended files: https://designsystem.ny.gov
 ```bash
@@ -92,4 +92,4 @@ Then follow the framework setup in the official getting-started guide: https://d
 
 Quality gate: activity **active**; traction via orgBacked.
 
-_Data refreshed 2026-11-23. Agent-readable source: https://designrr.vercel.app/systems/nysds.md_
+_Data refreshed 2026-11-30. Agent-readable source: https://designrr.vercel.app/systems/nysds.md_

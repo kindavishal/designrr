@@ -13,22 +13,22 @@
 | Install | npm package with a bundler (Vite, Next.js, …) (requires: bundler) |
 | Good for | enterprise, dashboard, devtools, data-dense; shapes: app-dashboard |
 | Dark mode / RTL | yes / yes |
-| Package size (unpacked) | 8.5k KB |
+| Package size (unpacked) | 8.6k KB |
 | License | MIT |
-| Last activity | 2026-11-23 |
+| Last activity | 2026-11-27 |
 | Docs | https://gravity-ui.com |
 | Source | https://github.com/gravity-ui/uikit |
 
 ## Public usage & feedback
-Numbers as reported by each source on 2026-11-23; nothing is estimated.
+Numbers as reported by each source on 2026-11-30; nothing is estimated.
 
 | Signal | Value | Source |
 |---|---|---|
 | GitHub stars | 1.1k | GitHub API (gravity-ui/uikit) |
 | GitHub forks | 162 | GitHub API |
 | Contributors (incl. anonymous) | 233 | GitHub API |
-| Issues closed / open | 539 / 57 (90% closed) | GitHub API |
-| npm weekly downloads | 40.6k | npm (`@gravity-ui/uikit` 8.2.0) |
+| Issues closed / open | 551 / 46 (92% closed) | GitHub API |
+| npm weekly downloads | 39.8k | npm (`@gravity-ui/uikit` 8.3.0) |
 
 ## AI resources (use these first)
 - **llms.txt:** https://gravity-ui.com/llms.txt
@@ -39,7 +39,7 @@ Numbers as reported by each source on 2026-11-23; nothing is estimated.
 ## Consider an alternative if
 - you need a no-build page (plain HTML from a CDN). This needs a bundler.
 
-_Hand-written guide for v8, checked against https://github.com/gravity-ui/uikit/blob/main/docs/migration-to-v8.md on 2026-11-05; latest release 8.2.0._
+_Hand-written guide for v8, checked against https://github.com/gravity-ui/uikit/blob/main/docs/migration-to-v8.md on 2026-11-05; latest release 8.3.0._
 
 ## Install
 ```bash
@@ -93,4 +93,4 @@ Override the semantic CSS variables (`--g-color-base-brand`, `--g-color-text-bra
 
 Quality gate: activity **active**; traction via stars, npm, orgBacked.
 
-_Data refreshed 2026-11-23. Agent-readable source: https://designrr.vercel.app/systems/gravity-ui.md_
+_Data refreshed 2026-11-30. Agent-readable source: https://designrr.vercel.app/systems/gravity-ui.md_
