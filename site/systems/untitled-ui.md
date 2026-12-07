@@ -20,15 +20,15 @@
 | Source | https://github.com/untitleduico/react |
 
 ## Public usage & feedback
-Numbers as reported by each source on 2026-11-30; nothing is estimated.
+Numbers as reported by each source on 2026-12-07; nothing is estimated.
 
 | Signal | Value | Source |
 |---|---|---|
 | GitHub stars | 2.0k | GitHub API (untitleduico/react) |
-| GitHub forks | 191 | GitHub API |
+| GitHub forks | 193 | GitHub API |
 | Contributors (incl. anonymous) | 17 | GitHub API |
 | Issues closed / open | 96 / 0 (100% closed) | GitHub API |
-| npm weekly downloads | 5.3k | npm (`untitledui` 0.1.69) |
+| npm weekly downloads | 4.3k | npm (`untitledui` 0.1.69) |
 
 ## AI resources (use these first)
 - **llms.txt:** https://www.untitledui.com/llms.txt
@@ -76,6 +76,6 @@ Then follow the framework setup in the official getting-started guide: https://w
 | Accessibility guidance shipped with the source | 5/5 |
 | Dedicated documentation site | 5/5 |
 
-Quality gate: activity **active**; traction via stars, npm.
+Quality gate: activity **active**; traction via stars.
 
-_Data refreshed 2026-11-30. Agent-readable source: https://designrr.vercel.app/systems/untitled-ui.md_
+_Data refreshed 2026-12-07. Agent-readable source: https://designrr.vercel.app/systems/untitled-ui.md_

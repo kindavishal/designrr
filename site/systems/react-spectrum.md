@@ -13,22 +13,22 @@
 | Install | CLI copies component source into your repo (requires: bundler) |
 | Good for | enterprise, accessibility-critical, creative-tools, custom-brand |
 | Dark mode / RTL | yes / yes |
-| Package size (unpacked) | 6.8k KB |
+| Package size (unpacked) | 7.2k KB |
 | License | Apache-2.0 |
-| Last activity | 2026-11-25 |
+| Last activity | 2026-12-07 |
 | Docs | https://react-spectrum.adobe.com |
 | Source | https://github.com/adobe/react-spectrum |
 
 ## Public usage & feedback
-Numbers as reported by each source on 2026-11-30; nothing is estimated.
+Numbers as reported by each source on 2026-12-07; nothing is estimated.
 
 | Signal | Value | Source |
 |---|---|---|
 | GitHub stars | 16.1k | GitHub API (adobe/react-spectrum) |
 | GitHub forks | 1.7k | GitHub API |
-| Contributors (incl. anonymous) | 559 | GitHub API |
-| Issues closed / open | 3.2k / 562 (85% closed) | GitHub API |
-| npm weekly downloads | 7.7M | npm (`react-aria-components` 1.22.1) |
+| Contributors (incl. anonymous) | 561 | GitHub API |
+| Issues closed / open | 3.2k / 574 (85% closed) | GitHub API |
+| npm weekly downloads | 9.0M | npm (`react-aria-components` 1.23.0) |
 
 ## AI resources (use these first)
 - **llms.txt:** https://react-spectrum.adobe.com/llms.txt
@@ -45,7 +45,7 @@ Numbers as reported by each source on 2026-11-30; nothing is estimated.
 - you want a finished visual style out of the box. This is headless; you supply all styling.
 - you need a no-build page (plain HTML from a CDN). This needs a bundler.
 
-_Hand-written guide for v1, checked against https://react-aria.adobe.com/getting-started.md on 2026-11-05; latest release 1.22.1._
+_Hand-written guide for v1, checked against https://react-aria.adobe.com/getting-started.md on 2026-11-05; latest release 1.23.0._
 
 ## Install
 ```bash
@@ -93,4 +93,4 @@ npm install @react-spectrum/s2        # React Spectrum S2: Adobe's styled compon
 
 Quality gate: activity **active**; traction via stars, npm, orgBacked.
 
-_Data refreshed 2026-11-30. Agent-readable source: https://designrr.vercel.app/systems/react-spectrum.md_
+_Data refreshed 2026-12-07. Agent-readable source: https://designrr.vercel.app/systems/react-spectrum.md_

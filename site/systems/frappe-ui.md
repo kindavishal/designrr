@@ -13,22 +13,22 @@
 | Install | npm package, needs Tailwind CSS (requires: tailwind, bundler) |
 | Good for | erp, saas, admin |
 | Dark mode / RTL | yes / yes |
-| Package size (unpacked) | 5.0k KB |
+| Package size (unpacked) | 5.1k KB |
 | License | MIT |
-| Last activity | 2026-11-30 |
+| Last activity | 2026-12-07 |
 | Docs | https://ui.frappe.io |
 | Source | https://github.com/frappe/frappe-ui |
 
 ## Public usage & feedback
-Numbers as reported by each source on 2026-11-30; nothing is estimated.
+Numbers as reported by each source on 2026-12-07; nothing is estimated.
 
 | Signal | Value | Source |
 |---|---|---|
 | GitHub stars | 1.1k | GitHub API (frappe/frappe-ui) |
-| GitHub forks | 401 | GitHub API |
-| Contributors (incl. anonymous) | 74 | GitHub API |
-| Issues closed / open | 292 / 159 (65% closed) | GitHub API |
-| npm weekly downloads | 211.1k | npm (`frappe-ui` 1.2.0) |
+| GitHub forks | 408 | GitHub API |
+| Contributors (incl. anonymous) | 78 | GitHub API |
+| Issues closed / open | 300 / 155 (66% closed) | GitHub API |
+| npm weekly downloads | 233.3k | npm (`frappe-ui` 1.3.0) |
 
 ## AI resources (use these first)
 - **llms.txt:** https://ui.frappe.io/llms.txt
@@ -80,4 +80,4 @@ Then follow the framework setup in the official getting-started guide: https://u
 
 Quality gate: activity **active**; traction via stars, npm, orgBacked.
 
-_Data refreshed 2026-11-30. Agent-readable source: https://designrr.vercel.app/systems/frappe-ui.md_
+_Data refreshed 2026-12-07. Agent-readable source: https://designrr.vercel.app/systems/frappe-ui.md_

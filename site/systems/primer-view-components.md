@@ -15,21 +15,21 @@
 | Dark mode / RTL | yes / not detected |
 | Package size (unpacked) | 2.7k KB |
 | License | MIT |
-| Last activity | 2026-11-25 |
+| Last activity | 2026-12-04 |
 | Docs | https://primer.style/view-components |
 | Source | https://github.com/primer/view_components |
 | Same family | [Primer](primer.md), [Primer Primitives (tokens)](primer-primitives.md), [Primer CSS](primer-css.md) |
 
 ## Public usage & feedback
-Numbers as reported by each source on 2026-11-30; nothing is estimated.
+Numbers as reported by each source on 2026-12-07; nothing is estimated.
 
 | Signal | Value | Source |
 |---|---|---|
 | GitHub stars | 584 | GitHub API (primer/view_components) |
-| GitHub forks | 146 | GitHub API |
+| GitHub forks | 147 | GitHub API |
 | Contributors (incl. anonymous) | 130 | GitHub API |
-| Issues closed / open | 340 / 3 (99% closed) | GitHub API |
-| npm weekly downloads | 34.0k | npm (`@primer/view-components` 0.53.5) |
+| Issues closed / open | 341 / 2 (99% closed) | GitHub API |
+| npm weekly downloads | 61.6k | npm (`@primer/view-components` 0.53.5) |
 
 ## AI resources (use these first)
 - llms.txt: not published
@@ -83,4 +83,4 @@ Then follow the framework setup in the official getting-started guide: https://p
 
 Quality gate: activity **active**; traction via npm, orgBacked.
 
-_Data refreshed 2026-11-30. Agent-readable source: https://designrr.vercel.app/systems/primer-view-components.md_
+_Data refreshed 2026-12-07. Agent-readable source: https://designrr.vercel.app/systems/primer-view-components.md_

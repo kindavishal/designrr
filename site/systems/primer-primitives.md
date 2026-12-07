@@ -15,21 +15,21 @@
 | Dark mode / RTL | yes / not detected |
 | Package size (unpacked) | 56.2k KB |
 | License | MIT |
-| Last activity | 2026-11-02 |
+| Last activity | 2026-12-07 |
 | Docs | https://primer.style/primitives |
 | Source | https://github.com/primer/primitives |
 | Same family | [Primer](primer.md), [Primer ViewComponents](primer-view-components.md), [Primer CSS](primer-css.md) |
 
 ## Public usage & feedback
-Numbers as reported by each source on 2026-11-30; nothing is estimated.
+Numbers as reported by each source on 2026-12-07; nothing is estimated.
 
 | Signal | Value | Source |
 |---|---|---|
-| GitHub stars | 423 | GitHub API (primer/primitives) |
-| GitHub forks | 68 | GitHub API |
-| Contributors (incl. anonymous) | 41 | GitHub API |
+| GitHub stars | 424 | GitHub API (primer/primitives) |
+| GitHub forks | 69 | GitHub API |
+| Contributors (incl. anonymous) | 43 | GitHub API |
 | Issues closed / open | 44 / 1 (98% closed) | GitHub API |
-| npm weekly downloads | 132.5k | npm (`@primer/primitives` 11.10.0) |
+| npm weekly downloads | 172.6k | npm (`@primer/primitives` 11.10.0) |
 
 ## AI resources (use these first)
 - llms.txt: not published
@@ -84,4 +84,4 @@ Then follow the framework setup in the official getting-started guide: https://p
 
 Quality gate: activity **active**; traction via npm, orgBacked.
 
-_Data refreshed 2026-11-30. Agent-readable source: https://designrr.vercel.app/systems/primer-primitives.md_
+_Data refreshed 2026-12-07. Agent-readable source: https://designrr.vercel.app/systems/primer-primitives.md_

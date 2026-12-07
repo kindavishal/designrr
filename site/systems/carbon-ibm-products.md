@@ -15,21 +15,21 @@
 | Dark mode / RTL | not detected / not detected |
 | Package size (unpacked) | 21.5k KB |
 | License | Apache-2.0 |
-| Last activity | 2026-11-27 |
+| Last activity | 2026-12-02 |
 | Docs | https://ibm-products.carbondesignsystem.com |
 | Source | https://github.com/carbon-design-system/ibm-products |
 | Same family | [Carbon Design System](carbon.md), [Carbon Components Svelte](carbon-svelte.md) |
 
 ## Public usage & feedback
-Numbers as reported by each source on 2026-11-30; nothing is estimated.
+Numbers as reported by each source on 2026-12-07; nothing is estimated.
 
 | Signal | Value | Source |
 |---|---|---|
 | GitHub stars | 133 | GitHub API (carbon-design-system/ibm-products) |
-| GitHub forks | 171 | GitHub API |
+| GitHub forks | 172 | GitHub API |
 | Contributors (incl. anonymous) | 118 | GitHub API |
 | Issues closed / open | 4.3k / 309 (93% closed) | GitHub API |
-| npm weekly downloads | 30.3k | npm (`@carbon/ibm-products` 2.104.0) |
+| npm weekly downloads | 38.3k | npm (`@carbon/ibm-products` 2.104.0) |
 
 ## AI resources (use these first)
 - llms.txt: not published
@@ -79,4 +79,4 @@ Then follow the framework setup in the official getting-started guide: https://i
 
 Quality gate: activity **active**; traction via npm, orgBacked. Notes: AI-readiness 35 < 45.
 
-_Data refreshed 2026-11-30. Agent-readable source: https://designrr.vercel.app/systems/carbon-ibm-products.md_
+_Data refreshed 2026-12-07. Agent-readable source: https://designrr.vercel.app/systems/carbon-ibm-products.md_

@@ -12,24 +12,24 @@
 | Styling | css-modules |
 | Install | npm package with a bundler (Vite, Next.js, …) (requires: bundler) |
 | Good for | devtools, saas, content; shapes: saas-app, content-site |
-| Dark mode / RTL | yes / yes |
+| Dark mode / RTL | yes / not detected |
 | Package size (unpacked) | 4.0k KB |
 | License | MIT |
-| Last activity | 2026-11-25 |
+| Last activity | 2026-12-07 |
 | Docs | https://primer.style |
 | Source | https://github.com/primer/react |
 | Same family | [Primer Primitives (tokens)](primer-primitives.md), [Primer ViewComponents](primer-view-components.md), [Primer CSS](primer-css.md) |
 
 ## Public usage & feedback
-Numbers as reported by each source on 2026-11-30; nothing is estimated.
+Numbers as reported by each source on 2026-12-07; nothing is estimated.
 
 | Signal | Value | Source |
 |---|---|---|
 | GitHub stars | 3.9k | GitHub API (primer/react) |
-| GitHub forks | 736 | GitHub API |
+| GitHub forks | 740 | GitHub API |
 | Contributors (incl. anonymous) | 261 | GitHub API |
-| Issues closed / open | 1.3k / 43 (97% closed) | GitHub API |
-| npm weekly downloads | 88.2k | npm (`@primer/react` 38.47.0) |
+| Issues closed / open | 1.3k / 60 (96% closed) | GitHub API |
+| npm weekly downloads | 92.5k | npm (`@primer/react` 38.48.0) |
 
 ## AI resources (use these first)
 - llms.txt: not published
@@ -46,7 +46,7 @@ Numbers as reported by each source on 2026-11-30; nothing is estimated.
 ## Consider an alternative if
 - you need a no-build page (plain HTML from a CDN). This needs a bundler.
 
-_Hand-written guide for v38, checked against https://primer.style/product/getting-started/react on 2026-11-05; latest release 38.47.0._
+_Hand-written guide for v38, checked against https://primer.style/product/getting-started/react on 2026-11-05; latest release 38.48.0._
 
 ## Install
 ```bash
@@ -99,4 +99,4 @@ Primer is GitHub's identity; customise through the Primer Primitives CSS variabl
 
 Quality gate: activity **active**; traction via stars, npm, orgBacked.
 
-_Data refreshed 2026-11-30. Agent-readable source: https://designrr.vercel.app/systems/primer.md_
+_Data refreshed 2026-12-07. Agent-readable source: https://designrr.vercel.app/systems/primer.md_

@@ -8,27 +8,27 @@
 | AI-readiness | **10/100** |
 | Maintainer | UK Government (GDS) (org-backed) |
 | Platforms | web |
-| Frameworks | any, nunjucks, vanilla |
+| Frameworks | any, nunjucks |
 | Styling | css |
-| Install | CDN link or npm; no build step needed |
+| Install | npm package with a bundler (Vite, Next.js, …) (requires: bundler) |
 | Good for | government, public-service, accessibility-critical, forms; shapes: forms-flows, content-site |
 | Dark mode / RTL | not detected / not detected |
 | Package size (unpacked) | 5.9k KB |
 | License | MIT |
-| Last activity | 2026-11-27 |
+| Last activity | 2026-12-07 |
 | Docs | https://design-system.service.gov.uk |
 | Source | https://github.com/alphagov/govuk-frontend |
 
 ## Public usage & feedback
-Numbers as reported by each source on 2026-11-30; nothing is estimated.
+Numbers as reported by each source on 2026-12-07; nothing is estimated.
 
 | Signal | Value | Source |
 |---|---|---|
 | GitHub stars | 1.5k | GitHub API (alphagov/govuk-frontend) |
-| GitHub forks | 378 | GitHub API |
+| GitHub forks | 380 | GitHub API |
 | Contributors (incl. anonymous) | 109 | GitHub API |
-| Issues closed / open | 1.8k / 435 (81% closed) | GitHub API |
-| npm weekly downloads | 259.9k | npm (`govuk-frontend` 6.6.0) |
+| Issues closed / open | 1.8k / 436 (81% closed) | GitHub API |
+| npm weekly downloads | 326.6k | npm (`govuk-frontend` 6.6.0) |
 
 ## AI resources (use these first)
 - llms.txt: not published
@@ -36,6 +36,7 @@ Numbers as reported by each source on 2026-11-30; nothing is estimated.
 
 ## Consider an alternative if
 - you are building a commercial or non-government product. Government systems are designed (and sometimes licensed) for public services.
+- you need a no-build page (plain HTML from a CDN). This needs a bundler.
 - you rely on agent tooling. This system has few machine-readable resources.
 
 _Hand-written guide for v6, checked against https://frontend.design-system.service.gov.uk/import-css/ on 2026-11-05; latest release 6.6.0._
@@ -95,4 +96,4 @@ Markup: use the Nunjucks macros (`{{ govukButton({ text: "Continue" }) }}`) or c
 
 Quality gate: activity **active**; traction via stars, npm, orgBacked. Notes: AI-readiness 10 < 45.
 
-_Data refreshed 2026-11-30. Agent-readable source: https://designrr.vercel.app/systems/govuk-frontend.md_
+_Data refreshed 2026-12-07. Agent-readable source: https://designrr.vercel.app/systems/govuk-frontend.md_

@@ -15,20 +15,20 @@
 | Dark mode / RTL | not detected / yes |
 | Package size (unpacked) | 12.6k KB |
 | License | Apache-2.0 |
-| Last activity | 2026-11-30 |
+| Last activity | 2026-12-04 |
 | Docs | https://workday.github.io/canvas-kit/ |
 | Source | https://github.com/Workday/canvas-kit |
 
 ## Public usage & feedback
-Numbers as reported by each source on 2026-11-30; nothing is estimated.
+Numbers as reported by each source on 2026-12-07; nothing is estimated.
 
 | Signal | Value | Source |
 |---|---|---|
 | GitHub stars | 370 | GitHub API (Workday/canvas-kit) |
-| GitHub forks | 274 | GitHub API |
-| Contributors (incl. anonymous) | 144 | GitHub API |
-| Issues closed / open | 1.4k / 162 (90% closed) | GitHub API |
-| npm weekly downloads | 3.3k | npm (`@workday/canvas-kit-react` 16.2.22) |
+| GitHub forks | 276 | GitHub API |
+| Contributors (incl. anonymous) | 146 | GitHub API |
+| Issues closed / open | 1.4k / 202 (88% closed) | GitHub API |
+| npm weekly downloads | 14.1k | npm (`@workday/canvas-kit-react` 16.2.26) |
 
 ## AI resources (use these first)
 - llms.txt: not published
@@ -77,6 +77,6 @@ Then follow the framework setup in the official getting-started guide: https://w
 | Accessibility guidance shipped with the source | 5/5 |
 | Dedicated documentation site | 5/5 |
 
-Quality gate: activity **active**; traction via orgBacked.
+Quality gate: activity **active**; traction via npm, orgBacked.
 
-_Data refreshed 2026-11-30. Agent-readable source: https://designrr.vercel.app/systems/canvas-kit.md_
+_Data refreshed 2026-12-07. Agent-readable source: https://designrr.vercel.app/systems/canvas-kit.md_

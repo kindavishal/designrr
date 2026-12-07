@@ -15,20 +15,20 @@
 | Dark mode / RTL | yes / not detected |
 | Package size (unpacked) | 233 KB |
 | License | MIT |
-| Last activity | 2026-11-19 |
+| Last activity | 2026-12-07 |
 | Docs | https://opentiny.design/tiny-vue |
 | Source | https://github.com/opentiny/tiny-vue |
 
 ## Public usage & feedback
-Numbers as reported by each source on 2026-11-30; nothing is estimated.
+Numbers as reported by each source on 2026-12-07; nothing is estimated.
 
 | Signal | Value | Source |
 |---|---|---|
 | GitHub stars | 2.3k | GitHub API (opentiny/tiny-vue) |
 | GitHub forks | 357 | GitHub API |
-| Contributors (incl. anonymous) | 105 | GitHub API |
-| Issues closed / open | 569 / 243 (70% closed) | GitHub API |
-| npm weekly downloads | 3.4k | npm (`@opentiny/vue` 3.32.0) |
+| Contributors (incl. anonymous) | 106 | GitHub API |
+| Issues closed / open | 570 / 242 (70% closed) | GitHub API |
+| npm weekly downloads | 3.6k | npm (`@opentiny/vue` 3.32.0) |
 
 ## AI resources (use these first)
 - llms.txt: not published
@@ -78,4 +78,4 @@ Then follow the framework setup in the official getting-started guide: https://o
 
 Quality gate: activity **active**; traction via stars, orgBacked. Notes: AI-readiness 35 < 45.
 
-_Data refreshed 2026-11-30. Agent-readable source: https://designrr.vercel.app/systems/tiny-vue.md_
+_Data refreshed 2026-12-07. Agent-readable source: https://designrr.vercel.app/systems/tiny-vue.md_

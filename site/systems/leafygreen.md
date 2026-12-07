@@ -16,20 +16,20 @@
 | Dark mode / RTL | yes / yes |
 | Package size (unpacked) | 802 KB |
 | License | Apache-2.0 |
-| Last activity | 2026-10-15 |
+| Last activity | 2026-12-03 |
 | Docs | https://www.mongodb.design |
 | Source | https://github.com/mongodb/leafygreen-ui |
 
 ## Public usage & feedback
-Numbers as reported by each source on 2026-11-30; nothing is estimated.
+Numbers as reported by each source on 2026-12-07; nothing is estimated.
 
 | Signal | Value | Source |
 |---|---|---|
 | GitHub stars | 275 | GitHub API (mongodb/leafygreen-ui) |
 | GitHub forks | 85 | GitHub API |
-| Contributors (incl. anonymous) | 56 | GitHub API |
+| Contributors (incl. anonymous) | 57 | GitHub API |
 | Issues closed / open | 0 / 0 | GitHub API |
-| npm weekly downloads | 69.0k | npm (`@leafygreen-ui/button` 25.2.2) |
+| npm weekly downloads | 85.0k | npm (`@leafygreen-ui/button` 25.2.2) |
 
 ## AI resources (use these first)
 - llms.txt: not published
@@ -83,4 +83,4 @@ Then follow the framework setup in the official getting-started guide: https://w
 
 Quality gate: activity **active**; traction via npm, orgBacked.
 
-_Data refreshed 2026-11-30. Agent-readable source: https://designrr.vercel.app/systems/leafygreen.md_
+_Data refreshed 2026-12-07. Agent-readable source: https://designrr.vercel.app/systems/leafygreen.md_

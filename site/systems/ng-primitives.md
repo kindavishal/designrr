@@ -15,20 +15,20 @@
 | Dark mode / RTL | yes / not detected |
 | Package size (unpacked) | 4.8k KB |
 | License | Apache-2.0 |
-| Last activity | 2026-11-19 |
+| Last activity | 2026-12-07 |
 | Docs | https://angularprimitives.com |
 | Source | https://github.com/ng-primitives/ng-primitives |
 
 ## Public usage & feedback
-Numbers as reported by each source on 2026-11-30; nothing is estimated.
+Numbers as reported by each source on 2026-12-07; nothing is estimated.
 
 | Signal | Value | Source |
 |---|---|---|
-| GitHub stars | 620 | GitHub API (ng-primitives/ng-primitives) |
-| GitHub forks | 84 | GitHub API |
-| Contributors (incl. anonymous) | 59 | GitHub API |
-| Issues closed / open | 319 / 64 (83% closed) | GitHub API |
-| npm weekly downloads | 46.0k | npm (`ng-primitives` 0.132.0) |
+| GitHub stars | 622 | GitHub API (ng-primitives/ng-primitives) |
+| GitHub forks | 85 | GitHub API |
+| Contributors (incl. anonymous) | 60 | GitHub API |
+| Issues closed / open | 332 / 61 (84% closed) | GitHub API |
+| npm weekly downloads | 81.4k | npm (`ng-primitives` 0.132.0) |
 
 ## AI resources (use these first)
 - llms.txt: not published
@@ -81,4 +81,4 @@ Then follow the framework setup in the official getting-started guide: https://a
 
 Quality gate: activity **active**; traction via npm.
 
-_Data refreshed 2026-11-30. Agent-readable source: https://designrr.vercel.app/systems/ng-primitives.md_
+_Data refreshed 2026-12-07. Agent-readable source: https://designrr.vercel.app/systems/ng-primitives.md_

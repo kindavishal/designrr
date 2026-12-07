@@ -21,7 +21,7 @@
 | Same family | [HeroUI (formerly NextUI)](heroui.md) |
 
 ## Public usage & feedback
-Numbers as reported by each source on 2026-11-30; nothing is estimated.
+Numbers as reported by each source on 2026-12-07; nothing is estimated.
 
 | Signal | Value | Source |
 |---|---|---|
@@ -29,7 +29,7 @@ Numbers as reported by each source on 2026-11-30; nothing is estimated.
 | GitHub forks | 157 | GitHub API |
 | Contributors (incl. anonymous) | 35 | GitHub API |
 | Issues closed / open | 140 / 5 (97% closed) | GitHub API |
-| npm weekly downloads | 480.6k | npm (`heroui-native` 1.1.1) |
+| npm weekly downloads | 450.3k | npm (`heroui-native` 1.1.1) |
 
 ## AI resources (use these first)
 - **llms.txt:** https://www.heroui.com/llms.txt
@@ -80,4 +80,4 @@ Then follow the framework setup in the official getting-started guide: https://w
 
 Quality gate: activity **active**; traction via stars, npm.
 
-_Data refreshed 2026-11-30. Agent-readable source: https://designrr.vercel.app/systems/heroui-native.md_
+_Data refreshed 2026-12-07. Agent-readable source: https://designrr.vercel.app/systems/heroui-native.md_

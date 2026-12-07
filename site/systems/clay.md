@@ -15,20 +15,20 @@
 | Dark mode / RTL | not detected / yes |
 | Package size (unpacked) | 690 KB |
 | License | NOASSERTION |
-| Last activity | 2026-11-28 |
+| Last activity | 2026-12-05 |
 | Docs | https://clayui.com |
 | Source | https://github.com/liferay/clay |
 
 ## Public usage & feedback
-Numbers as reported by each source on 2026-11-30; nothing is estimated.
+Numbers as reported by each source on 2026-12-07; nothing is estimated.
 
 | Signal | Value | Source |
 |---|---|---|
 | GitHub stars | 246 | GitHub API (liferay/clay) |
-| GitHub forks | 533 | GitHub API |
+| GitHub forks | 534 | GitHub API |
 | Contributors (incl. anonymous) | 94 | GitHub API |
 | Issues closed / open | 2.2k / 63 (97% closed) | GitHub API |
-| npm weekly downloads | 8.8k | npm (`@clayui/core` 3.167.0) |
+| npm weekly downloads | 6.4k | npm (`@clayui/core` 3.167.0) |
 
 ## AI resources (use these first)
 - llms.txt: not published
@@ -76,4 +76,4 @@ Then follow the framework setup in the official getting-started guide: https://c
 
 Quality gate: activity **active**; traction via npm, orgBacked. Notes: AI-readiness 25 < 45.
 
-_Data refreshed 2026-11-30. Agent-readable source: https://designrr.vercel.app/systems/clay.md_
+_Data refreshed 2026-12-07. Agent-readable source: https://designrr.vercel.app/systems/clay.md_

@@ -20,15 +20,15 @@
 | Source | https://github.com/saadeghi/daisyui |
 
 ## Public usage & feedback
-Numbers as reported by each source on 2026-11-30; nothing is estimated.
+Numbers as reported by each source on 2026-12-07; nothing is estimated.
 
 | Signal | Value | Source |
 |---|---|---|
 | GitHub stars | 43.1k | GitHub API (saadeghi/daisyui) |
 | GitHub forks | 1.7k | GitHub API |
 | Contributors (incl. anonymous) | 317 | GitHub API |
-| Issues closed / open | 2.2k / 27 (99% closed) | GitHub API |
-| npm weekly downloads | 1.4M | npm (`daisyui` 5.8.3) |
+| Issues closed / open | 2.2k / 28 (99% closed) | GitHub API |
+| npm weekly downloads | 1.5M | npm (`daisyui` 5.8.3) |
 
 ## AI resources (use these first)
 - **llms.txt:** https://daisyui.com/llms.txt
@@ -105,4 +105,4 @@ The theme generator on daisyui.com produces these blocks.
 
 Quality gate: activity **active**; traction via stars, npm.
 
-_Data refreshed 2026-11-30. Agent-readable source: https://designrr.vercel.app/systems/daisyui.md_
+_Data refreshed 2026-12-07. Agent-readable source: https://designrr.vercel.app/systems/daisyui.md_

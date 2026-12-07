@@ -20,15 +20,15 @@
 | Source | https://github.com/jgthms/bulma |
 
 ## Public usage & feedback
-Numbers as reported by each source on 2026-11-30; nothing is estimated.
+Numbers as reported by each source on 2026-12-07; nothing is estimated.
 
 | Signal | Value | Source |
 |---|---|---|
 | GitHub stars | 50.0k | GitHub API (jgthms/bulma) |
-| GitHub forks | 3.9k | GitHub API |
+| GitHub forks | 3.8k | GitHub API |
 | Contributors (incl. anonymous) | 431 | GitHub API |
 | Issues closed / open | 2.4k / 343 (88% closed) | GitHub API |
-| npm weekly downloads | 504.3k | npm (`bulma` 1.0.4) |
+| npm weekly downloads | 605.8k | npm (`bulma` 1.0.4) |
 
 ## AI resources (use these first)
 - llms.txt: not published
@@ -80,4 +80,4 @@ Then follow the framework setup in the official getting-started guide: https://b
 
 Quality gate: activity **active**; traction via stars, npm. Notes: AI-readiness 10 < 45.
 
-_Data refreshed 2026-11-30. Agent-readable source: https://designrr.vercel.app/systems/bulma.md_
+_Data refreshed 2026-12-07. Agent-readable source: https://designrr.vercel.app/systems/bulma.md_

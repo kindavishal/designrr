@@ -12,21 +12,21 @@
 | Styling | tailwind |
 | Install | npm package, needs Tailwind CSS (requires: tailwind, bundler) |
 | Good for | saas |
-| Dark mode / RTL | not detected / yes |
+| Dark mode / RTL | yes / yes |
 | License | MIT |
-| Last activity | 2026-11-29 |
+| Last activity | 2026-12-07 |
 | Docs | https://www.diceui.com |
 | Source | https://github.com/sadmann7/diceui |
 
 ## Public usage & feedback
-Numbers as reported by each source on 2026-11-30; nothing is estimated.
+Numbers as reported by each source on 2026-12-07; nothing is estimated.
 
 | Signal | Value | Source |
 |---|---|---|
 | GitHub stars | 2.1k | GitHub API (sadmann7/diceui) |
-| GitHub forks | 90 | GitHub API |
+| GitHub forks | 91 | GitHub API |
 | Contributors (incl. anonymous) | 18 | GitHub API |
-| Issues closed / open | 45 / 25 (64% closed) | GitHub API |
+| Issues closed / open | 52 / 18 (74% closed) | GitHub API |
 
 ## AI resources (use these first)
 - **llms.txt:** https://www.diceui.com/llms.txt
@@ -74,4 +74,4 @@ See https://www.diceui.com for installation.
 
 Quality gate: activity **active**; traction via stars. Notes: AI-readiness 40 < 45.
 
-_Data refreshed 2026-11-30. Agent-readable source: https://designrr.vercel.app/systems/diceui.md_
+_Data refreshed 2026-12-07. Agent-readable source: https://designrr.vercel.app/systems/diceui.md_

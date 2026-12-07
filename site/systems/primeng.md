@@ -15,13 +15,13 @@
 | Dark mode / RTL | yes / yes |
 | Package size (unpacked) | 6.6k KB |
 | License | NOASSERTION |
-| Last activity | 2026-11-27 |
+| Last activity | 2026-12-03 |
 | Docs | https://primeng.org |
 | Source | https://github.com/primefaces/primeng |
 | Same family | [PrimeVue](primevue.md), [PrimeReact](primereact.md) |
 
 ## Public usage & feedback
-Numbers as reported by each source on 2026-11-30; nothing is estimated.
+Numbers as reported by each source on 2026-12-07; nothing is estimated.
 
 | Signal | Value | Source |
 |---|---|---|
@@ -29,7 +29,7 @@ Numbers as reported by each source on 2026-11-30; nothing is estimated.
 | GitHub forks | 5.0k | GitHub API |
 | Contributors (incl. anonymous) | 979 | GitHub API |
 | Issues closed / open | 14.3k / 935 (94% closed) | GitHub API |
-| npm weekly downloads | 894.6k | npm (`primeng` 22.1.6) |
+| npm weekly downloads | 982.9k | npm (`primeng` 22.1.6) |
 
 ## AI resources (use these first)
 - **llms.txt:** https://primeng.org/llms/llms.txt
@@ -85,4 +85,4 @@ Then follow the framework setup in the official getting-started guide: https://p
 
 Quality gate: activity **active**; traction via stars, npm, orgBacked.
 
-_Data refreshed 2026-11-30. Agent-readable source: https://designrr.vercel.app/systems/primeng.md_
+_Data refreshed 2026-12-07. Agent-readable source: https://designrr.vercel.app/systems/primeng.md_

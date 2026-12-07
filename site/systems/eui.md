@@ -13,22 +13,22 @@
 | Install | npm package with a bundler (Vite, Next.js, …) (requires: bundler) |
 | Good for | dashboard, data-dense, analytics, devtools; shapes: app-dashboard |
 | Dark mode / RTL | yes / yes |
-| Package size (unpacked) | 44.4k KB |
+| Package size (unpacked) | 44.5k KB |
 | License | NOASSERTION |
-| Last activity | 2026-11-30 |
+| Last activity | 2026-12-04 |
 | Docs | https://eui.elastic.co |
 | Source | https://github.com/elastic/eui |
 
 ## Public usage & feedback
-Numbers as reported by each source on 2026-11-30; nothing is estimated.
+Numbers as reported by each source on 2026-12-07; nothing is estimated.
 
 | Signal | Value | Source |
 |---|---|---|
 | GitHub stars | 6.4k | GitHub API (elastic/eui) |
-| GitHub forks | 930 | GitHub API |
-| Contributors (incl. anonymous) | 332 | GitHub API |
-| Issues closed / open | 3.8k / 247 (94% closed) | GitHub API |
-| npm weekly downloads | 204.4k | npm (`@elastic/eui` 123.6.0) |
+| GitHub forks | 938 | GitHub API |
+| Contributors (incl. anonymous) | 333 | GitHub API |
+| Issues closed / open | 3.8k / 253 (94% closed) | GitHub API |
+| npm weekly downloads | 222.1k | npm (`@elastic/eui` 124.0.0) |
 
 ## AI resources (use these first)
 - llms.txt: not published
@@ -79,4 +79,4 @@ Then follow the framework setup in the official getting-started guide: https://e
 
 Quality gate: activity **active**; traction via stars, npm, orgBacked.
 
-_Data refreshed 2026-11-30. Agent-readable source: https://designrr.vercel.app/systems/eui.md_
+_Data refreshed 2026-12-07. Agent-readable source: https://designrr.vercel.app/systems/eui.md_

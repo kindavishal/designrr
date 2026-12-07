@@ -20,15 +20,15 @@
 | Source | https://github.com/system-ui/theme-ui |
 
 ## Public usage & feedback
-Numbers as reported by each source on 2026-11-30; nothing is estimated.
+Numbers as reported by each source on 2026-12-07; nothing is estimated.
 
 | Signal | Value | Source |
 |---|---|---|
 | GitHub stars | 5.4k | GitHub API (system-ui/theme-ui) |
-| GitHub forks | 649 | GitHub API |
+| GitHub forks | 648 | GitHub API |
 | Contributors (incl. anonymous) | 158 | GitHub API |
 | Issues closed / open | 621 / 45 (93% closed) | GitHub API |
-| npm weekly downloads | 74.6k | npm (`theme-ui` 0.17.4) |
+| npm weekly downloads | 78.3k | npm (`theme-ui` 0.17.4) |
 
 ## AI resources (use these first)
 - llms.txt: not published
@@ -77,4 +77,4 @@ Then follow the framework setup in the official getting-started guide: https://t
 
 Quality gate: activity **active**; traction via stars, npm. Notes: AI-readiness 15 < 45.
 
-_Data refreshed 2026-11-30. Agent-readable source: https://designrr.vercel.app/systems/theme-ui.md_
+_Data refreshed 2026-12-07. Agent-readable source: https://designrr.vercel.app/systems/theme-ui.md_

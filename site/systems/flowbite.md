@@ -13,23 +13,23 @@
 | Install | npm package, needs Tailwind CSS (requires: tailwind, bundler) |
 | Good for | marketing, startup-mvp, admin, framework-agnostic; shapes: marketing-site, app-dashboard |
 | Dark mode / RTL | yes / yes |
-| Package size (unpacked) | 5.3k KB |
+| Package size (unpacked) | 6.5k KB |
 | License | MIT |
-| Last activity | 2026-06-27 |
+| Last activity | 2026-12-05 |
 | Docs | https://flowbite.com |
 | Source | https://github.com/themesberg/flowbite |
 | Same family | [Flowbite Svelte](flowbite-svelte.md), [Flowbite React](flowbite-react.md) |
 
 ## Public usage & feedback
-Numbers as reported by each source on 2026-11-30; nothing is estimated.
+Numbers as reported by each source on 2026-12-07; nothing is estimated.
 
 | Signal | Value | Source |
 |---|---|---|
 | GitHub stars | 9.4k | GitHub API (themesberg/flowbite) |
-| GitHub forks | 871 | GitHub API |
+| GitHub forks | 874 | GitHub API |
 | Contributors (incl. anonymous) | 100 | GitHub API |
 | Issues closed / open | 450 / 216 (68% closed) | GitHub API |
-| npm weekly downloads | 753.5k | npm (`flowbite` 4.0.2) |
+| npm weekly downloads | 884.8k | npm (`flowbite` 5.0.0) |
 
 ## AI resources (use these first)
 - llms.txt: not published
@@ -83,4 +83,4 @@ Then follow the framework setup in the official getting-started guide: https://f
 
 Quality gate: activity **active**; traction via stars, npm. Notes: AI-readiness 40 < 45.
 
-_Data refreshed 2026-11-30. Agent-readable source: https://designrr.vercel.app/systems/flowbite.md_
+_Data refreshed 2026-12-07. Agent-readable source: https://designrr.vercel.app/systems/flowbite.md_

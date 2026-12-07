@@ -15,13 +15,13 @@
 | Dark mode / RTL | yes / yes |
 | Package size (unpacked) | 7.7k KB |
 | License | Apache-2.0 |
-| Last activity | 2026-11-25 |
+| Last activity | 2026-12-03 |
 | Docs | https://material-web.dev |
 | Source | https://github.com/material-components/material-web |
 | Same family | [Flutter Material 3](flutter-material.md), [Material Design 3 for Android (Compose)](material-android.md), [Angular Material](angular-material.md) |
 
 ## Public usage & feedback
-Numbers as reported by each source on 2026-11-30; nothing is estimated.
+Numbers as reported by each source on 2026-12-07; nothing is estimated.
 
 | Signal | Value | Source |
 |---|---|---|
@@ -29,7 +29,7 @@ Numbers as reported by each source on 2026-11-30; nothing is estimated.
 | GitHub forks | 1.2k | GitHub API |
 | Contributors (incl. anonymous) | 149 | GitHub API |
 | Issues closed / open | 1.3k / 126 (91% closed) | GitHub API |
-| npm weekly downloads | 134.3k | npm (`@material/web` 2.5.0) |
+| npm weekly downloads | 161.9k | npm (`@material/web` 2.5.0) |
 
 ## AI resources (use these first)
 - llms.txt: not published
@@ -79,4 +79,4 @@ Then follow the framework setup in the official getting-started guide: https://m
 
 Quality gate: activity **active**; traction via stars, npm, orgBacked. Notes: AI-readiness 30 < 45.
 
-_Data refreshed 2026-11-30. Agent-readable source: https://designrr.vercel.app/systems/material-web.md_
+_Data refreshed 2026-12-07. Agent-readable source: https://designrr.vercel.app/systems/material-web.md_

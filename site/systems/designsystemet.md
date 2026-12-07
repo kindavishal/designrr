@@ -15,20 +15,20 @@
 | Dark mode / RTL | yes / not detected |
 | Package size (unpacked) | 776 KB |
 | License | MIT |
-| Last activity | 2026-11-30 |
+| Last activity | 2026-12-07 |
 | Docs | https://designsystemet.no |
 | Source | https://github.com/digdir/designsystemet |
 
 ## Public usage & feedback
-Numbers as reported by each source on 2026-11-30; nothing is estimated.
+Numbers as reported by each source on 2026-12-07; nothing is estimated.
 
 | Signal | Value | Source |
 |---|---|---|
-| GitHub stars | 221 | GitHub API (digdir/designsystemet) |
+| GitHub stars | 222 | GitHub API (digdir/designsystemet) |
 | GitHub forks | 62 | GitHub API |
-| Contributors (incl. anonymous) | 51 | GitHub API |
-| Issues closed / open | 2.2k / 102 (96% closed) | GitHub API |
-| npm weekly downloads | 24.1k | npm (`@digdir/designsystemet-react` 1.24.1) |
+| Contributors (incl. anonymous) | 52 | GitHub API |
+| Issues closed / open | 2.3k / 99 (96% closed) | GitHub API |
+| npm weekly downloads | 27.7k | npm (`@digdir/designsystemet-react` 1.25.0) |
 
 ## AI resources (use these first)
 - **llms.txt:** https://designsystemet.no/llms.txt
@@ -81,4 +81,4 @@ Then follow the framework setup in the official getting-started guide: https://d
 
 Quality gate: activity **active**; traction via npm, orgBacked.
 
-_Data refreshed 2026-11-30. Agent-readable source: https://designrr.vercel.app/systems/designsystemet.md_
+_Data refreshed 2026-12-07. Agent-readable source: https://designrr.vercel.app/systems/designsystemet.md_

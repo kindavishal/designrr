@@ -14,14 +14,14 @@
 | Install | CDN link or npm; no build step needed |
 | Good for | travel, booking, consumer |
 | Dark mode / RTL | not detected / not detected |
-| Package size (unpacked) | 756 KB |
+| Package size (unpacked) | 762 KB |
 | License | Apache-2.0 |
-| Last activity | 2026-11-03 |
+| Last activity | 2026-12-03 |
 | Docs | https://auro.alaskaair.com |
 | Source | https://github.com/AlaskaAirlines/auro-button |
 
 ## Public usage & feedback
-Numbers as reported by each source on 2026-11-30; nothing is estimated.
+Numbers as reported by each source on 2026-12-07; nothing is estimated.
 
 | Signal | Value | Source |
 |---|---|---|
@@ -29,7 +29,7 @@ Numbers as reported by each source on 2026-11-30; nothing is estimated.
 | GitHub forks | 12 | GitHub API |
 | Contributors (incl. anonymous) | 23 | GitHub API |
 | Issues closed / open | 165 / 10 (94% closed) | GitHub API |
-| npm weekly downloads | 3.3k | npm (`@aurodesignsystem/auro-button` 13.0.3) |
+| npm weekly downloads | 6.5k | npm (`@aurodesignsystem/auro-button` 13.0.4) |
 
 ## AI resources (use these first)
 - **llms.txt:** https://auro.alaskaair.com/llms.txt
@@ -43,7 +43,7 @@ _Generated guide (no hand-written guide yet). Prefer the official llms.txt / MCP
 ## Install
 No build step needed. From the CDN (pinned to the current release):
 ```html
-<script src="https://cdn.jsdelivr.net/npm/@aurodesignsystem/auro-button@13.0.3/dist/registered.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/@aurodesignsystem/auro-button@13.0.4/dist/registered.min.js"></script>
 ```
 Check the docs for the recommended files: https://auro.alaskaair.com
 ```bash
@@ -81,6 +81,6 @@ Then follow the framework setup in the official getting-started guide: https://a
 | Accessibility guidance shipped with the source | 5/5 |
 | Dedicated documentation site | 5/5 |
 
-Quality gate: activity **active**; traction via orgBacked. Notes: AI-readiness 35 < 45.
+Quality gate: activity **active**; traction via npm, orgBacked. Notes: AI-readiness 35 < 45.
 
-_Data refreshed 2026-11-30. Agent-readable source: https://designrr.vercel.app/systems/auro.md_
+_Data refreshed 2026-12-07. Agent-readable source: https://designrr.vercel.app/systems/auro.md_

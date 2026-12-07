@@ -15,20 +15,20 @@
 | Dark mode / RTL | yes / not detected |
 | Package size (unpacked) | 1.4k KB |
 | License | MIT |
-| Last activity | 2026-09-02 |
+| Last activity | 2026-12-01 |
 | Docs | https://gluestack.io |
 | Source | https://github.com/gluestack/gluestack-ui |
 
 ## Public usage & feedback
-Numbers as reported by each source on 2026-11-30; nothing is estimated.
+Numbers as reported by each source on 2026-12-07; nothing is estimated.
 
 | Signal | Value | Source |
 |---|---|---|
 | GitHub stars | 5.4k | GitHub API (gluestack/gluestack-ui) |
 | GitHub forks | 239 | GitHub API |
 | Contributors (incl. anonymous) | 92 | GitHub API |
-| Issues closed / open | 677 / 13 (98% closed) | GitHub API |
-| npm weekly downloads | 152.6k | npm (`@gluestack-ui/core` 5.0.15) |
+| Issues closed / open | 677 / 14 (98% closed) | GitHub API |
+| npm weekly downloads | 161.2k | npm (`@gluestack-ui/core` 5.0.16) |
 
 ## AI resources (use these first)
 - **llms.txt:** https://gluestack.io/llms.txt
@@ -41,7 +41,7 @@ Numbers as reported by each source on 2026-11-30; nothing is estimated.
 - the project does not use (or cannot add) Tailwind CSS.
 - you need a no-build page (plain HTML from a CDN). This needs a bundler.
 
-_Hand-written guide for v5, checked against https://gluestack.io/llms-full.txt on 2026-11-05; latest release 5.0.15._
+_Hand-written guide for v5, checked against https://gluestack.io/llms-full.txt on 2026-11-05; latest release 5.0.16._
 
 ## Install
 ```bash
@@ -91,4 +91,4 @@ v5 has no `tailwind.config.js`: theme tokens are shadcn-style semantic variables
 
 Quality gate: activity **active**; traction via stars, npm, orgBacked.
 
-_Data refreshed 2026-11-30. Agent-readable source: https://designrr.vercel.app/systems/gluestack-ui.md_
+_Data refreshed 2026-12-07. Agent-readable source: https://designrr.vercel.app/systems/gluestack-ui.md_

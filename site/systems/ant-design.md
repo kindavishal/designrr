@@ -13,23 +13,23 @@
 | Install | npm package with a bundler (Vite, Next.js, …) (requires: bundler) |
 | Good for | enterprise, admin, dashboard, data-dense, b2b; shapes: app-dashboard, forms-flows |
 | Dark mode / RTL | yes / yes |
-| Package size (unpacked) | 48.3k KB |
+| Package size (unpacked) | 50.9k KB |
 | License | MIT |
-| Last activity | 2026-11-30 |
+| Last activity | 2026-12-07 |
 | Docs | https://ant.design |
 | Source | https://github.com/ant-design/ant-design |
 | Same family | [NG-ZORRO](ng-zorro.md), [Ant Design Vue](ant-design-vue.md), [Ant Design Pro Components](pro-components.md), [Ant Design Mobile](ant-design-mobile.md) |
 
 ## Public usage & feedback
-Numbers as reported by each source on 2026-11-30; nothing is estimated.
+Numbers as reported by each source on 2026-12-07; nothing is estimated.
 
 | Signal | Value | Source |
 |---|---|---|
-| GitHub stars | 100.4k | GitHub API (ant-design/ant-design) |
+| GitHub stars | 100.5k | GitHub API (ant-design/ant-design) |
 | GitHub forks | 54.6k | GitHub API |
 | Contributors (incl. anonymous) | 2.8k | GitHub API |
-| Issues closed / open | 31.9k / 957 (97% closed) | GitHub API |
-| npm weekly downloads | 5.0M | npm (`antd` 6.7.2) |
+| Issues closed / open | 31.9k / 963 (97% closed) | GitHub API |
+| npm weekly downloads | 5.7M | npm (`antd` 6.7.3) |
 
 ## AI resources (use these first)
 - **llms.txt:** https://ant.design/llms.txt
@@ -45,7 +45,7 @@ Numbers as reported by each source on 2026-11-30; nothing is estimated.
 - you need a no-build page (plain HTML from a CDN). This needs a bundler.
 - you need zero-runtime styling or heavy React Server Components use. Check the docs for RSC support.
 
-_Hand-written guide for v6, checked against https://ant.design/docs/react/getting-started.md on 2026-11-05; latest release 6.7.2._
+_Hand-written guide for v6, checked against https://ant.design/docs/react/getting-started.md on 2026-11-05; latest release 6.7.3._
 
 ## Install
 ```bash
@@ -102,4 +102,4 @@ Global design tokens in `token`, per-component tokens in `components: { Button: 
 
 Quality gate: activity **active**; traction via stars, npm, orgBacked.
 
-_Data refreshed 2026-11-30. Agent-readable source: https://designrr.vercel.app/systems/ant-design.md_
+_Data refreshed 2026-12-07. Agent-readable source: https://designrr.vercel.app/systems/ant-design.md_

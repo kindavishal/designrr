@@ -14,12 +14,12 @@
 | Good for | government, public-service |
 | Dark mode / RTL | yes / not detected |
 | License | MIT |
-| Last activity | 2026-11-20 |
+| Last activity | 2026-12-03 |
 | Docs | https://argob.github.io/poncho/ |
 | Source | https://github.com/argob/poncho |
 
 ## Public usage & feedback
-Numbers as reported by each source on 2026-11-30; nothing is estimated.
+Numbers as reported by each source on 2026-12-07; nothing is estimated.
 
 | Signal | Value | Source |
 |---|---|---|
@@ -71,4 +71,4 @@ See https://argob.github.io/poncho/ for installation.
 
 Quality gate: activity **active**; traction via orgBacked. Notes: AI-readiness 5 < 45.
 
-_Data refreshed 2026-11-30. Agent-readable source: https://designrr.vercel.app/systems/poncho.md_
+_Data refreshed 2026-12-07. Agent-readable source: https://designrr.vercel.app/systems/poncho.md_

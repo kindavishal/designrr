@@ -15,12 +15,12 @@
 | Dark mode / RTL | yes / not detected |
 | Package size (unpacked) | 73.2k KB |
 | License | Apache-2.0 |
-| Last activity | 2026-11-27 |
+| Last activity | 2026-12-03 |
 | Docs | https://designsystem.ontario.ca |
 | Source | https://github.com/ongov/ontario-design-system |
 
 ## Public usage & feedback
-Numbers as reported by each source on 2026-11-30; nothing is estimated.
+Numbers as reported by each source on 2026-12-07; nothing is estimated.
 
 | Signal | Value | Source |
 |---|---|---|
@@ -28,12 +28,12 @@ Numbers as reported by each source on 2026-11-30; nothing is estimated.
 | GitHub forks | 3 | GitHub API |
 | Contributors (incl. anonymous) | 40 | GitHub API |
 | Issues closed / open | 4 / 3 (57% closed) | GitHub API |
-| npm weekly downloads | 2.6k | npm (`@ongov/ontario-design-system-component-library` 9.2.2) |
+| npm weekly downloads | 2.3k | npm (`@ongov/ontario-design-system-component-library` 9.2.2) |
 
 ## AI resources (use these first)
 - llms.txt: not published
 - MCP server: none found
-- **Design tokens:** https://github.com/ongov/ontario-design-system/blob/HEAD/packages/ontario-design-system-design-tokens/tokens
+- **Design tokens:** https://github.com/ongov/ontario-design-system/blob/HEAD/packages/ontario-design-system-design-tokens/test
 - **Agent/contributor docs in repo:** https://github.com/ongov/ontario-design-system/blob/HEAD/AGENTS.md
 
 ## Consider an alternative if
@@ -49,7 +49,7 @@ npm install @ongov/ontario-design-system-component-library
 Then follow the framework setup in the official getting-started guide: https://designsystem.ontario.ca
 
 ## Agent tips
-- Design tokens live in the repo (e.g. `packages/ontario-design-system-design-tokens/tokens`). Map brand colours and type onto these rather than hard-coding values.
+- Design tokens live in the repo (e.g. `packages/ontario-design-system-design-tokens/test`). Map brand colours and type onto these rather than hard-coding values.
 - Web components work in any framework; React 19+ supports them directly, older React may need wrappers.
 - Use the system's own layout, form and feedback components before adding third-party UI libraries.
 
@@ -80,4 +80,4 @@ Then follow the framework setup in the official getting-started guide: https://d
 
 Quality gate: activity **active**; traction via orgBacked. Notes: AI-readiness 40 < 45.
 
-_Data refreshed 2026-11-30. Agent-readable source: https://designrr.vercel.app/systems/ontario-ds.md_
+_Data refreshed 2026-12-07. Agent-readable source: https://designrr.vercel.app/systems/ontario-ds.md_

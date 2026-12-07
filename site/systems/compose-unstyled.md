@@ -19,14 +19,14 @@
 | Source | https://github.com/composablehorizons/compose-unstyled |
 
 ## Public usage & feedback
-Numbers as reported by each source on 2026-11-30; nothing is estimated.
+Numbers as reported by each source on 2026-12-07; nothing is estimated.
 
 | Signal | Value | Source |
 |---|---|---|
 | GitHub stars | 1.3k | GitHub API (composablehorizons/compose-unstyled) |
-| GitHub forks | 60 | GitHub API |
+| GitHub forks | 62 | GitHub API |
 | Contributors (incl. anonymous) | 12 | GitHub API |
-| Issues closed / open | 231 / 8 (97% closed) | GitHub API |
+| Issues closed / open | 231 / 9 (96% closed) | GitHub API |
 
 ## AI resources (use these first)
 - **llms.txt:** https://composeunstyled.com/llms.txt
@@ -75,4 +75,4 @@ See https://composeunstyled.com for installation.
 
 Quality gate: activity **active**; traction via stars.
 
-_Data refreshed 2026-11-30. Agent-readable source: https://designrr.vercel.app/systems/compose-unstyled.md_
+_Data refreshed 2026-12-07. Agent-readable source: https://designrr.vercel.app/systems/compose-unstyled.md_

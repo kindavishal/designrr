@@ -15,20 +15,20 @@
 | Dark mode / RTL | yes / not detected |
 | Package size (unpacked) | 666 KB |
 | License | MIT |
-| Last activity | 2026-11-30 |
+| Last activity | 2026-12-03 |
 | Docs | https://design-system.strapi.io |
 | Source | https://github.com/strapi/design-system |
 
 ## Public usage & feedback
-Numbers as reported by each source on 2026-11-30; nothing is estimated.
+Numbers as reported by each source on 2026-12-07; nothing is estimated.
 
 | Signal | Value | Source |
 |---|---|---|
 | GitHub stars | 542 | GitHub API (strapi/design-system) |
-| GitHub forks | 208 | GitHub API |
+| GitHub forks | 207 | GitHub API |
 | Contributors (incl. anonymous) | 87 | GitHub API |
 | Issues closed / open | 240 / 14 (94% closed) | GitHub API |
-| npm weekly downloads | 398.1k | npm (`@strapi/design-system` 2.5.0) |
+| npm weekly downloads | 397.0k | npm (`@strapi/design-system` 2.5.0) |
 
 ## AI resources (use these first)
 - llms.txt: not published
@@ -77,4 +77,4 @@ Then follow the framework setup in the official getting-started guide: https://d
 
 Quality gate: activity **active**; traction via npm, orgBacked. Notes: AI-readiness 30 < 45.
 
-_Data refreshed 2026-11-30. Agent-readable source: https://designrr.vercel.app/systems/strapi-ds.md_
+_Data refreshed 2026-12-07. Agent-readable source: https://designrr.vercel.app/systems/strapi-ds.md_

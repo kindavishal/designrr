@@ -13,22 +13,22 @@
 | Install | npm package with a bundler (Vite, Next.js, …) (requires: bundler) |
 | Good for | custom-brand |
 | Dark mode / RTL | yes / not detected |
-| Package size (unpacked) | 2.2k KB |
+| Package size (unpacked) | 2.5k KB |
 | License | MIT |
-| Last activity | 2026-11-29 |
+| Last activity | 2026-12-05 |
 | Docs | https://kobalte.dev |
 | Source | https://github.com/kobaltedev/kobalte |
 
 ## Public usage & feedback
-Numbers as reported by each source on 2026-11-30; nothing is estimated.
+Numbers as reported by each source on 2026-12-07; nothing is estimated.
 
 | Signal | Value | Source |
 |---|---|---|
 | GitHub stars | 1.9k | GitHub API (kobaltedev/kobalte) |
-| GitHub forks | 139 | GitHub API |
-| Contributors (incl. anonymous) | 56 | GitHub API |
-| Issues closed / open | 248 / 96 (72% closed) | GitHub API |
-| npm weekly downloads | 6.6M | npm (`@kobalte/core` 2.0.0) |
+| GitHub forks | 141 | GitHub API |
+| Contributors (incl. anonymous) | 58 | GitHub API |
+| Issues closed / open | 251 / 119 (68% closed) | GitHub API |
+| npm weekly downloads | 7.6M | npm (`@kobalte/core` 2.1.0) |
 
 ## AI resources (use these first)
 - **llms.txt:** https://kobalte.dev/llms.txt
@@ -77,4 +77,4 @@ Then follow the framework setup in the official getting-started guide: https://k
 
 Quality gate: activity **active**; traction via stars, npm. Notes: AI-readiness 35 < 45.
 
-_Data refreshed 2026-11-30. Agent-readable source: https://designrr.vercel.app/systems/kobalte.md_
+_Data refreshed 2026-12-07. Agent-readable source: https://designrr.vercel.app/systems/kobalte.md_

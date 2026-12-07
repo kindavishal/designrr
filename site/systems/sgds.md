@@ -4,8 +4,8 @@
 
 | | |
 |---|---|
-| Tier | **solid** |
-| AI-readiness | **30/100** |
+| Tier | **recommended** |
+| AI-readiness | **45/100** |
 | Maintainer | GovTech Singapore (org-backed) |
 | Platforms | web |
 | Frameworks | web-components |
@@ -15,23 +15,23 @@
 | Dark mode / RTL | yes / yes |
 | Package size (unpacked) | 35.8k KB |
 | License | MIT |
-| Last activity | 2026-11-30 |
+| Last activity | 2026-12-07 |
 | Docs | https://www.designsystem.tech.gov.sg |
 | Source | https://github.com/GovTechSG/sgds-web-component |
 
 ## Public usage & feedback
-Numbers as reported by each source on 2026-11-30; nothing is estimated.
+Numbers as reported by each source on 2026-12-07; nothing is estimated.
 
 | Signal | Value | Source |
 |---|---|---|
 | GitHub stars | 19 | GitHub API (GovTechSG/sgds-web-component) |
-| GitHub forks | 12 | GitHub API |
+| GitHub forks | 13 | GitHub API |
 | Contributors (incl. anonymous) | 23 | GitHub API |
-| Issues closed / open | 177 / 60 (75% closed) | GitHub API |
-| npm weekly downloads | 19.3k | npm (`@govtechsg/sgds-web-component` 3.33.0) |
+| Issues closed / open | 177 / 65 (73% closed) | GitHub API |
+| npm weekly downloads | 21.2k | npm (`@govtechsg/sgds-web-component` 3.33.0) |
 
 ## AI resources (use these first)
-- llms.txt: not published
+- **llms.txt:** https://www.designsystem.tech.gov.sg/llms.txt
 - MCP server: none found
 - **Agent/contributor docs in repo:** https://github.com/GovTechSG/sgds-web-component/blob/HEAD/.github/copilot-instructions.md
 
@@ -48,6 +48,7 @@ npm install @govtechsg/sgds-web-component
 Then follow the framework setup in the official getting-started guide: https://www.designsystem.tech.gov.sg
 
 ## Agent tips
+- Read https://www.designsystem.tech.gov.sg/llms.txt first. It indexes the official docs in markdown.
 - Web components work in any framework; React 19+ supports them directly, older React may need wrappers.
 - Use the system's own layout, form and feedback components before adding third-party UI libraries.
 
@@ -65,7 +66,7 @@ Then follow the framework setup in the official getting-started guide: https://w
 | Capability | Points |
 |---|---|
 | Official MCP server (agent can query components/docs live) | 0/20 |
-| llms.txt on the docs site | 0/15 |
+| llms.txt on the docs site | 15/15 |
 | llms-full.txt (whole docs as one markdown file) | 0/5 |
 | Machine-readable design tokens in the repo | 0/15 |
 | Typed component API (TypeScript / Swift / Kotlin / Dart / C#) | 10/10 |
@@ -76,6 +77,6 @@ Then follow the framework setup in the official getting-started guide: https://w
 | Accessibility guidance shipped with the source | 5/5 |
 | Dedicated documentation site | 5/5 |
 
-Quality gate: activity **active**; traction via npm, orgBacked. Notes: AI-readiness 30 < 45.
+Quality gate: activity **active**; traction via npm, orgBacked.
 
-_Data refreshed 2026-11-30. Agent-readable source: https://designrr.vercel.app/systems/sgds.md_
+_Data refreshed 2026-12-07. Agent-readable source: https://designrr.vercel.app/systems/sgds.md_

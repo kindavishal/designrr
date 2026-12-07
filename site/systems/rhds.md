@@ -16,12 +16,12 @@
 | Dark mode / RTL | yes / yes |
 | Package size (unpacked) | 3.6k KB |
 | License | MIT |
-| Last activity | 2026-11-30 |
+| Last activity | 2026-12-04 |
 | Docs | https://ux.redhat.com |
 | Source | https://github.com/RedHat-UX/red-hat-design-system |
 
 ## Public usage & feedback
-Numbers as reported by each source on 2026-11-30; nothing is estimated.
+Numbers as reported by each source on 2026-12-07; nothing is estimated.
 
 | Signal | Value | Source |
 |---|---|---|
@@ -29,7 +29,7 @@ Numbers as reported by each source on 2026-11-30; nothing is estimated.
 | GitHub forks | 39 | GitHub API |
 | Contributors (incl. anonymous) | 38 | GitHub API |
 | Issues closed / open | 1.2k / 100 (92% closed) | GitHub API |
-| npm weekly downloads | 3.0k | npm (`@rhds/elements` 5.0.0) |
+| npm weekly downloads | 12.9k | npm (`@rhds/elements` 5.0.0) |
 
 ## AI resources (use these first)
 - llms.txt: not published
@@ -78,6 +78,6 @@ Then follow the framework setup in the official getting-started guide: https://u
 | Accessibility guidance shipped with the source | 5/5 |
 | Dedicated documentation site | 5/5 |
 
-Quality gate: activity **active**; traction via orgBacked. Notes: AI-readiness 35 < 45.
+Quality gate: activity **active**; traction via npm, orgBacked. Notes: AI-readiness 35 < 45.
 
-_Data refreshed 2026-11-30. Agent-readable source: https://designrr.vercel.app/systems/rhds.md_
+_Data refreshed 2026-12-07. Agent-readable source: https://designrr.vercel.app/systems/rhds.md_

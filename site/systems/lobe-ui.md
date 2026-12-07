@@ -13,27 +13,27 @@
 | Install | npm package with a bundler (Vite, Next.js, …) (requires: bundler) |
 | Good for | ai-app, chat, consumer; shapes: chat-ai |
 | Dark mode / RTL | not detected / yes |
-| Package size (unpacked) | 14.2k KB |
+| Package size (unpacked) | 13.9k KB |
 | License | MIT |
-| Last activity | 2026-11-28 |
+| Last activity | 2026-12-07 |
 | Docs | https://ui.lobehub.com |
 | Source | https://github.com/lobehub/lobe-ui |
 
 ## Public usage & feedback
-Numbers as reported by each source on 2026-11-30; nothing is estimated.
+Numbers as reported by each source on 2026-12-07; nothing is estimated.
 
 | Signal | Value | Source |
 |---|---|---|
 | GitHub stars | 2.3k | GitHub API (lobehub/lobe-ui) |
-| GitHub forks | 279 | GitHub API |
-| Contributors (incl. anonymous) | 55 | GitHub API |
-| Issues closed / open | 57 / 26 (69% closed) | GitHub API |
-| npm weekly downloads | 537.9k | npm (`@lobehub/ui` 6.26.1) |
+| GitHub forks | 282 | GitHub API |
+| Contributors (incl. anonymous) | 56 | GitHub API |
+| Issues closed / open | 57 / 27 (68% closed) | GitHub API |
+| npm weekly downloads | 522.9k | npm (`@lobehub/ui` 6.29.3) |
 
 ## AI resources (use these first)
 - **llms.txt:** https://ui.lobehub.com/llms.txt
 - MCP server: none found
-- **Design tokens:** https://github.com/lobehub/lobe-ui/blob/HEAD/src/Highlighter/tokens.ts
+- **Design tokens:** https://github.com/lobehub/lobe-ui/blob/HEAD/src/a2ui/tokens.css
 - **Agent/contributor docs in repo:** https://github.com/lobehub/lobe-ui/blob/HEAD/AGENTS.md
 
 ## Consider an alternative if
@@ -50,7 +50,7 @@ Then follow the framework setup in the official getting-started guide: https://u
 
 ## Agent tips
 - Read https://ui.lobehub.com/llms.txt first. It indexes the official docs in markdown.
-- Design tokens live in the repo (e.g. `src/Highlighter/tokens.ts`). Map brand colours and type onto these rather than hard-coding values.
+- Design tokens live in the repo (e.g. `src/a2ui/tokens.css`). Map brand colours and type onto these rather than hard-coding values.
 - Use the system's own layout, form and feedback components before adding third-party UI libraries.
 
 ## Build checklist (any system)
@@ -80,4 +80,4 @@ Then follow the framework setup in the official getting-started guide: https://u
 
 Quality gate: activity **active**; traction via stars, npm.
 
-_Data refreshed 2026-11-30. Agent-readable source: https://designrr.vercel.app/systems/lobe-ui.md_
+_Data refreshed 2026-12-07. Agent-readable source: https://designrr.vercel.app/systems/lobe-ui.md_

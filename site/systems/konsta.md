@@ -15,20 +15,20 @@
 | Dark mode / RTL | yes / not detected |
 | Package size (unpacked) | 1.3k KB |
 | License | MIT |
-| Last activity | 2026-11-27 |
+| Last activity | 2026-12-02 |
 | Docs | https://konstaui.com |
 | Source | https://github.com/konstaui/konsta |
 
 ## Public usage & feedback
-Numbers as reported by each source on 2026-11-30; nothing is estimated.
+Numbers as reported by each source on 2026-12-07; nothing is estimated.
 
 | Signal | Value | Source |
 |---|---|---|
 | GitHub stars | 4.3k | GitHub API (konstaui/konsta) |
-| GitHub forks | 159 | GitHub API |
+| GitHub forks | 160 | GitHub API |
 | Contributors (incl. anonymous) | 26 | GitHub API |
 | Issues closed / open | 149 / 10 (94% closed) | GitHub API |
-| npm weekly downloads | 19.4k | npm (`konsta` 5.6.0) |
+| npm weekly downloads | 24.3k | npm (`konsta` 5.6.0) |
 
 ## AI resources (use these first)
 - llms.txt: not published
@@ -77,4 +77,4 @@ Then follow the framework setup in the official getting-started guide: https://k
 
 Quality gate: activity **active**; traction via stars, npm. Notes: AI-readiness 15 < 45.
 
-_Data refreshed 2026-11-30. Agent-readable source: https://designrr.vercel.app/systems/konsta.md_
+_Data refreshed 2026-12-07. Agent-readable source: https://designrr.vercel.app/systems/konsta.md_

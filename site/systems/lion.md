@@ -13,22 +13,22 @@
 | Install | npm package with a bundler (Vite, Next.js, …) (requires: bundler) |
 | Good for | custom-brand, fintech, accessibility-critical |
 | Dark mode / RTL | yes / not detected |
-| Package size (unpacked) | 7.2k KB |
+| Package size (unpacked) | 8.8k KB |
 | License | MIT |
-| Last activity | 2026-11-30 |
+| Last activity | 2026-12-07 |
 | Docs | https://lion.js.org |
 | Source | https://github.com/ing-bank/lion |
 
 ## Public usage & feedback
-Numbers as reported by each source on 2026-11-30; nothing is estimated.
+Numbers as reported by each source on 2026-12-07; nothing is estimated.
 
 | Signal | Value | Source |
 |---|---|---|
 | GitHub stars | 2.0k | GitHub API (ing-bank/lion) |
-| GitHub forks | 356 | GitHub API |
+| GitHub forks | 357 | GitHub API |
 | Contributors (incl. anonymous) | 197 | GitHub API |
 | Issues closed / open | 543 / 70 (89% closed) | GitHub API |
-| npm weekly downloads | 12.6k | npm (`@lion/ui` 0.27.0) |
+| npm weekly downloads | 19.3k | npm (`@lion/ui` 0.28.0) |
 
 ## AI resources (use these first)
 - llms.txt: not published
@@ -79,4 +79,4 @@ Then follow the framework setup in the official getting-started guide: https://l
 
 Quality gate: activity **active**; traction via stars, npm, orgBacked. Notes: AI-readiness 35 < 45.
 
-_Data refreshed 2026-11-30. Agent-readable source: https://designrr.vercel.app/systems/lion.md_
+_Data refreshed 2026-12-07. Agent-readable source: https://designrr.vercel.app/systems/lion.md_

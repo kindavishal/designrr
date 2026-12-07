@@ -15,20 +15,20 @@
 | Dark mode / RTL | yes / yes |
 | Package size (unpacked) | 20.5k KB |
 | License | MIT |
-| Last activity | 2026-11-30 |
+| Last activity | 2026-12-07 |
 | Docs | https://ionicframework.com/docs |
 | Source | https://github.com/ionic-team/ionic-framework |
 
 ## Public usage & feedback
-Numbers as reported by each source on 2026-11-30; nothing is estimated.
+Numbers as reported by each source on 2026-12-07; nothing is estimated.
 
 | Signal | Value | Source |
 |---|---|---|
 | GitHub stars | 52.8k | GitHub API (ionic-team/ionic-framework) |
 | GitHub forks | 13.3k | GitHub API |
-| Contributors (incl. anonymous) | 550 | GitHub API |
-| Issues closed / open | 21.8k / 412 (98% closed) | GitHub API |
-| npm weekly downloads | 654.4k | npm (`@ionic/core` 9.0.14) |
+| Contributors (incl. anonymous) | 556 | GitHub API |
+| Issues closed / open | 21.9k / 360 (98% closed) | GitHub API |
+| npm weekly downloads | 715.9k | npm (`@ionic/core` 9.0.15) |
 
 ## AI resources (use these first)
 - **llms.txt:** https://ionicframework.com/docs/llms.txt
@@ -38,7 +38,7 @@ Numbers as reported by each source on 2026-11-30; nothing is estimated.
 ## Consider an alternative if
 - you need a no-build page (plain HTML from a CDN). This needs a bundler.
 
-_Hand-written guide for v9, checked against https://ionicframework.com/docs/react/quickstart.md on 2026-11-05; latest release 9.0.14._
+_Hand-written guide for v9, checked against https://ionicframework.com/docs/react/quickstart.md on 2026-11-05; latest release 9.0.15._
 
 ## Install
 ```bash
@@ -84,4 +84,4 @@ Set the colour variables (`--ion-color-primary`, its `-rgb`, `-contrast`, `-shad
 
 Quality gate: activity **active**; traction via stars, npm, orgBacked.
 
-_Data refreshed 2026-11-30. Agent-readable source: https://designrr.vercel.app/systems/ionic.md_
+_Data refreshed 2026-12-07. Agent-readable source: https://designrr.vercel.app/systems/ionic.md_

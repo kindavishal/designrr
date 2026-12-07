@@ -20,12 +20,12 @@
 | Same family | [shadcn/ui](shadcn-ui.md), [shadcn-svelte](shadcn-svelte.md), [shadcn-vue](shadcn-vue.md), [Spartan (shadcn for Angular)](spartan.md), [shadcn_ui (Flutter)](shadcn-flutter-ui.md), [React Native Reusables](rn-reusables.md) |
 
 ## Public usage & feedback
-Numbers as reported by each source on 2026-11-30; nothing is estimated.
+Numbers as reported by each source on 2026-12-07; nothing is estimated.
 
 | Signal | Value | Source |
 |---|---|---|
 | GitHub stars | 1.2k | GitHub API (zard-ui/zardui) |
-| GitHub forks | 98 | GitHub API |
+| GitHub forks | 97 | GitHub API |
 | Contributors (incl. anonymous) | 38 | GitHub API |
 | Issues closed / open | 303 / 1 (100% closed) | GitHub API |
 
@@ -76,4 +76,4 @@ See https://zardui.com for installation.
 
 Quality gate: activity **active**; traction via stars.
 
-_Data refreshed 2026-11-30. Agent-readable source: https://designrr.vercel.app/systems/zardui.md_
+_Data refreshed 2026-12-07. Agent-readable source: https://designrr.vercel.app/systems/zardui.md_

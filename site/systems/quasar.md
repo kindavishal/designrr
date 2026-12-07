@@ -15,20 +15,20 @@
 | Dark mode / RTL | yes / yes |
 | Package size (unpacked) | 13.7k KB |
 | License | MIT |
-| Last activity | 2026-11-26 |
+| Last activity | 2026-12-03 |
 | Docs | https://quasar.dev |
 | Source | https://github.com/quasarframework/quasar |
 
 ## Public usage & feedback
-Numbers as reported by each source on 2026-11-30; nothing is estimated.
+Numbers as reported by each source on 2026-12-07; nothing is estimated.
 
 | Signal | Value | Source |
 |---|---|---|
 | GitHub stars | 27.2k | GitHub API (quasarframework/quasar) |
 | GitHub forks | 3.7k | GitHub API |
-| Contributors (incl. anonymous) | 815 | GitHub API |
-| Issues closed / open | 8.1k / 52 (99% closed) | GitHub API |
-| npm weekly downloads | 582.8k | npm (`quasar` 2.36.0) |
+| Contributors (incl. anonymous) | 816 | GitHub API |
+| Issues closed / open | 8.1k / 58 (99% closed) | GitHub API |
+| npm weekly downloads | 620.5k | npm (`quasar` 2.36.0) |
 
 ## AI resources (use these first)
 - **llms.txt:** https://quasar.dev/llms.txt
@@ -87,4 +87,4 @@ Sass variables (`$primary`, `$secondary`, …) in `src/css/quasar.variables.scss
 
 Quality gate: activity **active**; traction via stars, npm.
 
-_Data refreshed 2026-11-30. Agent-readable source: https://designrr.vercel.app/systems/quasar.md_
+_Data refreshed 2026-12-07. Agent-readable source: https://designrr.vercel.app/systems/quasar.md_

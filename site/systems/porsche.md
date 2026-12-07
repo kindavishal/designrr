@@ -16,20 +16,20 @@
 | Dark mode / RTL | yes / yes |
 | Package size (unpacked) | 5.5k KB |
 | License | NOASSERTION |
-| Last activity | 2026-11-30 |
+| Last activity | 2026-12-04 |
 | Docs | https://designsystem.porsche.com |
 | Source | https://github.com/porsche-design-system/porsche-design-system |
 
 ## Public usage & feedback
-Numbers as reported by each source on 2026-11-30; nothing is estimated.
+Numbers as reported by each source on 2026-12-07; nothing is estimated.
 
 | Signal | Value | Source |
 |---|---|---|
-| GitHub stars | 687 | GitHub API (porsche-design-system/porsche-design-system) |
+| GitHub stars | 700 | GitHub API (porsche-design-system/porsche-design-system) |
 | GitHub forks | 64 | GitHub API |
 | Contributors (incl. anonymous) | 45 | GitHub API |
-| Issues closed / open | 2.0k / 213 (91% closed) | GitHub API |
-| npm weekly downloads | 47.3k | npm (`@porsche-design-system/components-js` 4.11.0) |
+| Issues closed / open | 2.0k / 212 (91% closed) | GitHub API |
+| npm weekly downloads | 39.4k | npm (`@porsche-design-system/components-js` 4.11.0) |
 
 ## AI resources (use these first)
 - llms.txt: not published
@@ -88,4 +88,4 @@ Then follow the framework setup in the official getting-started guide: https://d
 
 Quality gate: activity **active**; traction via npm, orgBacked.
 
-_Data refreshed 2026-11-30. Agent-readable source: https://designrr.vercel.app/systems/porsche.md_
+_Data refreshed 2026-12-07. Agent-readable source: https://designrr.vercel.app/systems/porsche.md_

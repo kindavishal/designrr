@@ -15,20 +15,20 @@
 | Dark mode / RTL | yes / not detected |
 | Package size (unpacked) | 43.9k KB |
 | License | MIT |
-| Last activity | 2026-11-30 |
+| Last activity | 2026-12-07 |
 | Docs | https://element-plus.org |
 | Source | https://github.com/element-plus/element-plus |
 
 ## Public usage & feedback
-Numbers as reported by each source on 2026-11-30; nothing is estimated.
+Numbers as reported by each source on 2026-12-07; nothing is estimated.
 
 | Signal | Value | Source |
 |---|---|---|
 | GitHub stars | 27.9k | GitHub API (element-plus/element-plus) |
 | GitHub forks | 19.8k | GitHub API |
 | Contributors (incl. anonymous) | 892 | GitHub API |
-| Issues closed / open | 7.8k / 881 (90% closed) | GitHub API |
-| npm weekly downloads | 900.0k | npm (`element-plus` 2.14.9) |
+| Issues closed / open | 7.8k / 883 (90% closed) | GitHub API |
+| npm weekly downloads | 1.0M | npm (`element-plus` 2.14.9) |
 
 ## AI resources (use these first)
 - **llms.txt:** https://element-plus.org/llms.txt
@@ -80,4 +80,4 @@ Then follow the framework setup in the official getting-started guide: https://e
 
 Quality gate: activity **active**; traction via stars, npm.
 
-_Data refreshed 2026-11-30. Agent-readable source: https://designrr.vercel.app/systems/element-plus.md_
+_Data refreshed 2026-12-07. Agent-readable source: https://designrr.vercel.app/systems/element-plus.md_

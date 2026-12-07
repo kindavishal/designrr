@@ -15,20 +15,20 @@
 | Dark mode / RTL | yes / yes |
 | Package size (unpacked) | 10.6k KB |
 | License | Apache-2.0 |
-| Last activity | 2026-11-30 |
+| Last activity | 2026-12-07 |
 | Docs | https://github.com/NVIDIA/elements |
 | Source | https://github.com/NVIDIA/elements |
 
 ## Public usage & feedback
-Numbers as reported by each source on 2026-11-30; nothing is estimated.
+Numbers as reported by each source on 2026-12-07; nothing is estimated.
 
 | Signal | Value | Source |
 |---|---|---|
-| GitHub stars | 122 | GitHub API (NVIDIA/elements) |
-| GitHub forks | 25 | GitHub API |
+| GitHub stars | 124 | GitHub API (NVIDIA/elements) |
+| GitHub forks | 27 | GitHub API |
 | Contributors (incl. anonymous) | 22 | GitHub API |
 | Issues closed / open | 0 / 0 | GitHub API |
-| npm weekly downloads | 3.0k | npm (`@nvidia-elements/core` 2.28.1) |
+| npm weekly downloads | 7.5k | npm (`@nvidia-elements/core` 2.30.1) |
 
 ## AI resources (use these first)
 - **llms.txt:** https://github.com/llms.txt
@@ -79,6 +79,6 @@ Then follow the framework setup in the official getting-started guide: https://g
 | Accessibility guidance shipped with the source | 5/5 |
 | Dedicated documentation site | 5/5 |
 
-Quality gate: activity **active**; traction via orgBacked.
+Quality gate: activity **active**; traction via npm, orgBacked.
 
-_Data refreshed 2026-11-30. Agent-readable source: https://designrr.vercel.app/systems/nvidia-elements.md_
+_Data refreshed 2026-12-07. Agent-readable source: https://designrr.vercel.app/systems/nvidia-elements.md_

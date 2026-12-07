@@ -15,20 +15,20 @@
 | Dark mode / RTL | yes / not detected |
 | Package size (unpacked) | 22.4k KB |
 | License | Apache-2.0 |
-| Last activity | 2026-11-30 |
+| Last activity | 2026-12-07 |
 | Docs | https://cloudscape.design |
 | Source | https://github.com/cloudscape-design/components |
 
 ## Public usage & feedback
-Numbers as reported by each source on 2026-11-30; nothing is estimated.
+Numbers as reported by each source on 2026-12-07; nothing is estimated.
 
 | Signal | Value | Source |
 |---|---|---|
 | GitHub stars | 2.7k | GitHub API (cloudscape-design/components) |
-| GitHub forks | 255 | GitHub API |
-| Contributors (incl. anonymous) | 94 | GitHub API |
-| Issues closed / open | 323 / 51 (86% closed) | GitHub API |
-| npm weekly downloads | 224.9k | npm (`@cloudscape-design/components` 3.0.1428) |
+| GitHub forks | 256 | GitHub API |
+| Contributors (incl. anonymous) | 95 | GitHub API |
+| Issues closed / open | 325 / 49 (87% closed) | GitHub API |
+| npm weekly downloads | 233.3k | npm (`@cloudscape-design/components` 3.0.1434) |
 
 ## AI resources (use these first)
 - **llms.txt:** https://cloudscape.design/llms.txt
@@ -39,7 +39,7 @@ Numbers as reported by each source on 2026-11-30; nothing is estimated.
 ## Consider an alternative if
 - you need a no-build page (plain HTML from a CDN). This needs a bundler.
 
-_Hand-written guide for v3, checked against https://cloudscape.design/get-started/for-developers/using-cloudscape-components/index.html.md on 2026-11-05; latest release 3.0.1428._
+_Hand-written guide for v3, checked against https://cloudscape.design/get-started/for-developers/using-cloudscape-components/index.html.md on 2026-11-05; latest release 3.0.1434._
 
 ## Install
 ```bash
@@ -93,4 +93,4 @@ Limited by design: `applyTheme({ theme, selector: 'body' })` from `@cloudscape-d
 
 Quality gate: activity **active**; traction via stars, npm, orgBacked.
 
-_Data refreshed 2026-11-30. Agent-readable source: https://designrr.vercel.app/systems/cloudscape.md_
+_Data refreshed 2026-12-07. Agent-readable source: https://designrr.vercel.app/systems/cloudscape.md_

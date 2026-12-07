@@ -15,20 +15,20 @@
 | Dark mode / RTL | yes / not detected |
 | Package size (unpacked) | 7.5k KB |
 | License | NOASSERTION |
-| Last activity | 2026-11-13 |
+| Last activity | 2026-12-02 |
 | Docs | https://clarity.design |
 | Source | https://github.com/vmware-clarity/ng-clarity |
 
 ## Public usage & feedback
-Numbers as reported by each source on 2026-11-30; nothing is estimated.
+Numbers as reported by each source on 2026-12-07; nothing is estimated.
 
 | Signal | Value | Source |
 |---|---|---|
-| GitHub stars | 434 | GitHub API (vmware-clarity/ng-clarity) |
+| GitHub stars | 436 | GitHub API (vmware-clarity/ng-clarity) |
 | GitHub forks | 108 | GitHub API |
 | Contributors (incl. anonymous) | 139 | GitHub API |
-| Issues closed / open | 260 / 46 (85% closed) | GitHub API |
-| npm weekly downloads | 31.8k | npm (`@clr/angular` 18.5.1) |
+| Issues closed / open | 262 / 44 (86% closed) | GitHub API |
+| npm weekly downloads | 42.7k | npm (`@clr/angular` 18.5.1) |
 
 ## AI resources (use these first)
 - **llms.txt:** https://clarity.design/llms.txt
@@ -82,4 +82,4 @@ Then follow the framework setup in the official getting-started guide: https://c
 
 Quality gate: activity **active**; traction via npm, orgBacked.
 
-_Data refreshed 2026-11-30. Agent-readable source: https://designrr.vercel.app/systems/clarity.md_
+_Data refreshed 2026-12-07. Agent-readable source: https://designrr.vercel.app/systems/clarity.md_

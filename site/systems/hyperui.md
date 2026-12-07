@@ -14,18 +14,18 @@
 | Good for | marketing, copy-paste; shapes: marketing-site |
 | Dark mode / RTL | yes / not detected |
 | License | MIT |
-| Last activity | 2026-11-28 |
+| Last activity | 2026-12-01 |
 | Docs | https://www.hyperui.dev |
 | Source | https://github.com/markmead/hyperui |
 
 ## Public usage & feedback
-Numbers as reported by each source on 2026-11-30; nothing is estimated.
+Numbers as reported by each source on 2026-12-07; nothing is estimated.
 
 | Signal | Value | Source |
 |---|---|---|
 | GitHub stars | 12.3k | GitHub API (markmead/hyperui) |
 | GitHub forks | 525 | GitHub API |
-| Contributors (incl. anonymous) | 48 | GitHub API |
+| Contributors (incl. anonymous) | 50 | GitHub API |
 | Issues closed / open | 132 / 0 (100% closed) | GitHub API |
 
 ## AI resources (use these first)
@@ -74,4 +74,4 @@ See https://www.hyperui.dev for installation.
 
 Quality gate: activity **active**; traction via stars.
 
-_Data refreshed 2026-11-30. Agent-readable source: https://designrr.vercel.app/systems/hyperui.md_
+_Data refreshed 2026-12-07. Agent-readable source: https://designrr.vercel.app/systems/hyperui.md_

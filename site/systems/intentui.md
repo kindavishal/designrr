@@ -14,19 +14,19 @@
 | Good for | saas, accessibility-critical |
 | Dark mode / RTL | yes / not detected |
 | License | MIT |
-| Last activity | 2026-11-28 |
+| Last activity | 2026-12-07 |
 | Docs | https://intentui.com |
 | Source | https://github.com/irsyadadl/intentui |
 
 ## Public usage & feedback
-Numbers as reported by each source on 2026-11-30; nothing is estimated.
+Numbers as reported by each source on 2026-12-07; nothing is estimated.
 
 | Signal | Value | Source |
 |---|---|---|
 | GitHub stars | 2.0k | GitHub API (irsyadadl/intentui) |
 | GitHub forks | 90 | GitHub API |
 | Contributors (incl. anonymous) | 37 | GitHub API |
-| Issues closed / open | 146 / 3 (98% closed) | GitHub API |
+| Issues closed / open | 148 / 1 (99% closed) | GitHub API |
 
 ## AI resources (use these first)
 - **llms.txt:** https://intentui.com/llms.txt
@@ -75,4 +75,4 @@ See https://intentui.com for installation.
 
 Quality gate: activity **active**; traction via stars.
 
-_Data refreshed 2026-11-30. Agent-readable source: https://designrr.vercel.app/systems/intentui.md_
+_Data refreshed 2026-12-07. Agent-readable source: https://designrr.vercel.app/systems/intentui.md_

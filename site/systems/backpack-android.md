@@ -15,19 +15,19 @@
 | Good for | travel, booking, consumer |
 | Dark mode / RTL | yes / yes |
 | License | Apache-2.0 |
-| Last activity | 2026-11-26 |
+| Last activity | 2026-12-03 |
 | Docs | https://www.skyscanner.design |
 | Source | https://github.com/Skyscanner/backpack-android |
 | Same family | [Skyscanner Backpack iOS](backpack-ios.md) |
 
 ## Public usage & feedback
-Numbers as reported by each source on 2026-11-30; nothing is estimated.
+Numbers as reported by each source on 2026-12-07; nothing is estimated.
 
 | Signal | Value | Source |
 |---|---|---|
 | GitHub stars | 162 | GitHub API (Skyscanner/backpack-android) |
 | GitHub forks | 37 | GitHub API |
-| Contributors (incl. anonymous) | 86 | GitHub API |
+| Contributors (incl. anonymous) | 87 | GitHub API |
 | Issues closed / open | 26 / 3 (90% closed) | GitHub API |
 
 ## AI resources (use these first)
@@ -74,4 +74,4 @@ See https://www.skyscanner.design for installation.
 
 Quality gate: activity **active**; traction via orgBacked. Notes: AI-readiness 25 < 45.
 
-_Data refreshed 2026-11-30. Agent-readable source: https://designrr.vercel.app/systems/backpack-android.md_
+_Data refreshed 2026-12-07. Agent-readable source: https://designrr.vercel.app/systems/backpack-android.md_

@@ -15,20 +15,20 @@
 | Dark mode / RTL | yes / not detected |
 | Package size (unpacked) | 6.1k KB |
 | License | MIT |
-| Last activity | 2026-11-22 |
+| Last activity | 2026-12-07 |
 | Docs | https://varletjs.org |
 | Source | https://github.com/varletjs/varlet |
 
 ## Public usage & feedback
-Numbers as reported by each source on 2026-11-30; nothing is estimated.
+Numbers as reported by each source on 2026-12-07; nothing is estimated.
 
 | Signal | Value | Source |
 |---|---|---|
 | GitHub stars | 5.3k | GitHub API (varletjs/varlet) |
-| GitHub forks | 616 | GitHub API |
+| GitHub forks | 617 | GitHub API |
 | Contributors (incl. anonymous) | 128 | GitHub API |
-| Issues closed / open | 730 / 10 (99% closed) | GitHub API |
-| npm weekly downloads | 2.4k | npm (`@varlet/ui` 3.20.12) |
+| Issues closed / open | 730 / 11 (99% closed) | GitHub API |
+| npm weekly downloads | 5.0k | npm (`@varlet/ui` 3.20.12) |
 
 ## AI resources (use these first)
 - llms.txt: not published
@@ -74,6 +74,6 @@ Then follow the framework setup in the official getting-started guide: https://v
 | Accessibility guidance shipped with the source | 0/5 |
 | Dedicated documentation site | 5/5 |
 
-Quality gate: activity **active**; traction via stars. Notes: AI-readiness 15 < 45.
+Quality gate: activity **active**; traction via stars, npm. Notes: AI-readiness 15 < 45.
 
-_Data refreshed 2026-11-30. Agent-readable source: https://designrr.vercel.app/systems/varlet.md_
+_Data refreshed 2026-12-07. Agent-readable source: https://designrr.vercel.app/systems/varlet.md_

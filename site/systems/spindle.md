@@ -16,20 +16,20 @@
 | Dark mode / RTL | yes / not detected |
 | Package size (unpacked) | 2.4k KB |
 | License | MIT |
-| Last activity | 2026-11-27 |
+| Last activity | 2026-12-07 |
 | Docs | https://spindle.ameba.design |
 | Source | https://github.com/openameba/spindle |
 
 ## Public usage & feedback
-Numbers as reported by each source on 2026-11-30; nothing is estimated.
+Numbers as reported by each source on 2026-12-07; nothing is estimated.
 
 | Signal | Value | Source |
 |---|---|---|
-| GitHub stars | 200 | GitHub API (openameba/spindle) |
+| GitHub stars | 201 | GitHub API (openameba/spindle) |
 | GitHub forks | 24 | GitHub API |
 | Contributors (incl. anonymous) | 36 | GitHub API |
 | Issues closed / open | 45 / 11 (80% closed) | GitHub API |
-| npm weekly downloads | 4.9k | npm (`@openameba/spindle-ui` 3.5.0) |
+| npm weekly downloads | 6.0k | npm (`@openameba/spindle-ui` 3.5.0) |
 
 ## AI resources (use these first)
 - llms.txt: not published
@@ -81,6 +81,6 @@ Then follow the framework setup in the official getting-started guide: https://s
 | Accessibility guidance shipped with the source | 5/5 |
 | Dedicated documentation site | 5/5 |
 
-Quality gate: activity **active**; traction via orgBacked.
+Quality gate: activity **active**; traction via npm, orgBacked.
 
-_Data refreshed 2026-11-30. Agent-readable source: https://designrr.vercel.app/systems/spindle.md_
+_Data refreshed 2026-12-07. Agent-readable source: https://designrr.vercel.app/systems/spindle.md_

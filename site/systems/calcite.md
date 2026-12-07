@@ -16,20 +16,20 @@
 | Dark mode / RTL | yes / yes |
 | Package size (unpacked) | 11.6k KB |
 | License | NOASSERTION |
-| Last activity | 2026-11-30 |
+| Last activity | 2026-12-07 |
 | Docs | https://developers.arcgis.com/calcite-design-system/ |
 | Source | https://github.com/Esri/calcite-design-system |
 
 ## Public usage & feedback
-Numbers as reported by each source on 2026-11-30; nothing is estimated.
+Numbers as reported by each source on 2026-12-07; nothing is estimated.
 
 | Signal | Value | Source |
 |---|---|---|
-| GitHub stars | 391 | GitHub API (Esri/calcite-design-system) |
-| GitHub forks | 101 | GitHub API |
+| GitHub stars | 392 | GitHub API (Esri/calcite-design-system) |
+| GitHub forks | 102 | GitHub API |
 | Contributors (incl. anonymous) | 80 | GitHub API |
-| Issues closed / open | 4.9k / 923 (84% closed) | GitHub API |
-| npm weekly downloads | 312.8k | npm (`@esri/calcite-components` 5.2.1) |
+| Issues closed / open | 4.9k / 921 (84% closed) | GitHub API |
+| npm weekly downloads | 363.0k | npm (`@esri/calcite-components` 5.2.2) |
 
 ## AI resources (use these first)
 - llms.txt: not published
@@ -45,7 +45,7 @@ _Generated guide (no hand-written guide yet). Prefer the official llms.txt / MCP
 ## Install
 No build step needed. From the CDN (pinned to the current release):
 ```html
-<script src="https://cdn.jsdelivr.net/npm/@esri/calcite-components@5.2.1/dist/index.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/@esri/calcite-components@5.2.2/dist/index.min.js"></script>
 ```
 Check the docs for the recommended files: https://developers.arcgis.com/calcite-design-system/
 ```bash
@@ -85,4 +85,4 @@ Then follow the framework setup in the official getting-started guide: https://d
 
 Quality gate: activity **active**; traction via npm, orgBacked.
 
-_Data refreshed 2026-11-30. Agent-readable source: https://designrr.vercel.app/systems/calcite.md_
+_Data refreshed 2026-12-07. Agent-readable source: https://designrr.vercel.app/systems/calcite.md_

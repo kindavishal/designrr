@@ -15,19 +15,19 @@
 | Dark mode / RTL | not detected / not detected |
 | Package size (unpacked) | 711 KB |
 | License | NOASSERTION |
-| Last activity | 2026-11-23 |
+| Last activity | 2026-12-04 |
 | Docs | https://react95.github.io/React95/ |
 | Source | https://github.com/React95/React95 |
 
 ## Public usage & feedback
-Numbers as reported by each source on 2026-11-30; nothing is estimated.
+Numbers as reported by each source on 2026-12-07; nothing is estimated.
 
 | Signal | Value | Source |
 |---|---|---|
 | GitHub stars | 3.8k | GitHub API (React95/React95) |
-| GitHub forks | 168 | GitHub API |
-| Contributors (incl. anonymous) | 62 | GitHub API |
-| Issues closed / open | 143 / 4 (97% closed) | GitHub API |
+| GitHub forks | 171 | GitHub API |
+| Contributors (incl. anonymous) | 65 | GitHub API |
+| Issues closed / open | 145 / 4 (97% closed) | GitHub API |
 | npm weekly downloads | 1.7k | npm (`react95` 4.0.0) |
 
 ## AI resources (use these first)
@@ -78,4 +78,4 @@ Then follow the framework setup in the official getting-started guide: https://r
 
 Quality gate: activity **active**; traction via stars. Notes: AI-readiness 40 < 45.
 
-_Data refreshed 2026-11-30. Agent-readable source: https://designrr.vercel.app/systems/react95.md_
+_Data refreshed 2026-12-07. Agent-readable source: https://designrr.vercel.app/systems/react95.md_

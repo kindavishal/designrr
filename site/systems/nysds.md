@@ -20,15 +20,15 @@
 | Source | https://github.com/ITS-HCD/nysds |
 
 ## Public usage & feedback
-Numbers as reported by each source on 2026-11-30; nothing is estimated.
+Numbers as reported by each source on 2026-12-07; nothing is estimated.
 
 | Signal | Value | Source |
 |---|---|---|
 | GitHub stars | 56 | GitHub API (ITS-HCD/nysds) |
-| GitHub forks | 8 | GitHub API |
+| GitHub forks | 9 | GitHub API |
 | Contributors (incl. anonymous) | 10 | GitHub API |
-| Issues closed / open | 945 / 104 (90% closed) | GitHub API |
-| npm weekly downloads | 712 | npm (`@nysds/components` 1.24.0) |
+| Issues closed / open | 955 / 102 (90% closed) | GitHub API |
+| npm weekly downloads | 909 | npm (`@nysds/components` 1.24.0) |
 
 ## AI resources (use these first)
 - **llms.txt:** https://designsystem.ny.gov/llms.txt
@@ -92,4 +92,4 @@ Then follow the framework setup in the official getting-started guide: https://d
 
 Quality gate: activity **active**; traction via orgBacked.
 
-_Data refreshed 2026-11-30. Agent-readable source: https://designrr.vercel.app/systems/nysds.md_
+_Data refreshed 2026-12-07. Agent-readable source: https://designrr.vercel.app/systems/nysds.md_

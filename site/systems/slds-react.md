@@ -15,20 +15,20 @@
 | Dark mode / RTL | yes / yes |
 | Package size (unpacked) | 61.9k KB |
 | License | BSD-3-Clause |
-| Last activity | 2026-11-30 |
+| Last activity | 2026-12-05 |
 | Docs | https://react.lightningdesignsystem.com |
 | Source | https://github.com/salesforce/design-system-react |
 
 ## Public usage & feedback
-Numbers as reported by each source on 2026-11-30; nothing is estimated.
+Numbers as reported by each source on 2026-12-07; nothing is estimated.
 
 | Signal | Value | Source |
 |---|---|---|
-| GitHub stars | 996 | GitHub API (salesforce/design-system-react) |
-| GitHub forks | 444 | GitHub API |
+| GitHub stars | 997 | GitHub API (salesforce/design-system-react) |
+| GitHub forks | 445 | GitHub API |
 | Contributors (incl. anonymous) | 212 | GitHub API |
 | Issues closed / open | 1.3k / 47 (97% closed) | GitHub API |
-| npm weekly downloads | 17.9k | npm (`@salesforce/design-system-react` 0.10.66) |
+| npm weekly downloads | 29.3k | npm (`@salesforce/design-system-react` 0.10.66) |
 
 ## AI resources (use these first)
 - llms.txt: not published
@@ -78,4 +78,4 @@ Then follow the framework setup in the official getting-started guide: https://r
 
 Quality gate: activity **active**; traction via npm, orgBacked. Notes: AI-readiness 25 < 45.
 
-_Data refreshed 2026-11-30. Agent-readable source: https://designrr.vercel.app/systems/slds-react.md_
+_Data refreshed 2026-12-07. Agent-readable source: https://designrr.vercel.app/systems/slds-react.md_

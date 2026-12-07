@@ -15,20 +15,20 @@
 | Dark mode / RTL | yes / not detected |
 | Package size (unpacked) | 430 KB |
 | License | MIT |
-| Last activity | 2026-11-23 |
+| Last activity | 2026-12-01 |
 | Docs | https://www.skeleton.dev |
 | Source | https://github.com/skeletonlabs/skeleton |
 
 ## Public usage & feedback
-Numbers as reported by each source on 2026-11-30; nothing is estimated.
+Numbers as reported by each source on 2026-12-07; nothing is estimated.
 
 | Signal | Value | Source |
 |---|---|---|
 | GitHub stars | 6.1k | GitHub API (skeletonlabs/skeleton) |
-| GitHub forks | 389 | GitHub API |
+| GitHub forks | 390 | GitHub API |
 | Contributors (incl. anonymous) | 171 | GitHub API |
 | Issues closed / open | 1.9k / 30 (98% closed) | GitHub API |
-| npm weekly downloads | 129.5k | npm (`@skeletonlabs/skeleton` 5.0.6) |
+| npm weekly downloads | 146.6k | npm (`@skeletonlabs/skeleton` 5.0.7) |
 
 ## AI resources (use these first)
 - **llms.txt:** https://www.skeleton.dev/llms.txt
@@ -79,4 +79,4 @@ Then follow the framework setup in the official getting-started guide: https://w
 
 Quality gate: activity **active**; traction via stars, npm. Notes: AI-readiness 40 < 45.
 
-_Data refreshed 2026-11-30. Agent-readable source: https://designrr.vercel.app/systems/skeleton.md_
+_Data refreshed 2026-12-07. Agent-readable source: https://designrr.vercel.app/systems/skeleton.md_

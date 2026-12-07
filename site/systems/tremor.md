@@ -20,15 +20,15 @@
 | Source | https://github.com/tremorlabs/tremor |
 
 ## Public usage & feedback
-Numbers as reported by each source on 2026-11-30; nothing is estimated.
+Numbers as reported by each source on 2026-12-07; nothing is estimated.
 
 | Signal | Value | Source |
 |---|---|---|
-| GitHub stars | 3.7k | GitHub API (tremorlabs/tremor) |
+| GitHub stars | 3.8k | GitHub API (tremorlabs/tremor) |
 | GitHub forks | 202 | GitHub API |
 | Contributors (incl. anonymous) | 4 | GitHub API |
 | Issues closed / open | 41 / 18 (69% closed) | GitHub API |
-| npm weekly downloads | 492.3k | npm (`@tremor/react` 3.18.7) |
+| npm weekly downloads | 557.0k | npm (`@tremor/react` 3.18.7) |
 
 ## AI resources (use these first)
 - llms.txt: not published
@@ -37,7 +37,7 @@ Numbers as reported by each source on 2026-11-30; nothing is estimated.
 ## Consider an alternative if
 - the project does not use (or cannot add) Tailwind CSS.
 - you need a no-build page (plain HTML from a CDN). This needs a bundler.
-- maintenance has slowed (last activity 416 days ago).
+- maintenance has slowed (last activity 423 days ago).
 - you rely on agent tooling. This system has few machine-readable resources.
 
 _Generated guide (no hand-written guide yet). Prefer the official llms.txt / MCP server for exact setup._
@@ -76,6 +76,6 @@ Then follow the framework setup in the official getting-started guide: https://t
 | Accessibility guidance shipped with the source | 0/5 |
 | Dedicated documentation site | 5/5 |
 
-Quality gate: activity **watch**; traction via stars, npm, orgBacked. Notes: Last activity 416 days ago (12-24 months).
+Quality gate: activity **watch**; traction via stars, npm, orgBacked. Notes: Last activity 423 days ago (12-24 months).
 
-_Data refreshed 2026-11-30. Agent-readable source: https://designrr.vercel.app/systems/tremor.md_
+_Data refreshed 2026-12-07. Agent-readable source: https://designrr.vercel.app/systems/tremor.md_

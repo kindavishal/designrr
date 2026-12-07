@@ -20,15 +20,15 @@
 | Source | https://github.com/oracle/oraclejet |
 
 ## Public usage & feedback
-Numbers as reported by each source on 2026-11-30; nothing is estimated.
+Numbers as reported by each source on 2026-12-07; nothing is estimated.
 
 | Signal | Value | Source |
 |---|---|---|
-| GitHub stars | 540 | GitHub API (oracle/oraclejet) |
+| GitHub stars | 542 | GitHub API (oracle/oraclejet) |
 | GitHub forks | 114 | GitHub API |
 | Contributors (incl. anonymous) | 11 | GitHub API |
 | Issues closed / open | 40 / 50 (44% closed) | GitHub API |
-| npm weekly downloads | 4.9k | npm (`@oracle/oraclejet` 21.1.0) |
+| npm weekly downloads | 6.3k | npm (`@oracle/oraclejet` 21.1.0) |
 
 ## AI resources (use these first)
 - llms.txt: not published
@@ -75,6 +75,6 @@ Then follow the framework setup in the official getting-started guide: https://w
 | Accessibility guidance shipped with the source | 0/5 |
 | Dedicated documentation site | 5/5 |
 
-Quality gate: activity **active**; traction via orgBacked. Notes: AI-readiness 15 < 45.
+Quality gate: activity **active**; traction via npm, orgBacked. Notes: AI-readiness 15 < 45.
 
-_Data refreshed 2026-11-30. Agent-readable source: https://designrr.vercel.app/systems/oracle-jet.md_
+_Data refreshed 2026-12-07. Agent-readable source: https://designrr.vercel.app/systems/oracle-jet.md_

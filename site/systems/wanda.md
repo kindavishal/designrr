@@ -16,20 +16,20 @@
 | Dark mode / RTL | yes / not detected |
 | Package size (unpacked) | 968 KB |
 | License | Apache-2.0 |
-| Last activity | 2026-11-30 |
+| Last activity | 2026-12-03 |
 | Docs | https://design.wonderflow.ai |
 | Source | https://github.com/wonderflow-bv/wanda |
 
 ## Public usage & feedback
-Numbers as reported by each source on 2026-11-30; nothing is estimated.
+Numbers as reported by each source on 2026-12-07; nothing is estimated.
 
 | Signal | Value | Source |
 |---|---|---|
 | GitHub stars | 239 | GitHub API (wonderflow-bv/wanda) |
 | GitHub forks | 28 | GitHub API |
-| Contributors (incl. anonymous) | 14 | GitHub API |
+| Contributors (incl. anonymous) | 15 | GitHub API |
 | Issues closed / open | 165 / 0 (100% closed) | GitHub API |
-| npm weekly downloads | 3.2k | npm (`@wonderflow/react-components` 17.7.1) |
+| npm weekly downloads | 2.2k | npm (`@wonderflow/react-components` 17.8.0) |
 
 ## AI resources (use these first)
 - llms.txt: not published
@@ -80,4 +80,4 @@ Then follow the framework setup in the official getting-started guide: https://d
 
 Quality gate: activity **active**; traction via orgBacked.
 
-_Data refreshed 2026-11-30. Agent-readable source: https://designrr.vercel.app/systems/wanda.md_
+_Data refreshed 2026-12-07. Agent-readable source: https://designrr.vercel.app/systems/wanda.md_

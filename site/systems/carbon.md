@@ -13,15 +13,15 @@
 | Install | npm package with a bundler (Vite, Next.js, …) (requires: bundler) |
 | Good for | enterprise, data-dense, dashboard, b2b, accessibility-critical; shapes: app-dashboard, forms-flows |
 | Dark mode / RTL | yes / yes |
-| Package size (unpacked) | 5.6k KB |
+| Package size (unpacked) | 5.8k KB |
 | License | Apache-2.0 |
-| Last activity | 2026-11-30 |
+| Last activity | 2026-12-07 |
 | Docs | https://carbondesignsystem.com |
 | Source | https://github.com/carbon-design-system/carbon |
 | Same family | [Carbon Components Svelte](carbon-svelte.md), [Carbon for IBM Products](carbon-ibm-products.md) |
 
 ## Public usage & feedback
-Numbers as reported by each source on 2026-11-30; nothing is estimated.
+Numbers as reported by each source on 2026-12-07; nothing is estimated.
 
 | Signal | Value | Source |
 |---|---|---|
@@ -29,7 +29,7 @@ Numbers as reported by each source on 2026-11-30; nothing is estimated.
 | GitHub forks | 2.3k | GitHub API |
 | Contributors (incl. anonymous) | 721 | GitHub API |
 | Issues closed / open | 10.5k / 1.1k (91% closed) | GitHub API |
-| npm weekly downloads | 165.5k | npm (`@carbon/react` 1.121.0) |
+| npm weekly downloads | 197.2k | npm (`@carbon/react` 1.122.1) |
 
 ## AI resources (use these first)
 - **llms.txt:** https://carbondesignsystem.com/llms.txt
@@ -46,7 +46,7 @@ Numbers as reported by each source on 2026-11-30; nothing is estimated.
 ## Consider an alternative if
 - you need a no-build page (plain HTML from a CDN). This needs a bundler.
 
-_Hand-written guide for v1, checked against https://github.com/carbon-design-system/carbon/blob/main/packages/react/README.md on 2026-11-05; latest release 1.121.0._
+_Hand-written guide for v1, checked against https://github.com/carbon-design-system/carbon/blob/main/packages/react/README.md on 2026-11-05; latest release 1.122.1._
 
 ## Install
 ```bash
@@ -104,4 +104,4 @@ Carbon is intentionally opinionated: pick one of the four themes and customise t
 
 Quality gate: activity **active**; traction via stars, npm, orgBacked.
 
-_Data refreshed 2026-11-30. Agent-readable source: https://designrr.vercel.app/systems/carbon.md_
+_Data refreshed 2026-12-07. Agent-readable source: https://designrr.vercel.app/systems/carbon.md_

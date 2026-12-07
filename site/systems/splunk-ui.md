@@ -16,15 +16,15 @@
 | Dark mode / RTL | not detected / not detected |
 | Package size (unpacked) | 4.2k KB |
 | License | Apache-2.0 |
-| Last activity | 2026-11-16 |
+| Last activity | 2026-12-02 |
 | Docs | https://splunkui.splunk.com |
 
 ## Public usage & feedback
-Numbers as reported by each source on 2026-11-30; nothing is estimated.
+Numbers as reported by each source on 2026-12-07; nothing is estimated.
 
 | Signal | Value | Source |
 |---|---|---|
-| npm weekly downloads | 4.9k | npm (`@splunk/react-ui` 5.18.1) |
+| npm weekly downloads | 6.1k | npm (`@splunk/react-ui` 5.19.0) |
 
 ## AI resources (use these first)
 - **llms.txt:** https://splunkui.splunk.com/llms.txt
@@ -73,6 +73,6 @@ Then follow the framework setup in the official getting-started guide: https://s
 | Accessibility guidance shipped with the source | 0/5 |
 | Dedicated documentation site | 5/5 |
 
-Quality gate: activity **active**; traction via orgBacked. Notes: AI-readiness 30 < 45.
+Quality gate: activity **active**; traction via npm, orgBacked. Notes: AI-readiness 30 < 45.
 
-_Data refreshed 2026-11-30. Agent-readable source: https://designrr.vercel.app/systems/splunk-ui.md_
+_Data refreshed 2026-12-07. Agent-readable source: https://designrr.vercel.app/systems/splunk-ui.md_

@@ -15,20 +15,20 @@
 | Dark mode / RTL | yes / yes |
 | Package size (unpacked) | 3.1k KB |
 | License | Apache-2.0 |
-| Last activity | 2026-11-26 |
+| Last activity | 2026-12-04 |
 | Docs | https://ui.docs.amplify.aws |
 | Source | https://github.com/aws-amplify/amplify-ui |
 
 ## Public usage & feedback
-Numbers as reported by each source on 2026-11-30; nothing is estimated.
+Numbers as reported by each source on 2026-12-07; nothing is estimated.
 
 | Signal | Value | Source |
 |---|---|---|
 | GitHub stars | 1.1k | GitHub API (aws-amplify/amplify-ui) |
-| GitHub forks | 350 | GitHub API |
+| GitHub forks | 351 | GitHub API |
 | Contributors (incl. anonymous) | 166 | GitHub API |
-| Issues closed / open | 1.1k / 194 (85% closed) | GitHub API |
-| npm weekly downloads | 569.3k | npm (`@aws-amplify/ui-react` 6.15.7) |
+| Issues closed / open | 1.1k / 195 (85% closed) | GitHub API |
+| npm weekly downloads | 657.8k | npm (`@aws-amplify/ui-react` 6.15.8) |
 
 ## AI resources (use these first)
 - llms.txt: not published
@@ -78,4 +78,4 @@ Then follow the framework setup in the official getting-started guide: https://u
 
 Quality gate: activity **active**; traction via stars, npm, orgBacked. Notes: AI-readiness 35 < 45.
 
-_Data refreshed 2026-11-30. Agent-readable source: https://designrr.vercel.app/systems/amplify-ui.md_
+_Data refreshed 2026-12-07. Agent-readable source: https://designrr.vercel.app/systems/amplify-ui.md_

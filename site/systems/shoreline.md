@@ -13,14 +13,14 @@
 | Install | npm package with a bundler (Vite, Next.js, …) (requires: bundler) |
 | Good for | ecommerce, admin |
 | Dark mode / RTL | not detected / not detected |
-| Package size (unpacked) | 3.3k KB |
+| Package size (unpacked) | 3.7k KB |
 | License | — |
-| Last activity | 2026-11-10 |
+| Last activity | 2026-12-01 |
 | Docs | https://shoreline.vtex.com |
 | Source | https://github.com/vtex/shoreline |
 
 ## Public usage & feedback
-Numbers as reported by each source on 2026-11-30; nothing is estimated.
+Numbers as reported by each source on 2026-12-07; nothing is estimated.
 
 | Signal | Value | Source |
 |---|---|---|
@@ -28,7 +28,7 @@ Numbers as reported by each source on 2026-11-30; nothing is estimated.
 | GitHub forks | 9 | GitHub API |
 | Contributors (incl. anonymous) | 69 | GitHub API |
 | Issues closed / open | 599 / 96 (86% closed) | GitHub API |
-| npm weekly downloads | 3.3k | npm (`@vtex/shoreline` 1.12.21) |
+| npm weekly downloads | 5.4k | npm (`@vtex/shoreline` 1.13.0) |
 
 ## AI resources (use these first)
 - llms.txt: not published
@@ -77,6 +77,6 @@ Then follow the framework setup in the official getting-started guide: https://s
 | Accessibility guidance shipped with the source | 5/5 |
 | Dedicated documentation site | 5/5 |
 
-Quality gate: activity **active**; traction via orgBacked.
+Quality gate: activity **active**; traction via npm, orgBacked.
 
-_Data refreshed 2026-11-30. Agent-readable source: https://designrr.vercel.app/systems/shoreline.md_
+_Data refreshed 2026-12-07. Agent-readable source: https://designrr.vercel.app/systems/shoreline.md_

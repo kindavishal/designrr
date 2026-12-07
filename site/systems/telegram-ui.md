@@ -20,15 +20,15 @@
 | Source | https://github.com/telegram-mini-apps-dev/TelegramUI |
 
 ## Public usage & feedback
-Numbers as reported by each source on 2026-11-30; nothing is estimated.
+Numbers as reported by each source on 2026-12-07; nothing is estimated.
 
 | Signal | Value | Source |
 |---|---|---|
-| GitHub stars | 874 | GitHub API (telegram-mini-apps-dev/TelegramUI) |
+| GitHub stars | 876 | GitHub API (telegram-mini-apps-dev/TelegramUI) |
 | GitHub forks | 96 | GitHub API |
 | Contributors (incl. anonymous) | 18 | GitHub API |
 | Issues closed / open | 35 / 40 (47% closed) | GitHub API |
-| npm weekly downloads | 9.6k | npm (`@telegram-apps/telegram-ui` 2.1.13) |
+| npm weekly downloads | 9.7k | npm (`@telegram-apps/telegram-ui` 2.1.13) |
 
 ## AI resources (use these first)
 - llms.txt: not published
@@ -36,7 +36,7 @@ Numbers as reported by each source on 2026-11-30; nothing is estimated.
 
 ## Consider an alternative if
 - you need a no-build page (plain HTML from a CDN). This needs a bundler.
-- maintenance has slowed (last activity 411 days ago).
+- maintenance has slowed (last activity 418 days ago).
 - you rely on agent tooling. This system has few machine-readable resources.
 
 _Generated guide (no hand-written guide yet). Prefer the official llms.txt / MCP server for exact setup._
@@ -75,6 +75,6 @@ Then follow the framework setup in the official getting-started guide: https://t
 | Accessibility guidance shipped with the source | 5/5 |
 | Dedicated documentation site | 5/5 |
 
-Quality gate: activity **watch**; traction via npm. Notes: Last activity 411 days ago (12-24 months).
+Quality gate: activity **watch**; traction via npm. Notes: Last activity 418 days ago (12-24 months).
 
-_Data refreshed 2026-11-30. Agent-readable source: https://designrr.vercel.app/systems/telegram-ui.md_
+_Data refreshed 2026-12-07. Agent-readable source: https://designrr.vercel.app/systems/telegram-ui.md_

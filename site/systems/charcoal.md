@@ -14,22 +14,22 @@
 | Install | npm package with a bundler (Vite, Next.js, …) (requires: bundler) |
 | Good for | consumer, creative, content |
 | Dark mode / RTL | yes / not detected |
-| Package size (unpacked) | 1.9k KB |
+| Package size (unpacked) | 2.0k KB |
 | License | Apache-2.0 |
-| Last activity | 2026-11-30 |
+| Last activity | 2026-12-07 |
 | Docs | https://pixiv.github.io/charcoal/ |
 | Source | https://github.com/pixiv/charcoal |
 
 ## Public usage & feedback
-Numbers as reported by each source on 2026-11-30; nothing is estimated.
+Numbers as reported by each source on 2026-12-07; nothing is estimated.
 
 | Signal | Value | Source |
 |---|---|---|
-| GitHub stars | 379 | GitHub API (pixiv/charcoal) |
+| GitHub stars | 382 | GitHub API (pixiv/charcoal) |
 | GitHub forks | 56 | GitHub API |
 | Contributors (incl. anonymous) | 49 | GitHub API |
 | Issues closed / open | 72 / 7 (91% closed) | GitHub API |
-| npm weekly downloads | 9.2k | npm (`@charcoal-ui/react` 6.3.0) |
+| npm weekly downloads | 10.5k | npm (`@charcoal-ui/react` 6.4.1) |
 
 ## AI resources (use these first)
 - llms.txt: not published
@@ -79,4 +79,4 @@ Then follow the framework setup in the official getting-started guide: https://p
 
 Quality gate: activity **active**; traction via npm, orgBacked. Notes: AI-readiness 25 < 45.
 
-_Data refreshed 2026-11-30. Agent-readable source: https://designrr.vercel.app/systems/charcoal.md_
+_Data refreshed 2026-12-07. Agent-readable source: https://designrr.vercel.app/systems/charcoal.md_

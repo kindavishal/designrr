@@ -15,20 +15,20 @@
 | Dark mode / RTL | yes / yes |
 | Package size (unpacked) | 86 KB |
 | License | MIT |
-| Last activity | 2026-11-24 |
+| Last activity | 2026-12-07 |
 | Docs | https://saas-ui.dev |
 | Source | https://github.com/saas-js/saas-ui |
 
 ## Public usage & feedback
-Numbers as reported by each source on 2026-11-30; nothing is estimated.
+Numbers as reported by each source on 2026-12-07; nothing is estimated.
 
 | Signal | Value | Source |
 |---|---|---|
 | GitHub stars | 1.7k | GitHub API (saas-js/saas-ui) |
-| GitHub forks | 169 | GitHub API |
+| GitHub forks | 170 | GitHub API |
 | Contributors (incl. anonymous) | 40 | GitHub API |
 | Issues closed / open | 173 / 1 (99% closed) | GitHub API |
-| npm weekly downloads | 8.1k | npm (`@saas-ui/react` 3.0.0) |
+| npm weekly downloads | 10.8k | npm (`@saas-ui/react` 3.0.0) |
 
 ## AI resources (use these first)
 - **llms.txt:** https://saas-ui.dev/llms.txt
@@ -81,4 +81,4 @@ Then follow the framework setup in the official getting-started guide: https://s
 
 Quality gate: activity **active**; traction via stars, npm.
 
-_Data refreshed 2026-11-30. Agent-readable source: https://designrr.vercel.app/systems/saas-ui.md_
+_Data refreshed 2026-12-07. Agent-readable source: https://designrr.vercel.app/systems/saas-ui.md_

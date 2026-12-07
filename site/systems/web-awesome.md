@@ -15,20 +15,20 @@
 | Dark mode / RTL | yes / not detected |
 | Package size (unpacked) | 20.5k KB |
 | License | MIT |
-| Last activity | 2026-11-24 |
+| Last activity | 2026-12-03 |
 | Docs | https://webawesome.com |
 | Source | https://github.com/shoelace-style/webawesome |
 
 ## Public usage & feedback
-Numbers as reported by each source on 2026-11-30; nothing is estimated.
+Numbers as reported by each source on 2026-12-07; nothing is estimated.
 
 | Signal | Value | Source |
 |---|---|---|
 | GitHub stars | 1.4k | GitHub API (shoelace-style/webawesome) |
 | GitHub forks | 224 | GitHub API |
-| Contributors (incl. anonymous) | 174 | GitHub API |
-| Issues closed / open | 1.0k / 39 (96% closed) | GitHub API |
-| npm weekly downloads | 221.6k | npm (`@awesome.me/webawesome` 3.15.0) |
+| Contributors (incl. anonymous) | 175 | GitHub API |
+| Issues closed / open | 1.0k / 36 (97% closed) | GitHub API |
+| npm weekly downloads | 195.1k | npm (`@awesome.me/webawesome` 3.15.0) |
 
 ## AI resources (use these first)
 - **llms.txt:** https://webawesome.com/llms.txt
@@ -88,4 +88,4 @@ One class re-brands everything: `wa-brand-<hue>` on `<html>`. Finer control: ove
 
 Quality gate: activity **active**; traction via stars, npm, orgBacked.
 
-_Data refreshed 2026-11-30. Agent-readable source: https://designrr.vercel.app/systems/web-awesome.md_
+_Data refreshed 2026-12-07. Agent-readable source: https://designrr.vercel.app/systems/web-awesome.md_

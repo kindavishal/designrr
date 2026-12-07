@@ -21,7 +21,7 @@
 | Source | https://github.com/pinterest/gestalt |
 
 ## Public usage & feedback
-Numbers as reported by each source on 2026-11-30; nothing is estimated.
+Numbers as reported by each source on 2026-12-07; nothing is estimated.
 
 | Signal | Value | Source |
 |---|---|---|
@@ -29,7 +29,7 @@ Numbers as reported by each source on 2026-11-30; nothing is estimated.
 | GitHub forks | 390 | GitHub API |
 | Contributors (incl. anonymous) | 152 | GitHub API |
 | Issues closed / open | 0 / 0 | GitHub API |
-| npm weekly downloads | 3.3k | npm (`gestalt` 177.0.12) |
+| npm weekly downloads | 19.1k | npm (`gestalt` 177.0.12) |
 
 ## AI resources (use these first)
 - llms.txt: not published
@@ -77,6 +77,6 @@ Then follow the framework setup in the official getting-started guide: https://g
 | Accessibility guidance shipped with the source | 5/5 |
 | Dedicated documentation site | 5/5 |
 
-Quality gate: activity **active**; traction via stars, orgBacked. Notes: AI-readiness 35 < 45.
+Quality gate: activity **active**; traction via stars, npm, orgBacked. Notes: AI-readiness 35 < 45.
 
-_Data refreshed 2026-11-30. Agent-readable source: https://designrr.vercel.app/systems/gestalt.md_
+_Data refreshed 2026-12-07. Agent-readable source: https://designrr.vercel.app/systems/gestalt.md_

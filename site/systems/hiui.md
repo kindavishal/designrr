@@ -20,7 +20,7 @@
 | Source | https://github.com/XiaoMi/hiui |
 
 ## Public usage & feedback
-Numbers as reported by each source on 2026-11-30; nothing is estimated.
+Numbers as reported by each source on 2026-12-07; nothing is estimated.
 
 | Signal | Value | Source |
 |---|---|---|
@@ -28,7 +28,7 @@ Numbers as reported by each source on 2026-11-30; nothing is estimated.
 | GitHub forks | 119 | GitHub API |
 | Contributors (incl. anonymous) | 70 | GitHub API |
 | Issues closed / open | 1.5k / 71 (95% closed) | GitHub API |
-| npm weekly downloads | 1.4k | npm (`@hi-ui/hiui` 5.0.0) |
+| npm weekly downloads | 3.1k | npm (`@hi-ui/hiui` 5.0.0) |
 
 ## AI resources (use these first)
 - llms.txt: not published
@@ -78,4 +78,4 @@ Then follow the framework setup in the official getting-started guide: https://w
 
 Quality gate: activity **active**; traction via orgBacked. Notes: AI-readiness 40 < 45.
 
-_Data refreshed 2026-11-30. Agent-readable source: https://designrr.vercel.app/systems/hiui.md_
+_Data refreshed 2026-12-07. Agent-readable source: https://designrr.vercel.app/systems/hiui.md_

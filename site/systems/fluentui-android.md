@@ -20,11 +20,11 @@
 | Same family | [Fluent UI](fluent-ui.md), [Fluent UI Blazor](fluentui-blazor.md), [Fluent UI Apple](fluentui-apple.md) |
 
 ## Public usage & feedback
-Numbers as reported by each source on 2026-11-30; nothing is estimated.
+Numbers as reported by each source on 2026-12-07; nothing is estimated.
 
 | Signal | Value | Source |
 |---|---|---|
-| GitHub stars | 689 | GitHub API (microsoft/fluentui-android) |
+| GitHub stars | 690 | GitHub API (microsoft/fluentui-android) |
 | GitHub forks | 131 | GitHub API |
 | Contributors (incl. anonymous) | 63 | GitHub API |
 | Issues closed / open | 67 / 4 (94% closed) | GitHub API |
@@ -73,4 +73,4 @@ See https://github.com/microsoft/fluentui-android for installation.
 
 Quality gate: activity **active**; traction via orgBacked. Notes: AI-readiness 40 < 45.
 
-_Data refreshed 2026-11-30. Agent-readable source: https://designrr.vercel.app/systems/fluentui-android.md_
+_Data refreshed 2026-12-07. Agent-readable source: https://designrr.vercel.app/systems/fluentui-android.md_

@@ -15,20 +15,20 @@
 | Dark mode / RTL | yes / not detected |
 | Package size (unpacked) | 15.4k KB |
 | License | MIT |
-| Last activity | 2026-11-30 |
+| Last activity | 2026-12-03 |
 | Docs | https://po-ui.io |
 | Source | https://github.com/po-ui/po-angular |
 
 ## Public usage & feedback
-Numbers as reported by each source on 2026-11-30; nothing is estimated.
+Numbers as reported by each source on 2026-12-07; nothing is estimated.
 
 | Signal | Value | Source |
 |---|---|---|
 | GitHub stars | 1.0k | GitHub API (po-ui/po-angular) |
 | GitHub forks | 244 | GitHub API |
-| Contributors (incl. anonymous) | 99 | GitHub API |
+| Contributors (incl. anonymous) | 100 | GitHub API |
 | Issues closed / open | 525 / 89 (86% closed) | GitHub API |
-| npm weekly downloads | 5.4k | npm (`@po-ui/ng-components` 22.0.0) |
+| npm weekly downloads | 8.1k | npm (`@po-ui/ng-components` 22.1.0) |
 
 ## AI resources (use these first)
 - **llms.txt:** https://po-ui.io/llms.txt
@@ -83,4 +83,4 @@ Then follow the framework setup in the official getting-started guide: https://p
 
 Quality gate: activity **active**; traction via stars, npm, orgBacked.
 
-_Data refreshed 2026-11-30. Agent-readable source: https://designrr.vercel.app/systems/po-ui.md_
+_Data refreshed 2026-12-07. Agent-readable source: https://designrr.vercel.app/systems/po-ui.md_

@@ -15,12 +15,12 @@
 | Dark mode / RTL | not detected / yes |
 | Package size (unpacked) | 10.4k KB |
 | License | MIT |
-| Last activity | 2026-10-23 |
+| Last activity | 2026-12-02 |
 | Docs | https://design-system.agriculture.gov.au |
 | Source | https://github.com/agriculturegovau/agds-next |
 
 ## Public usage & feedback
-Numbers as reported by each source on 2026-11-30; nothing is estimated.
+Numbers as reported by each source on 2026-12-07; nothing is estimated.
 
 | Signal | Value | Source |
 |---|---|---|
@@ -28,7 +28,7 @@ Numbers as reported by each source on 2026-11-30; nothing is estimated.
 | GitHub forks | 32 | GitHub API |
 | Contributors (incl. anonymous) | 22 | GitHub API |
 | Issues closed / open | 3 / 5 (38% closed) | GitHub API |
-| npm weekly downloads | 719 | npm (`@ag.ds-next/react` 1.36.0) |
+| npm weekly downloads | 828 | npm (`@ag.ds-next/react` 1.36.1) |
 
 ## AI resources (use these first)
 - llms.txt: not published
@@ -79,4 +79,4 @@ Then follow the framework setup in the official getting-started guide: https://d
 
 Quality gate: activity **active**; traction via orgBacked. Notes: AI-readiness 40 < 45.
 
-_Data refreshed 2026-11-30. Agent-readable source: https://designrr.vercel.app/systems/agds.md_
+_Data refreshed 2026-12-07. Agent-readable source: https://designrr.vercel.app/systems/agds.md_

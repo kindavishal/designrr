@@ -19,16 +19,16 @@
 | Source | https://github.com/bdlukaa/fluent_ui |
 
 ## Public usage & feedback
-Numbers as reported by each source on 2026-11-30; nothing is estimated.
+Numbers as reported by each source on 2026-12-07; nothing is estimated.
 
 | Signal | Value | Source |
 |---|---|---|
 | GitHub stars | 3.5k | GitHub API (bdlukaa/fluent_ui) |
-| GitHub forks | 513 | GitHub API |
+| GitHub forks | 512 | GitHub API |
 | Contributors (incl. anonymous) | 127 | GitHub API |
 | Issues closed / open | 818 / 21 (97% closed) | GitHub API |
 | pub.dev likes | 3.2k | pub.dev (`fluent_ui`) |
-| pub.dev downloads (30 days) | 27.5k | pub.dev |
+| pub.dev downloads (30 days) | 28.4k | pub.dev |
 
 ## AI resources (use these first)
 - llms.txt: not published
@@ -75,4 +75,4 @@ flutter pub add fluent_ui
 
 Quality gate: activity **active**; traction via stars, pub. Notes: AI-readiness 20 < 45.
 
-_Data refreshed 2026-11-30. Agent-readable source: https://designrr.vercel.app/systems/fluent-ui-flutter.md_
+_Data refreshed 2026-12-07. Agent-readable source: https://designrr.vercel.app/systems/fluent-ui-flutter.md_

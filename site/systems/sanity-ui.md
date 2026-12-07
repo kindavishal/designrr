@@ -15,20 +15,20 @@
 | Dark mode / RTL | yes / not detected |
 | Package size (unpacked) | 1.6k KB |
 | License | MIT |
-| Last activity | 2026-11-26 |
+| Last activity | 2026-12-07 |
 | Docs | https://www.sanity.io/ui |
 | Source | https://github.com/sanity-io/ui |
 
 ## Public usage & feedback
-Numbers as reported by each source on 2026-11-30; nothing is estimated.
+Numbers as reported by each source on 2026-12-07; nothing is estimated.
 
 | Signal | Value | Source |
 |---|---|---|
 | GitHub stars | 178 | GitHub API (sanity-io/ui) |
 | GitHub forks | 24 | GitHub API |
 | Contributors (incl. anonymous) | 39 | GitHub API |
-| Issues closed / open | 30 / 15 (67% closed) | GitHub API |
-| npm weekly downloads | 3.1M | npm (`@sanity/ui` 4.4.14) |
+| Issues closed / open | 31 / 15 (67% closed) | GitHub API |
+| npm weekly downloads | 3.5M | npm (`@sanity/ui` 4.4.15) |
 
 ## AI resources (use these first)
 - **llms.txt:** https://www.sanity.io/llms.txt
@@ -80,4 +80,4 @@ Then follow the framework setup in the official getting-started guide: https://w
 
 Quality gate: activity **active**; traction via npm, orgBacked.
 
-_Data refreshed 2026-11-30. Agent-readable source: https://designrr.vercel.app/systems/sanity-ui.md_
+_Data refreshed 2026-12-07. Agent-readable source: https://designrr.vercel.app/systems/sanity-ui.md_

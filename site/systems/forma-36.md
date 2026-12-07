@@ -15,20 +15,20 @@
 | Dark mode / RTL | not detected / not detected |
 | Package size (unpacked) | 31 KB |
 | License | MIT |
-| Last activity | 2026-11-30 |
+| Last activity | 2026-12-02 |
 | Docs | https://f36.contentful.com |
 | Source | https://github.com/contentful/forma-36 |
 
 ## Public usage & feedback
-Numbers as reported by each source on 2026-11-30; nothing is estimated.
+Numbers as reported by each source on 2026-12-07; nothing is estimated.
 
 | Signal | Value | Source |
 |---|---|---|
-| GitHub stars | 361 | GitHub API (contentful/forma-36) |
+| GitHub stars | 362 | GitHub API (contentful/forma-36) |
 | GitHub forks | 82 | GitHub API |
-| Contributors (incl. anonymous) | 165 | GitHub API |
-| Issues closed / open | 247 / 12 (95% closed) | GitHub API |
-| npm weekly downloads | 326.1k | npm (`@contentful/f36-components` 6.36.0) |
+| Contributors (incl. anonymous) | 166 | GitHub API |
+| Issues closed / open | 247 / 13 (95% closed) | GitHub API |
+| npm weekly downloads | 385.2k | npm (`@contentful/f36-components` 6.36.0) |
 
 ## AI resources (use these first)
 - llms.txt: not published
@@ -80,4 +80,4 @@ Then follow the framework setup in the official getting-started guide: https://f
 
 Quality gate: activity **active**; traction via npm, orgBacked.
 
-_Data refreshed 2026-11-30. Agent-readable source: https://designrr.vercel.app/systems/forma-36.md_
+_Data refreshed 2026-12-07. Agent-readable source: https://designrr.vercel.app/systems/forma-36.md_

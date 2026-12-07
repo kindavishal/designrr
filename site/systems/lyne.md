@@ -16,20 +16,20 @@
 | Dark mode / RTL | yes / not detected |
 | Package size (unpacked) | 10.4k KB |
 | License | MIT |
-| Last activity | 2026-11-30 |
+| Last activity | 2026-12-07 |
 | Docs | https://lyne-storybook.app.sbb.ch |
 | Source | https://github.com/sbb-design-systems/lyne-components |
 
 ## Public usage & feedback
-Numbers as reported by each source on 2026-11-30; nothing is estimated.
+Numbers as reported by each source on 2026-12-07; nothing is estimated.
 
 | Signal | Value | Source |
 |---|---|---|
 | GitHub stars | 71 | GitHub API (sbb-design-systems/lyne-components) |
 | GitHub forks | 21 | GitHub API |
 | Contributors (incl. anonymous) | 51 | GitHub API |
-| Issues closed / open | 850 / 54 (94% closed) | GitHub API |
-| npm weekly downloads | 2.1k | npm (`@sbb-esta/lyne-elements` 5.14.0) |
+| Issues closed / open | 855 / 53 (94% closed) | GitHub API |
+| npm weekly downloads | 2.2k | npm (`@sbb-esta/lyne-elements` 5.15.0) |
 
 ## AI resources (use these first)
 - llms.txt: not published
@@ -80,4 +80,4 @@ Then follow the framework setup in the official getting-started guide: https://l
 
 Quality gate: activity **active**; traction via orgBacked. Notes: AI-readiness 25 < 45.
 
-_Data refreshed 2026-11-30. Agent-readable source: https://designrr.vercel.app/systems/lyne.md_
+_Data refreshed 2026-12-07. Agent-readable source: https://designrr.vercel.app/systems/lyne.md_

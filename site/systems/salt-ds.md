@@ -16,20 +16,20 @@
 | Dark mode / RTL | yes / yes |
 | Package size (unpacked) | 6.7k KB |
 | License | Apache-2.0 |
-| Last activity | 2026-11-27 |
+| Last activity | 2026-12-07 |
 | Docs | https://www.saltdesignsystem.com |
 | Source | https://github.com/jpmorganchase/salt-ds |
 
 ## Public usage & feedback
-Numbers as reported by each source on 2026-11-30; nothing is estimated.
+Numbers as reported by each source on 2026-12-07; nothing is estimated.
 
 | Signal | Value | Source |
 |---|---|---|
 | GitHub stars | 220 | GitHub API (jpmorganchase/salt-ds) |
-| GitHub forks | 148 | GitHub API |
+| GitHub forks | 150 | GitHub API |
 | Contributors (incl. anonymous) | 68 | GitHub API |
 | Issues closed / open | 2.6k / 150 (94% closed) | GitHub API |
-| npm weekly downloads | 8.1k | npm (`@salt-ds/core` 1.76.0) |
+| npm weekly downloads | 11.7k | npm (`@salt-ds/core` 1.77.0) |
 
 ## AI resources (use these first)
 - **llms.txt:** https://www.saltdesignsystem.com/llms.txt
@@ -40,7 +40,7 @@ Numbers as reported by each source on 2026-11-30; nothing is estimated.
 - you are not that brand. J.P. Morgan identity by default (themeable).
 - you need a no-build page (plain HTML from a CDN). This needs a bundler.
 
-_Hand-written guide for v1, checked against https://github.com/jpmorganchase/salt-ds/blob/main/README.md on 2026-11-05; latest release 1.76.0._
+_Hand-written guide for v1, checked against https://github.com/jpmorganchase/salt-ds/blob/main/README.md on 2026-11-05; latest release 1.77.0._
 
 ## Install
 ```bash
@@ -86,4 +86,4 @@ import { SaltProvider, Button } from '@salt-ds/core';
 
 Quality gate: activity **active**; traction via npm, orgBacked.
 
-_Data refreshed 2026-11-30. Agent-readable source: https://designrr.vercel.app/systems/salt-ds.md_
+_Data refreshed 2026-12-07. Agent-readable source: https://designrr.vercel.app/systems/salt-ds.md_

@@ -21,15 +21,15 @@
 | Same family | [react-dsfr](react-dsfr.md) |
 
 ## Public usage & feedback
-Numbers as reported by each source on 2026-11-30; nothing is estimated.
+Numbers as reported by each source on 2026-12-07; nothing is estimated.
 
 | Signal | Value | Source |
 |---|---|---|
-| GitHub stars | 404 | GitHub API (GouvernementFR/dsfr) |
+| GitHub stars | 405 | GitHub API (GouvernementFR/dsfr) |
 | GitHub forks | 237 | GitHub API |
 | Contributors (incl. anonymous) | 32 | GitHub API |
-| Issues closed / open | 227 / 149 (60% closed) | GitHub API |
-| npm weekly downloads | 48.4k | npm (`@gouvfr/dsfr` 1.15.4) |
+| Issues closed / open | 227 / 151 (60% closed) | GitHub API |
+| npm weekly downloads | 54.4k | npm (`@gouvfr/dsfr` 1.15.4) |
 
 ## AI resources (use these first)
 - llms.txt: not published
@@ -78,4 +78,4 @@ Then follow the framework setup in the official getting-started guide: https://w
 
 Quality gate: activity **active**; traction via npm, orgBacked. Notes: AI-readiness 15 < 45.
 
-_Data refreshed 2026-11-30. Agent-readable source: https://designrr.vercel.app/systems/dsfr.md_
+_Data refreshed 2026-12-07. Agent-readable source: https://designrr.vercel.app/systems/dsfr.md_

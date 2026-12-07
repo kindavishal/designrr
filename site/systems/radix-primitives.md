@@ -13,23 +13,23 @@
 | Install | npm package with a bundler (Vite, Next.js, …) (requires: bundler) |
 | Good for | custom-brand, saas |
 | Dark mode / RTL | not detected / yes |
-| Package size (unpacked) | 103 KB |
+| Package size (unpacked) | 104 KB |
 | License | MIT |
-| Last activity | 2026-10-14 |
+| Last activity | 2026-12-06 |
 | Docs | https://www.radix-ui.com/primitives/docs |
 | Source | https://github.com/radix-ui/primitives |
 | Same family | [Radix Themes](radix-themes.md) |
 
 ## Public usage & feedback
-Numbers as reported by each source on 2026-11-30; nothing is estimated.
+Numbers as reported by each source on 2026-12-07; nothing is estimated.
 
 | Signal | Value | Source |
 |---|---|---|
-| GitHub stars | 19.7k | GitHub API (radix-ui/primitives) |
-| GitHub forks | 1.3k | GitHub API |
-| Contributors (incl. anonymous) | 125 | GitHub API |
-| Issues closed / open | 1.7k / 146 (92% closed) | GitHub API |
-| npm weekly downloads | 26.2M | npm (`radix-ui` 1.8.1) |
+| GitHub stars | 19.8k | GitHub API (radix-ui/primitives) |
+| GitHub forks | 1.4k | GitHub API |
+| Contributors (incl. anonymous) | 126 | GitHub API |
+| Issues closed / open | 1.7k / 147 (92% closed) | GitHub API |
+| npm weekly downloads | 30.2M | npm (`radix-ui` 1.8.3) |
 
 ## AI resources (use these first)
 - llms.txt: not published
@@ -78,4 +78,4 @@ Then follow the framework setup in the official getting-started guide: https://w
 
 Quality gate: activity **active**; traction via stars, npm, orgBacked. Notes: AI-readiness 30 < 45.
 
-_Data refreshed 2026-11-30. Agent-readable source: https://designrr.vercel.app/systems/radix-primitives.md_
+_Data refreshed 2026-12-07. Agent-readable source: https://designrr.vercel.app/systems/radix-primitives.md_

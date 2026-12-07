@@ -16,15 +16,15 @@
 | Dark mode / RTL | not detected / not detected |
 | Package size (unpacked) | 8.0k KB |
 | License | SEE LICENSE IN LICENSE.md |
-| Last activity | 2026-11-17 |
+| Last activity | 2026-12-01 |
 | Docs | https://nordhealth.design |
 
 ## Public usage & feedback
-Numbers as reported by each source on 2026-11-30; nothing is estimated.
+Numbers as reported by each source on 2026-12-07; nothing is estimated.
 
 | Signal | Value | Source |
 |---|---|---|
-| npm weekly downloads | 9.7k | npm (`@nordhealth/components` 5.6.0) |
+| npm weekly downloads | 10.9k | npm (`@nordhealth/components` 5.7.0) |
 
 ## AI resources (use these first)
 - **llms.txt:** https://nordhealth.design/llms.txt
@@ -76,4 +76,4 @@ Then follow the framework setup in the official getting-started guide: https://n
 
 Quality gate: activity **active**; traction via npm, orgBacked. Notes: AI-readiness 35 < 45.
 
-_Data refreshed 2026-11-30. Agent-readable source: https://designrr.vercel.app/systems/nordhealth.md_
+_Data refreshed 2026-12-07. Agent-readable source: https://designrr.vercel.app/systems/nordhealth.md_

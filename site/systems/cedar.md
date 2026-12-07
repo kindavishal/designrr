@@ -16,25 +16,25 @@
 | Dark mode / RTL | not detected / not detected |
 | Package size (unpacked) | 2.2k KB |
 | License | MIT |
-| Last activity | 2026-11-17 |
+| Last activity | 2026-12-03 |
 | Docs | https://cedar.rei.com |
 | Source | https://github.com/rei/rei-cedar |
 
 ## Public usage & feedback
-Numbers as reported by each source on 2026-11-30; nothing is estimated.
+Numbers as reported by each source on 2026-12-07; nothing is estimated.
 
 | Signal | Value | Source |
 |---|---|---|
 | GitHub stars | 55 | GitHub API (rei/rei-cedar) |
 | GitHub forks | 11 | GitHub API |
-| Contributors (incl. anonymous) | 57 | GitHub API |
+| Contributors (incl. anonymous) | 58 | GitHub API |
 | Issues closed / open | 3 / 0 (100% closed) | GitHub API |
-| npm weekly downloads | 335 | npm (`@rei/cedar` 17.1.0) |
+| npm weekly downloads | 1.8k | npm (`@rei/cedar` 17.1.0) |
 
 ## AI resources (use these first)
 - llms.txt: not published
 - MCP server: none found
-- **Design tokens:** https://github.com/rei/rei-cedar/blob/HEAD/src/tokens/adapters.ts
+- **Design tokens:** https://github.com/rei/rei-cedar/blob/HEAD/build/figma/tokens.ts
 
 ## Consider an alternative if
 - you are not that brand. REI brand identity.
@@ -49,7 +49,7 @@ npm install @rei/cedar
 Then follow the framework setup in the official getting-started guide: https://cedar.rei.com
 
 ## Agent tips
-- Design tokens live in the repo (e.g. `src/tokens/adapters.ts`). Map brand colours and type onto these rather than hard-coding values.
+- Design tokens live in the repo (e.g. `build/figma/tokens.ts`). Map brand colours and type onto these rather than hard-coding values.
 - Use the system's own layout, form and feedback components before adding third-party UI libraries.
 
 ## Build checklist (any system)
@@ -79,4 +79,4 @@ Then follow the framework setup in the official getting-started guide: https://c
 
 Quality gate: activity **active**; traction via orgBacked. Notes: AI-readiness 40 < 45.
 
-_Data refreshed 2026-11-30. Agent-readable source: https://designrr.vercel.app/systems/cedar.md_
+_Data refreshed 2026-12-07. Agent-readable source: https://designrr.vercel.app/systems/cedar.md_

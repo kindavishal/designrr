@@ -15,20 +15,20 @@
 | Dark mode / RTL | yes / not detected |
 | Package size (unpacked) | 7.5k KB |
 | License | MIT |
-| Last activity | 2026-11-24 |
+| Last activity | 2026-12-05 |
 | Docs | https://kumo-ui.com |
 | Source | https://github.com/cloudflare/kumo |
 
 ## Public usage & feedback
-Numbers as reported by each source on 2026-11-30; nothing is estimated.
+Numbers as reported by each source on 2026-12-07; nothing is estimated.
 
 | Signal | Value | Source |
 |---|---|---|
 | GitHub stars | 4.3k | GitHub API (cloudflare/kumo) |
-| GitHub forks | 211 | GitHub API |
-| Contributors (incl. anonymous) | 72 | GitHub API |
-| Issues closed / open | 82 / 14 (85% closed) | GitHub API |
-| npm weekly downloads | 830.2k | npm (`@cloudflare/kumo` 2.19.1) |
+| GitHub forks | 216 | GitHub API |
+| Contributors (incl. anonymous) | 73 | GitHub API |
+| Issues closed / open | 84 / 16 (84% closed) | GitHub API |
+| npm weekly downloads | 976.6k | npm (`@cloudflare/kumo` 2.19.1) |
 
 ## AI resources (use these first)
 - **llms.txt:** https://kumo-ui.com/llms.txt
@@ -78,4 +78,4 @@ Then follow the framework setup in the official getting-started guide: https://k
 
 Quality gate: activity **active**; traction via stars, npm, orgBacked. Notes: AI-readiness 40 < 45.
 
-_Data refreshed 2026-11-30. Agent-readable source: https://designrr.vercel.app/systems/cloudflare-kumo.md_
+_Data refreshed 2026-12-07. Agent-readable source: https://designrr.vercel.app/systems/cloudflare-kumo.md_

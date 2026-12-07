@@ -21,15 +21,15 @@
 | Same family | [shadcn/ui](shadcn-ui.md), [shadcn-vue](shadcn-vue.md), [Spartan (shadcn for Angular)](spartan.md), [Zard UI (shadcn for Angular)](zardui.md), [shadcn_ui (Flutter)](shadcn-flutter-ui.md), [React Native Reusables](rn-reusables.md) |
 
 ## Public usage & feedback
-Numbers as reported by each source on 2026-11-30; nothing is estimated.
+Numbers as reported by each source on 2026-12-07; nothing is estimated.
 
 | Signal | Value | Source |
 |---|---|---|
 | GitHub stars | 9.3k | GitHub API (huntabyte/shadcn-svelte) |
-| GitHub forks | 578 | GitHub API |
+| GitHub forks | 576 | GitHub API |
 | Contributors (incl. anonymous) | 204 | GitHub API |
-| Issues closed / open | 1.1k / 39 (97% closed) | GitHub API |
-| npm weekly downloads | 327.0k | npm (`shadcn-svelte` 1.8.2) |
+| Issues closed / open | 1.1k / 40 (96% closed) | GitHub API |
+| npm weekly downloads | 350.9k | npm (`shadcn-svelte` 1.8.2) |
 
 ## AI resources (use these first)
 - **llms.txt:** https://www.shadcn-svelte.com/llms.txt
@@ -88,4 +88,4 @@ Edit the CSS variables in your global stylesheet (`--primary`, `--background`, `
 
 Quality gate: activity **active**; traction via stars, npm.
 
-_Data refreshed 2026-11-30. Agent-readable source: https://designrr.vercel.app/systems/shadcn-svelte.md_
+_Data refreshed 2026-12-07. Agent-readable source: https://designrr.vercel.app/systems/shadcn-svelte.md_

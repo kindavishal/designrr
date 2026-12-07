@@ -13,23 +13,23 @@
 | Install | npm package with a bundler (Vite, Next.js, …) (requires: bundler) |
 | Good for | mobile, ecommerce |
 | Dark mode / RTL | yes / yes |
-| Package size (unpacked) | 15.6k KB |
+| Package size (unpacked) | 11.4k KB |
 | License | MIT |
-| Last activity | 2026-11-30 |
+| Last activity | 2026-12-03 |
 | Docs | https://nutui.jd.com/react |
 | Source | https://github.com/jdf2e/nutui-react |
 | Same family | [NutUI](nutui.md) |
 
 ## Public usage & feedback
-Numbers as reported by each source on 2026-11-30; nothing is estimated.
+Numbers as reported by each source on 2026-12-07; nothing is estimated.
 
 | Signal | Value | Source |
 |---|---|---|
 | GitHub stars | 1.2k | GitHub API (jdf2e/nutui-react) |
-| GitHub forks | 299 | GitHub API |
-| Contributors (incl. anonymous) | 145 | GitHub API |
-| Issues closed / open | 935 / 2 (100% closed) | GitHub API |
-| npm weekly downloads | 3.2k | npm (`@nutui/nutui-react` 4.0.0) |
+| GitHub forks | 300 | GitHub API |
+| Contributors (incl. anonymous) | 146 | GitHub API |
+| Issues closed / open | 935 / 4 (100% closed) | GitHub API |
+| npm weekly downloads | 4.8k | npm (`@nutui/nutui-react` 3.2.0-beta.1) |
 
 ## AI resources (use these first)
 - llms.txt: not published
@@ -78,4 +78,4 @@ Then follow the framework setup in the official getting-started guide: https://n
 
 Quality gate: activity **active**; traction via stars, orgBacked. Notes: AI-readiness 25 < 45.
 
-_Data refreshed 2026-11-30. Agent-readable source: https://designrr.vercel.app/systems/nutui-react.md_
+_Data refreshed 2026-12-07. Agent-readable source: https://designrr.vercel.app/systems/nutui-react.md_

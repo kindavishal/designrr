@@ -15,20 +15,20 @@
 | Dark mode / RTL | yes / yes |
 | Package size (unpacked) | 3.7k KB |
 | License | MIT |
-| Last activity | 2026-11-30 |
+| Last activity | 2026-12-06 |
 | Docs | https://callstack.github.io/react-native-paper/ |
 | Source | https://github.com/callstack/react-native-paper |
 
 ## Public usage & feedback
-Numbers as reported by each source on 2026-11-30; nothing is estimated.
+Numbers as reported by each source on 2026-12-07; nothing is estimated.
 
 | Signal | Value | Source |
 |---|---|---|
 | GitHub stars | 14.5k | GitHub API (callstack/react-native-paper) |
 | GitHub forks | 2.3k | GitHub API |
-| Contributors (incl. anonymous) | 395 | GitHub API |
-| Issues closed / open | 2.5k / 341 (88% closed) | GitHub API |
-| npm weekly downloads | 589.1k | npm (`react-native-paper` 5.15.5) |
+| Contributors (incl. anonymous) | 397 | GitHub API |
+| Issues closed / open | 2.5k / 346 (88% closed) | GitHub API |
+| npm weekly downloads | 661.8k | npm (`react-native-paper` 5.15.5) |
 
 ## AI resources (use these first)
 - **llms.txt:** https://callstack.github.io/react-native-paper/llms.txt
@@ -89,4 +89,4 @@ Generate a full Material 3 colour scheme from one brand colour (the theming guid
 
 Quality gate: activity **active**; traction via stars, npm, orgBacked.
 
-_Data refreshed 2026-11-30. Agent-readable source: https://designrr.vercel.app/systems/react-native-paper.md_
+_Data refreshed 2026-12-07. Agent-readable source: https://designrr.vercel.app/systems/react-native-paper.md_

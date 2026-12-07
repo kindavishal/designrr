@@ -14,14 +14,14 @@
 | Install | npm package with a bundler (Vite, Next.js, …) (requires: bundler) |
 | Good for | education, consumer |
 | Dark mode / RTL | yes / yes |
-| Package size (unpacked) | 65 KB |
+| Package size (unpacked) | 82 KB |
 | License | MIT |
-| Last activity | 2026-11-25 |
+| Last activity | 2026-12-04 |
 | Docs | https://khan.github.io/wonder-blocks/ |
 | Source | https://github.com/Khan/wonder-blocks |
 
 ## Public usage & feedback
-Numbers as reported by each source on 2026-11-30; nothing is estimated.
+Numbers as reported by each source on 2026-12-07; nothing is estimated.
 
 | Signal | Value | Source |
 |---|---|---|
@@ -29,7 +29,7 @@ Numbers as reported by each source on 2026-11-30; nothing is estimated.
 | GitHub forks | 13 | GitHub API |
 | Contributors (incl. anonymous) | 74 | GitHub API |
 | Issues closed / open | 0 / 0 | GitHub API |
-| npm weekly downloads | 44.1k | npm (`@khanacademy/wonder-blocks-core` 12.5.0) |
+| npm weekly downloads | 39.4k | npm (`@khanacademy/wonder-blocks-core` 13.0.0) |
 
 ## AI resources (use these first)
 - llms.txt: not published
@@ -81,4 +81,4 @@ Then follow the framework setup in the official getting-started guide: https://k
 
 Quality gate: activity **active**; traction via npm, orgBacked.
 
-_Data refreshed 2026-11-30. Agent-readable source: https://designrr.vercel.app/systems/wonder-blocks.md_
+_Data refreshed 2026-12-07. Agent-readable source: https://designrr.vercel.app/systems/wonder-blocks.md_

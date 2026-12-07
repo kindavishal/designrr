@@ -16,12 +16,12 @@
 | Dark mode / RTL | not detected / not detected |
 | Package size (unpacked) | 10.3k KB |
 | License | MIT |
-| Last activity | 2026-11-27 |
+| Last activity | 2026-12-04 |
 | Docs | https://mistica-web.vercel.app |
 | Source | https://github.com/Telefonica/mistica |
 
 ## Public usage & feedback
-Numbers as reported by each source on 2026-11-30; nothing is estimated.
+Numbers as reported by each source on 2026-12-07; nothing is estimated.
 
 | Signal | Value | Source |
 |---|---|---|
@@ -29,7 +29,7 @@ Numbers as reported by each source on 2026-11-30; nothing is estimated.
 | GitHub forks | 3 | GitHub API |
 | Contributors (incl. anonymous) | 8 | GitHub API |
 | Issues closed / open | 0 / 2 (0% closed) | GitHub API |
-| npm weekly downloads | 5.7k | npm (`@telefonica/mistica` 18.3.0) |
+| npm weekly downloads | 11.8k | npm (`@telefonica/mistica` 18.4.0) |
 
 ## AI resources (use these first)
 - llms.txt: not published
@@ -79,4 +79,4 @@ Then follow the framework setup in the official getting-started guide: https://m
 
 Quality gate: activity **active**; traction via npm, orgBacked. Notes: AI-readiness 15 < 45.
 
-_Data refreshed 2026-11-30. Agent-readable source: https://designrr.vercel.app/systems/mistica.md_
+_Data refreshed 2026-12-07. Agent-readable source: https://designrr.vercel.app/systems/mistica.md_

@@ -13,22 +13,22 @@
 | Install | CLI copies component source into your repo (requires: tailwind, bundler) |
 | Good for | marketing, dashboard; shapes: marketing-site, app-dashboard |
 | Dark mode / RTL | yes / not detected |
-| Package size (unpacked) | 392 KB |
+| Package size (unpacked) | 393 KB |
 | License | MIT |
-| Last activity | 2026-11-30 |
+| Last activity | 2026-12-01 |
 | Docs | https://tailgrids.com |
 | Source | https://github.com/TailGrids/tailgrids |
 
 ## Public usage & feedback
-Numbers as reported by each source on 2026-11-30; nothing is estimated.
+Numbers as reported by each source on 2026-12-07; nothing is estimated.
 
 | Signal | Value | Source |
 |---|---|---|
 | GitHub stars | 1.7k | GitHub API (TailGrids/tailgrids) |
-| GitHub forks | 135 | GitHub API |
+| GitHub forks | 137 | GitHub API |
 | Contributors (incl. anonymous) | 11 | GitHub API |
 | Issues closed / open | 22 / 0 (100% closed) | GitHub API |
-| npm weekly downloads | 32 | npm (`@tailgrids/cli` 1.5.0) |
+| npm weekly downloads | 538 | npm (`@tailgrids/cli` 1.5.1) |
 
 ## AI resources (use these first)
 - **llms.txt:** https://tailgrids.com/llms.txt
@@ -86,4 +86,4 @@ Then follow the framework setup in the official getting-started guide: https://t
 
 Quality gate: activity **active**; traction via stars.
 
-_Data refreshed 2026-11-30. Agent-readable source: https://designrr.vercel.app/systems/tailgrids.md_
+_Data refreshed 2026-12-07. Agent-readable source: https://designrr.vercel.app/systems/tailgrids.md_

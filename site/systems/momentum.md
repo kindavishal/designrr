@@ -16,20 +16,20 @@
 | Dark mode / RTL | yes / yes |
 | Package size (unpacked) | 9.1k KB |
 | License | MIT |
-| Last activity | 2026-11-27 |
+| Last activity | 2026-12-03 |
 | Docs | https://momentum.design |
 | Source | https://github.com/momentum-design/momentum-design |
 
 ## Public usage & feedback
-Numbers as reported by each source on 2026-11-30; nothing is estimated.
+Numbers as reported by each source on 2026-12-07; nothing is estimated.
 
 | Signal | Value | Source |
 |---|---|---|
 | GitHub stars | 45 | GitHub API (momentum-design/momentum-design) |
-| GitHub forks | 69 | GitHub API |
+| GitHub forks | 71 | GitHub API |
 | Contributors (incl. anonymous) | 51 | GitHub API |
 | Issues closed / open | 47 / 0 (100% closed) | GitHub API |
-| npm weekly downloads | 14.7k | npm (`@momentum-design/components` 0.144.5) |
+| npm weekly downloads | 13.5k | npm (`@momentum-design/components` 0.144.8) |
 
 ## AI resources (use these first)
 - llms.txt: not published
@@ -46,7 +46,7 @@ _Generated guide (no hand-written guide yet). Prefer the official llms.txt / MCP
 ## Install
 No build step needed. From the CDN (pinned to the current release):
 ```html
-<script src="https://cdn.jsdelivr.net/npm/@momentum-design/components@0.144.5/dist/index.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/@momentum-design/components@0.144.8/dist/index.min.js"></script>
 ```
 Check the docs for the recommended files: https://momentum.design
 ```bash
@@ -86,4 +86,4 @@ Then follow the framework setup in the official getting-started guide: https://m
 
 Quality gate: activity **active**; traction via npm, orgBacked.
 
-_Data refreshed 2026-11-30. Agent-readable source: https://designrr.vercel.app/systems/momentum.md_
+_Data refreshed 2026-12-07. Agent-readable source: https://designrr.vercel.app/systems/momentum.md_

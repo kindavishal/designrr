@@ -15,20 +15,20 @@
 | Dark mode / RTL | yes / yes |
 | Package size (unpacked) | 15.8k KB |
 | License | MIT |
-| Last activity | 2026-04-16 |
+| Last activity | 2026-12-07 |
 | Docs | https://ui.vuestic.dev |
 | Source | https://github.com/epicmaxco/vuestic-ui |
 
 ## Public usage & feedback
-Numbers as reported by each source on 2026-11-30; nothing is estimated.
+Numbers as reported by each source on 2026-12-07; nothing is estimated.
 
 | Signal | Value | Source |
 |---|---|---|
 | GitHub stars | 3.7k | GitHub API (epicmaxco/vuestic-ui) |
-| GitHub forks | 352 | GitHub API |
+| GitHub forks | 351 | GitHub API |
 | Contributors (incl. anonymous) | 143 | GitHub API |
-| Issues closed / open | 2.1k / 465 (82% closed) | GitHub API |
-| npm weekly downloads | 10.5k | npm (`vuestic-ui` 1.10.3) |
+| Issues closed / open | 2.1k / 466 (82% closed) | GitHub API |
+| npm weekly downloads | 13.8k | npm (`vuestic-ui` 1.10.3) |
 
 ## AI resources (use these first)
 - llms.txt: not published
@@ -76,4 +76,4 @@ Then follow the framework setup in the official getting-started guide: https://u
 
 Quality gate: activity **active**; traction via stars, npm. Notes: AI-readiness 25 < 45.
 
-_Data refreshed 2026-11-30. Agent-readable source: https://designrr.vercel.app/systems/vuestic-ui.md_
+_Data refreshed 2026-12-07. Agent-readable source: https://designrr.vercel.app/systems/vuestic-ui.md_

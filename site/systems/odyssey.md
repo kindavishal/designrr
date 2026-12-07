@@ -21,15 +21,15 @@
 | Source | https://github.com/okta/odyssey |
 
 ## Public usage & feedback
-Numbers as reported by each source on 2026-11-30; nothing is estimated.
+Numbers as reported by each source on 2026-12-07; nothing is estimated.
 
 | Signal | Value | Source |
 |---|---|---|
 | GitHub stars | 114 | GitHub API (okta/odyssey) |
-| GitHub forks | 33 | GitHub API |
+| GitHub forks | 32 | GitHub API |
 | Contributors (incl. anonymous) | 73 | GitHub API |
 | Issues closed / open | 716 / 0 (100% closed) | GitHub API |
-| npm weekly downloads | 2.8k | npm (`@okta/odyssey-react-mui` 1.74.0) |
+| npm weekly downloads | 3.9k | npm (`@okta/odyssey-react-mui` 1.74.0) |
 
 ## AI resources (use these first)
 - llms.txt: not published
@@ -79,4 +79,4 @@ Then follow the framework setup in the official getting-started guide: https://o
 
 Quality gate: activity **active**; traction via orgBacked. Notes: AI-readiness 30 < 45.
 
-_Data refreshed 2026-11-30. Agent-readable source: https://designrr.vercel.app/systems/odyssey.md_
+_Data refreshed 2026-12-07. Agent-readable source: https://designrr.vercel.app/systems/odyssey.md_

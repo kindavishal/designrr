@@ -20,7 +20,7 @@
 | Source | https://github.com/webtui/webtui |
 
 ## Public usage & feedback
-Numbers as reported by each source on 2026-11-30; nothing is estimated.
+Numbers as reported by each source on 2026-12-07; nothing is estimated.
 
 | Signal | Value | Source |
 |---|---|---|
@@ -76,4 +76,4 @@ Then follow the framework setup in the official getting-started guide: https://w
 
 Quality gate: activity **active**; traction via stars. Notes: AI-readiness 5 < 45.
 
-_Data refreshed 2026-11-30. Agent-readable source: https://designrr.vercel.app/systems/webtui.md_
+_Data refreshed 2026-12-07. Agent-readable source: https://designrr.vercel.app/systems/webtui.md_

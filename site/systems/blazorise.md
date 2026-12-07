@@ -19,14 +19,14 @@
 | Source | https://github.com/Megabit/Blazorise |
 
 ## Public usage & feedback
-Numbers as reported by each source on 2026-11-30; nothing is estimated.
+Numbers as reported by each source on 2026-12-07; nothing is estimated.
 
 | Signal | Value | Source |
 |---|---|---|
 | GitHub stars | 3.5k | GitHub API (Megabit/Blazorise) |
 | GitHub forks | 531 | GitHub API |
 | Contributors (incl. anonymous) | 136 | GitHub API |
-| Issues closed / open | 3.8k / 17 (100% closed) | GitHub API |
+| Issues closed / open | 3.8k / 18 (100% closed) | GitHub API |
 | NuGet downloads (all time) | 7.5M | NuGet (`Blazorise`) |
 
 ## AI resources (use these first)
@@ -75,4 +75,4 @@ dotnet add package Blazorise
 
 Quality gate: activity **active**; traction via stars, nuget, orgBacked. Notes: AI-readiness 25 < 45.
 
-_Data refreshed 2026-11-30. Agent-readable source: https://designrr.vercel.app/systems/blazorise.md_
+_Data refreshed 2026-12-07. Agent-readable source: https://designrr.vercel.app/systems/blazorise.md_

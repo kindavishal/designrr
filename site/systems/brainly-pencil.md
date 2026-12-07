@@ -21,15 +21,15 @@
 | Source | https://github.com/brainly/style-guide |
 
 ## Public usage & feedback
-Numbers as reported by each source on 2026-11-30; nothing is estimated.
+Numbers as reported by each source on 2026-12-07; nothing is estimated.
 
 | Signal | Value | Source |
 |---|---|---|
-| GitHub stars | 166 | GitHub API (brainly/style-guide) |
+| GitHub stars | 167 | GitHub API (brainly/style-guide) |
 | GitHub forks | 31 | GitHub API |
 | Contributors (incl. anonymous) | 67 | GitHub API |
 | Issues closed / open | 719 / 28 (96% closed) | GitHub API |
-| npm weekly downloads | 920 | npm (`brainly-style-guide` 229.0.0) |
+| npm weekly downloads | 2.1k | npm (`brainly-style-guide` 229.0.0) |
 
 ## AI resources (use these first)
 - llms.txt: not published
@@ -78,4 +78,4 @@ Then follow the framework setup in the official getting-started guide: https://s
 
 Quality gate: activity **active**; traction via orgBacked. Notes: AI-readiness 25 < 45.
 
-_Data refreshed 2026-11-30. Agent-readable source: https://designrr.vercel.app/systems/brainly-pencil.md_
+_Data refreshed 2026-12-07. Agent-readable source: https://designrr.vercel.app/systems/brainly-pencil.md_

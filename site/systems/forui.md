@@ -14,21 +14,21 @@
 | Good for | saas, startup-mvp |
 | Dark mode / RTL | yes / yes |
 | License | NOASSERTION |
-| Last activity | 2026-11-23 |
+| Last activity | 2026-12-07 |
 | Docs | https://forui.dev |
 | Source | https://github.com/duobaseio/forui |
 
 ## Public usage & feedback
-Numbers as reported by each source on 2026-11-30; nothing is estimated.
+Numbers as reported by each source on 2026-12-07; nothing is estimated.
 
 | Signal | Value | Source |
 |---|---|---|
 | GitHub stars | 2.5k | GitHub API (duobaseio/forui) |
 | GitHub forks | 146 | GitHub API |
 | Contributors (incl. anonymous) | 32 | GitHub API |
-| Issues closed / open | 376 / 47 (89% closed) | GitHub API |
-| pub.dev likes | 450 | pub.dev (`forui`) |
-| pub.dev downloads (30 days) | 44.1k | pub.dev |
+| Issues closed / open | 379 / 45 (89% closed) | GitHub API |
+| pub.dev likes | 451 | pub.dev (`forui`) |
+| pub.dev downloads (30 days) | 47.6k | pub.dev |
 
 ## AI resources (use these first)
 - llms.txt: not published
@@ -75,4 +75,4 @@ flutter pub add forui
 
 Quality gate: activity **active**; traction via stars, pub. Notes: AI-readiness 25 < 45.
 
-_Data refreshed 2026-11-30. Agent-readable source: https://designrr.vercel.app/systems/forui.md_
+_Data refreshed 2026-12-07. Agent-readable source: https://designrr.vercel.app/systems/forui.md_
